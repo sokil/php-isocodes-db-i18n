@@ -9,14 +9,16 @@
 # SPDX-FileCopyrightText: 2004-2015 Edmund GRIMLEY EVANS <edmundo@rano.org>
 # SPDX-FileCopyrightText: 2021 phlostically <phlostically@mailinator.com>
 # phlostically <phlostically@mailinator.com>, 2026.
+# phlostically <phlostically@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: iso_3166-1\n"
 "Report-Msgid-Bugs-To: https://salsa.debian.org/iso-codes-team/iso-codes/"
 "issues\n"
 "POT-Creation-Date: 2025-11-18 11:09+0100\n"
-"PO-Revision-Date: 2026-05-06 08:31+0000\n"
-"Last-Translator: phlostically <phlostically@mailinator.com>\n"
+"PO-Revision-Date: 2026-11-23 07:11+0000\n"
+"Last-Translator: phlostically <phlostically@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Esperanto <https://hosted.weblate.org/projects/iso-codes/iso-"
 "3166-1/eo/>\n"
 "Language: eo\n"
@@ -24,7 +26,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8-bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #. Name for ABW
 msgid "Aruba"
@@ -104,7 +106,7 @@ msgstr "Francaj Sudaj Teritorioj"
 
 #. Name for ATG
 msgid "Antigua and Barbuda"
-msgstr "Antigvo-Barbudo"
+msgstr "Antigvo kaj Barbudo"
 
 #. Name for AUS
 msgid "Australia"
@@ -152,7 +154,7 @@ msgstr "Respubliko Benino"
 
 #. Name for BES, Official name for BES
 msgid "Bonaire, Sint Eustatius and Saba"
-msgstr "Bonero, Sankta-Eŭstakio kaj Sabo"
+msgstr "Bonero, Sankta Eŭstakio kaj Sabo"
 
 #. Name for BFA
 msgid "Burkina Faso"
@@ -200,7 +202,7 @@ msgstr "Respubliko Bosnio kaj Hercegovino"
 
 #. Name for BLM
 msgid "Saint Barthélemy"
-msgstr "Sankta-Bartolomeo"
+msgstr "Sankta Bartolomeo"
 
 #. Name for BLR
 msgid "Belarus"
@@ -268,7 +270,7 @@ msgstr "Respubliko Bocvano"
 
 #. Name for CAF
 msgid "Central African Republic"
-msgstr "Centr-Afrika Respubliko"
+msgstr "Centr-Afriko"
 
 #. Name for CAN
 msgid "Canada"
@@ -332,7 +334,7 @@ msgstr "Respubliko Kongo"
 
 #. Name for COK
 msgid "Cook Islands"
-msgstr "Kukinsuloj"
+msgstr "Kuk-Insularo"
 
 #. Name for COL
 msgid "Colombia"
@@ -352,11 +354,11 @@ msgstr "Unio de la Komoroj"
 
 #. Name for CPV
 msgid "Cabo Verde"
-msgstr "Kabo-Verdo"
+msgstr "Kaboverdo"
 
 #. Official name for CPV
 msgid "Republic of Cabo Verde"
-msgstr "Respubliko Kabo-Verdo"
+msgstr "Respubliko Kaboverdo"
 
 #. Name for CRI
 msgid "Costa Rica"
@@ -384,7 +386,7 @@ msgstr "Kristnaskinsulo"
 
 #. Name for CYM
 msgid "Cayman Islands"
-msgstr "Kejmanoj"
+msgstr "Kajmana Insularo"
 
 #. Name for CYP
 msgid "Cyprus"
@@ -596,11 +598,11 @@ msgstr "Respubliko Gambio"
 
 #. Name for GNB
 msgid "Guinea-Bissau"
-msgstr "Gvineo Bisaŭa"
+msgstr "Gvineo-Bisaŭo"
 
 #. Official name for GNB
 msgid "Republic of Guinea-Bissau"
-msgstr "Respubliko Gvineo Bisaŭa"
+msgstr "Respubliko Gvineo-Bisaŭo"
 
 #. Name for GNQ
 msgid "Equatorial Guinea"
@@ -616,7 +618,7 @@ msgstr "Grekio"
 
 #. Official name for GRC
 msgid "Hellenic Republic"
-msgstr "Helena Respubliko"
+msgstr "Greka Respubliko"
 
 #. Name for GRD
 msgid "Grenada"
@@ -660,7 +662,7 @@ msgstr "Honkongo Speciala Administra Regiono de Ĉinio"
 
 #. Name for HMD
 msgid "Heard Island and McDonald Islands"
-msgstr "Herda kaj Makdonaldaj Insuloj"
+msgstr "Herd-Insulo kaj Makdonald-Insuloj"
 
 #. Name for HND
 msgid "Honduras"
@@ -700,7 +702,7 @@ msgstr "Respubliko Indonezio"
 
 #. Name for IMN
 msgid "Isle of Man"
-msgstr "Manksinsulo"
+msgstr "Manks-Insulo"
 
 #. Name for IND
 msgid "India"
@@ -824,7 +826,7 @@ msgstr "Respubliko Kiribato"
 
 #. Name for KNA
 msgid "Saint Kitts and Nevis"
-msgstr "Sankta-Kito kaj Neviso"
+msgstr "Sankta Kristoforo kaj Neviso"
 
 #. Name for KOR
 msgid "Korea, Republic of"
@@ -872,7 +874,7 @@ msgstr "Libio"
 
 #. Name for LCA
 msgid "Saint Lucia"
-msgstr "Sankta-Lucio"
+msgstr "Sankta Lucio"
 
 #. Name for LIE
 msgid "Liechtenstein"
@@ -884,11 +886,11 @@ msgstr "Princlando Liĥtenŝtejno"
 
 #. Name for LKA
 msgid "Sri Lanka"
-msgstr "Sri-Lanko"
+msgstr "Srilanko"
 
 #. Official name for LKA
 msgid "Democratic Socialist Republic of Sri Lanka"
-msgstr "Demokratia Socialisma Respubliko Sri-Lanko"
+msgstr "Demokratia Socialisma Respubliko Srilanko"
 
 #. Name for LSO
 msgid "Lesotho"
@@ -908,11 +910,11 @@ msgstr "Respubliko Litovio"
 
 #. Name for LUX
 msgid "Luxembourg"
-msgstr "Luksemburgio"
+msgstr "Luksemburgo"
 
 #. Official name for LUX
 msgid "Grand Duchy of Luxembourg"
-msgstr "Granda Duklando Luksemburgio"
+msgstr "Grandduklando Luksemburgo"
 
 #. Name for LVA
 msgid "Latvia"
@@ -992,7 +994,7 @@ msgstr "Marŝaloj"
 
 #. Official name for MHL
 msgid "Republic of the Marshall Islands"
-msgstr "Respubliko Marŝalaj Insuloj"
+msgstr "Respubliko de la Marŝaloj"
 
 #. Name for MKD
 msgid "North Macedonia"
@@ -1112,7 +1114,7 @@ msgstr "Respubliko Niĝero"
 
 #. Name for NFK
 msgid "Norfolk Island"
-msgstr "Norfolkinsulo"
+msgstr "Norfolk-Insulo"
 
 #. Name for NGA
 msgid "Nigeria"
@@ -1240,7 +1242,7 @@ msgstr "Respubliko Pollando"
 
 #. Name for PRI
 msgid "Puerto Rico"
-msgstr "Puerto-Riko"
+msgstr "Puertoriko"
 
 #. Name for PRK
 msgid "Korea, Democratic People's Republic of"
@@ -1360,11 +1362,11 @@ msgstr "Salomonoj"
 
 #. Name for SLE
 msgid "Sierra Leone"
-msgstr "Siera-Leono"
+msgstr "Sieraleono"
 
 #. Official name for SLE
 msgid "Republic of Sierra Leone"
-msgstr "Respubliko Siera-Leono"
+msgstr "Respubliko Sieraleono"
 
 #. Name for SLV
 msgid "El Salvador"
@@ -1376,11 +1378,11 @@ msgstr "Respubliko Salvadoro"
 
 #. Name for SMR
 msgid "San Marino"
-msgstr "San-Marino"
+msgstr "Sanmarino"
 
 #. Official name for SMR
 msgid "Republic of San Marino"
-msgstr "Respubliko San-Marino"
+msgstr "Respubliko Sanmarino"
 
 #. Name for SOM
 msgid "Somalia"
@@ -1412,11 +1414,11 @@ msgstr "Respubliko Sud-Sudano"
 
 #. Name for STP
 msgid "Sao Tome and Principe"
-msgstr "Sao-Tomeo kaj Principeo"
+msgstr "Santomeo kaj Principeo"
 
 #. Official name for STP
 msgid "Democratic Republic of Sao Tome and Principe"
-msgstr "Demokratia Respubliko Sao-Tomeo kaj Principeo"
+msgstr "Demokratia Respubliko Santomeo kaj Principeo"
 
 #. Name for SUR
 msgid "Suriname"
@@ -1616,7 +1618,7 @@ msgstr "Usono"
 
 #. Official name for USA
 msgid "United States of America"
-msgstr "Usono"
+msgstr "Unuiĝintaj Ŝtatoj de Ameriko"
 
 #. Name for UZB
 msgid "Uzbekistan"
@@ -1632,7 +1634,7 @@ msgstr "Sankta Seĝo (Vatikano)"
 
 #. Name for VCT
 msgid "Saint Vincent and the Grenadines"
-msgstr "Sankta-Vincento kaj la Grenadinoj"
+msgstr "Sankta Vincento kaj Grenadinoj"
 
 #. Name for VEN
 msgid "Venezuela, Bolivarian Republic of"

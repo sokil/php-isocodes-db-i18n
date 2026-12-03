@@ -5,14 +5,16 @@
 # .
 # SPDX-FileCopyrightText: 2021 phlostically <phlostically@mailinator.com>
 # phlostically <phlostically@mailinator.com>, 2026.
+# phlostically <phlostically@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: iso_4217\n"
 "Report-Msgid-Bugs-To: https://salsa.debian.org/iso-codes-team/iso-codes/"
 "issues\n"
 "POT-Creation-Date: 2026-01-01 21:08+0100\n"
-"PO-Revision-Date: 2026-05-06 08:31+0000\n"
-"Last-Translator: phlostically <phlostically@mailinator.com>\n"
+"PO-Revision-Date: 2026-11-27 07:31+0000\n"
+"Last-Translator: phlostically <phlostically@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Esperanto <https://hosted.weblate.org/projects/iso-codes/iso-"
 "4217/eo/>\n"
 "Language: eo\n"
@@ -20,11 +22,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #. Name for AED
 msgid "UAE Dirham"
-msgstr "Unuiĝint-Arab-Emirlanda Draĥmo"
+msgstr "Unuiĝint-Arab-Emirlanda dirhamo"
 
 #. Name for AFN
 msgid "Afghani"
@@ -40,7 +42,7 @@ msgstr "Armenia dramo"
 
 #. Name for AOA
 msgid "Kwanza"
-msgstr ""
+msgstr "Kvanzao"
 
 #. Name for ARS
 msgid "Argentine Peso"
@@ -252,7 +254,7 @@ msgstr "Honkonga dolaro"
 
 #. Name for HNL
 msgid "Lempira"
-msgstr ""
+msgstr "Lempiro"
 
 #. Name for HTG
 msgid "Gourde"
@@ -280,7 +282,7 @@ msgstr "Iraka dinaro"
 
 #. Name for IRR
 msgid "Iranian Rial"
-msgstr "Irana realo"
+msgstr "Irana rialo"
 
 #. Name for ISK
 msgid "Iceland Krona"
@@ -316,11 +318,11 @@ msgstr "Komora franko"
 
 #. Name for KPW
 msgid "North Korean Won"
-msgstr "Nord-Koreia ŭono"
+msgstr "Nord-Koreia vono"
 
 #. Name for KRW
 msgid "Won"
-msgstr "Sud-Koreia ŭono"
+msgstr "Vono"
 
 #. Name for KWD
 msgid "Kuwaiti Dinar"
@@ -360,7 +362,7 @@ msgstr "Libia dinaro"
 
 #. Name for MAD
 msgid "Moroccan Dirham"
-msgstr "Maroka draĥmo"
+msgstr "Maroka dirhamo"
 
 #. Name for MDL
 msgid "Moldovan Leu"
@@ -444,7 +446,7 @@ msgstr "Nov-Zelanda dolaro"
 
 #. Name for OMR
 msgid "Rial Omani"
-msgstr "Omana realo"
+msgstr "Omana rialo"
 
 #. Name for PAB
 msgid "Balboa"
@@ -476,7 +478,7 @@ msgstr "Paragvaja gvaranio"
 
 #. Name for QAR
 msgid "Qatari Rial"
-msgstr "Katara realo"
+msgstr "Katara rialo"
 
 #. Name for RON
 msgid "Romanian Leu"
@@ -592,7 +594,7 @@ msgstr "Tanzania ŝilingo"
 
 #. Name for UAH
 msgid "Hryvnia"
-msgstr "Ukrainia grivno"
+msgstr "Hrivno"
 
 #. Name for UGX
 msgid "Uganda Shilling"
@@ -628,7 +630,7 @@ msgstr "Suverena bolivaro"
 
 #. Name for VND
 msgid "Dong"
-msgstr "Vjetnamia dongo"
+msgstr "Dongo"
 
 #. Name for VUV
 msgid "Vatu"
@@ -716,7 +718,7 @@ msgstr "Neniu valuto"
 
 #. Name for YER
 msgid "Yemeni Rial"
-msgstr "Jemena realo"
+msgstr "Jemena rialo"
 
 #. Name for ZAR
 msgid "Rand"

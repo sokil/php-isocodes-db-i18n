@@ -6,14 +6,16 @@
 # SPDX-FileCopyrightText: 2007, 2009-2013 Edmund GRIMLEY EVANS <edmundo@rano.org>
 # SPDX-FileCopyrightText: 2013 Felipe Castro <fefcas@gmail.com>
 # phlostically <phlostically@mailinator.com>, 2026.
+# phlostically <phlostically@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: iso_15924\n"
 "Report-Msgid-Bugs-To: https://salsa.debian.org/iso-codes-team/iso-codes/"
 "issues\n"
 "POT-Creation-Date: 2025-11-18 11:09+0100\n"
-"PO-Revision-Date: 2026-05-06 08:31+0000\n"
-"Last-Translator: phlostically <phlostically@mailinator.com>\n"
+"PO-Revision-Date: 2026-11-23 07:11+0000\n"
+"Last-Translator: phlostically <phlostically@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Esperanto <https://hosted.weblate.org/projects/iso-codes/iso-"
 "15924/eo/>\n"
 "Language: eo\n"
@@ -21,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #. Name for Adlm
 msgid "Adlam"
@@ -216,8 +218,6 @@ msgid "Khutsuri (Asomtavruli and Nuskhuri)"
 msgstr "Ĥucura"
 
 #. Name for Geor
-#, fuzzy
-#| msgid "Georgian (Mkhedruli)"
 msgid "Georgian (Mkhedruli and Mtavruli)"
 msgstr "Kartvela"
 
@@ -259,15 +259,15 @@ msgstr "Gurmuka"
 
 #. Name for Hanb
 msgid "Han with Bopomofo (alias for Han + Bopomofo)"
-msgstr ""
+msgstr "Hana kun bopomofo"
 
 #. Name for Hang
 msgid "Hangul (Hangŭl, Hangeul)"
-msgstr "Hangula"
+msgstr "Hangulo"
 
 #. Name for Hani
 msgid "Han (Hanzi, Kanji, Hanja)"
-msgstr "Hana"
+msgstr "Hana (ĉinsigna, kanĵia)"
 
 #. Name for Hano
 msgid "Hanunoo (Hanunóo)"
@@ -307,7 +307,7 @@ msgstr ""
 
 #. Name for Hntl
 msgid "Han (Traditional variant) with Latin (alias for Hant + Latn)"
-msgstr ""
+msgstr "Hana (tradicia) kun latina (sinonimo de Hant + Latn)"
 
 #. Name for Hrkt
 msgid "Japanese syllabaries (alias for Hiragana + Katakana)"
@@ -326,10 +326,8 @@ msgid "Old Italic (Etruscan, Oscan, etc.)"
 msgstr "Malnova itala (etruska, oska, ktp)"
 
 #. Name for Jamo
-#, fuzzy
-#| msgid "Korean (alias for Hangul + Han)"
 msgid "Jamo (alias for Jamo subset of Hangul)"
-msgstr "Korea (= hangula + hana)"
+msgstr "Hangulaj alfabetaj literoj"
 
 #. Name for Java
 msgid "Javanese"
@@ -468,10 +466,8 @@ msgid "Manichaean"
 msgstr "Maniĥea"
 
 #. Name for Marc
-#, fuzzy
-#| msgid "Jurchen"
 msgid "Marchen"
-msgstr "Jurchen"
+msgstr ""
 
 #. Name for Maya
 msgid "Mayan hieroglyphs"
@@ -550,10 +546,8 @@ msgid "Naxi Dongba (na²¹ɕi³³ to³³ba²¹, Nakhi Tomba)"
 msgstr ""
 
 #. Name for Nkgb
-#, fuzzy
-#| msgid "Nakhi Geba ('Na-'Khi ²Ggŏ-¹baw, Naxi Geba)"
 msgid "Naxi Geba (na²¹ɕi³³ gʌ²¹ba²¹, 'Na-'Khi ²Ggŏ-¹baw, Nakhi Geba)"
-msgstr "Naka Geba"
+msgstr ""
 
 #. Name for Nkoo
 msgid "N’Ko"
@@ -561,7 +555,7 @@ msgstr "Skribo N'Ko"
 
 #. Name for Nshu
 msgid "Nüshu"
-msgstr "Nüshu"
+msgstr "Virina skribo"
 
 #. Name for Ogam
 msgid "Ogham"
@@ -581,7 +575,7 @@ msgstr "Malnova tjurka"
 
 #. Name for Orya
 msgid "Oriya (Odia)"
-msgstr ""
+msgstr "Odia"
 
 #. Name for Osge
 msgid "Osage"
@@ -637,7 +631,7 @@ msgstr "Fenica"
 
 #. Name for Piqd
 msgid "Klingon (KLI pIqaD)"
-msgstr ""
+msgstr "Klingona (KLI pIqaD)"
 
 #. Name for Plrd
 msgid "Miao (Pollard)"
@@ -669,7 +663,7 @@ msgstr "Reĝanga"
 
 #. Name for Rohg
 msgid "Hanifi Rohingya"
-msgstr ""
+msgstr "Rohinĝa Hanif-a skribo"
 
 #. Name for Roro
 msgid "Rongorongo"
@@ -732,16 +726,12 @@ msgid "Sinhala"
 msgstr "Sinhala"
 
 #. Name for Sogd
-#, fuzzy
-#| msgid "Lydian"
 msgid "Sogdian"
-msgstr "Lidia"
+msgstr "Sogda"
 
 #. Name for Sogo
-#, fuzzy
-#| msgid "Old South Arabian"
 msgid "Old Sogdian"
-msgstr "Malnova sud-araba"
+msgstr "Malnova sogda"
 
 #. Name for Sora
 msgid "Sora Sompeng"
@@ -808,10 +798,8 @@ msgid "Tai Viet"
 msgstr "Tai Viet"
 
 #. Name for Tayo
-#, fuzzy
-#| msgid "Tai Le"
 msgid "Tai Yo"
-msgstr "Tai Le"
+msgstr ""
 
 #. Name for Telu
 msgid "Telugu"
@@ -846,10 +834,8 @@ msgid "Tirhuta"
 msgstr "Tirhuta"
 
 #. Name for Tnsa
-#, fuzzy
-#| msgid "Tangut"
 msgid "Tangsa"
-msgstr "Tanguta"
+msgstr ""
 
 #. Name for Todr
 msgid "Todhri"
@@ -905,7 +891,7 @@ msgstr "Kojnoskribo, sumera-akada"
 
 #. Name for Yezi
 msgid "Yezidi"
-msgstr ""
+msgstr "Jezida"
 
 #. Name for Yiii
 msgid "Yi"
@@ -915,7 +901,7 @@ msgstr "Jia"
 msgid ""
 "Zanabazar Square (Zanabazarin Dörböljin Useg, Xewtee Dörböljin Bicig, "
 "Horizontal Square Script)"
-msgstr ""
+msgstr "Kvadrata skribo de Zanabazar"
 
 #. Name for Zinh
 msgid "Code for inherited script"
@@ -927,7 +913,7 @@ msgstr "Matematika notacio"
 
 #. Name for Zsye
 msgid "Symbols (Emoji variant)"
-msgstr "Simboloj (kolora vario)"
+msgstr "Simboloj (emoĝia vario)"
 
 #. Name for Zsym
 msgid "Symbols"
