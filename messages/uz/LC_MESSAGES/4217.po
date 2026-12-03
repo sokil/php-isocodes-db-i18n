@@ -1,0 +1,733 @@
+# Translation of ISO 4217 to LANGUAGE
+# Codes for the representation of currencies
+#
+# SPDX-License-Identifier: LGPL-2.1-or-later
+#
+# SPDX-FileCopyrightText: YEAR FIRST AUTHOR <EMAIL@ADDRESS>
+#
+# Bilolbek Normuminov <enzyme@users.noreply.hosted.weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: iso_4217\n"
+"Report-Msgid-Bugs-To: https://salsa.debian.org/iso-codes-team/iso-codes/"
+"issues\n"
+"POT-Creation-Date: 2026-01-01 21:08+0100\n"
+"PO-Revision-Date: 2026-11-29 12:28+0000\n"
+"Last-Translator: Bilolbek Normuminov "
+"<enzyme@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Uzbek <https://hosted.weblate.org/projects/iso-codes/iso-4217/"
+"uz/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: uz\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.dev0\n"
+
+#. Name for AED
+msgid "UAE Dirham"
+msgstr "BAA dirhami"
+
+#. Name for AFN
+msgid "Afghani"
+msgstr "Afğoniston afğoniysi"
+
+#. Name for ALL
+msgid "Lek"
+msgstr "Lek"
+
+#. Name for AMD
+msgid "Armenian Dram"
+msgstr "Armaniston drami"
+
+#. Name for AOA
+msgid "Kwanza"
+msgstr "Kvanza"
+
+#. Name for ARS
+msgid "Argentine Peso"
+msgstr "Argentina pesosi"
+
+#. Name for AUD
+msgid "Australian Dollar"
+msgstr "Avstraliya dollari"
+
+#. Name for AWG
+msgid "Aruban Florin"
+msgstr "Aruba florini"
+
+#. Name for AZN
+msgid "Azerbaijan Manat"
+msgstr "Ozarbayjon manati"
+
+#. Name for BAM
+msgid "Convertible Mark"
+msgstr ""
+
+#. Name for BBD
+msgid "Barbados Dollar"
+msgstr "Barbados dollari"
+
+#. Name for BDT
+msgid "Taka"
+msgstr "Taka"
+
+#. Name for BHD
+msgid "Bahraini Dinar"
+msgstr "Bahrayn dinori"
+
+#. Name for BIF
+msgid "Burundi Franc"
+msgstr "Burundi franki"
+
+#. Name for BMD
+msgid "Bermudian Dollar"
+msgstr "Bermuda dollari"
+
+#. Name for BND
+msgid "Brunei Dollar"
+msgstr "Bruney dollari"
+
+#. Name for BOB
+msgid "Boliviano"
+msgstr "Boliviya bolivianosi"
+
+#. Name for BOV
+msgid "Mvdol"
+msgstr ""
+
+#. Name for BRL
+msgid "Brazilian Real"
+msgstr "Braziliya reali"
+
+#. Name for BSD
+msgid "Bahamian Dollar"
+msgstr "Bagama dollari"
+
+#. Name for BTN
+msgid "Ngultrum"
+msgstr "Ngultrum"
+
+#. Name for BWP
+msgid "Pula"
+msgstr "Pula"
+
+#. Name for BYN
+msgid "Belarusian Ruble"
+msgstr "Belarus rubli"
+
+#. Name for BZD
+msgid "Belize Dollar"
+msgstr "Beliz dollari"
+
+#. Name for CAD
+msgid "Canadian Dollar"
+msgstr "Kanada dollari"
+
+#. Name for CDF
+msgid "Congolese Franc"
+msgstr "Kongo franki"
+
+#. Name for CHE
+msgid "WIR Euro"
+msgstr "WIR yevrosi"
+
+#. Name for CHF
+msgid "Swiss Franc"
+msgstr "Şveysariya franki"
+
+#. Name for CHW
+msgid "WIR Franc"
+msgstr "WIR franki"
+
+#. Name for CLF
+msgid "Unidad de Fomento"
+msgstr ""
+
+#. Name for CLP
+msgid "Chilean Peso"
+msgstr "Çili pesosi"
+
+#. Name for CNY
+msgid "Yuan Renminbi"
+msgstr "Xitoy yuani"
+
+#. Name for COP
+msgid "Colombian Peso"
+msgstr "Kolumbiya pesosi"
+
+#. Name for COU
+msgid "Unidad de Valor Real"
+msgstr "Kolumbiya pesosi"
+
+#. Name for CRC
+msgid "Costa Rican Colon"
+msgstr "Kosta-Rika koloni"
+
+#. Name for CUP
+msgid "Cuban Peso"
+msgstr "Kuba pesosi"
+
+#. Name for CVE
+msgid "Cabo Verde Escudo"
+msgstr "Kabo Verde eskudosi"
+
+#. Name for CZK
+msgid "Czech Koruna"
+msgstr "Çex kronasi"
+
+#. Name for DJF
+msgid "Djibouti Franc"
+msgstr "Jibuti franki"
+
+#. Name for DKK
+msgid "Danish Krone"
+msgstr "Daniya kronasi"
+
+#. Name for DOP
+msgid "Dominican Peso"
+msgstr "Dominikana pesosi"
+
+#. Name for DZD
+msgid "Algerian Dinar"
+msgstr "Jazoir dinori"
+
+#. Name for EGP
+msgid "Egyptian Pound"
+msgstr "Misr funti"
+
+#. Name for ERN
+msgid "Nakfa"
+msgstr "Nakfa"
+
+#. Name for ETB
+msgid "Ethiopian Birr"
+msgstr "Efiopiya birri"
+
+#. Name for EUR
+msgid "Euro"
+msgstr "Yevro"
+
+#. Name for FJD
+msgid "Fiji Dollar"
+msgstr "Fiji dollari"
+
+#. Name for FKP
+msgid "Falkland Islands Pound"
+msgstr "Folklend orollari funti"
+
+#. Name for GBP
+msgid "Pound Sterling"
+msgstr "Funt sterling"
+
+#. Name for GEL
+msgid "Lari"
+msgstr "Lari"
+
+#. Name for GHS
+msgid "Ghana Cedi"
+msgstr "Gana sedisi"
+
+#. Name for GIP
+msgid "Gibraltar Pound"
+msgstr "Gibraltar funti"
+
+#. Name for GMD
+msgid "Dalasi"
+msgstr "Dalasi"
+
+#. Name for GNF
+msgid "Guinean Franc"
+msgstr "Gvineya franki"
+
+#. Name for GTQ
+msgid "Quetzal"
+msgstr "Ketsal"
+
+#. Name for GYD
+msgid "Guyana Dollar"
+msgstr "Gayana dollari"
+
+#. Name for HKD
+msgid "Hong Kong Dollar"
+msgstr "Gonkong dollari"
+
+#. Name for HNL
+msgid "Lempira"
+msgstr "Lempira"
+
+#. Name for HTG
+msgid "Gourde"
+msgstr "Gurd"
+
+#. Name for HUF
+msgid "Forint"
+msgstr "Forint"
+
+#. Name for IDR
+msgid "Rupiah"
+msgstr "Rupiya"
+
+#. Name for ILS
+msgid "New Israeli Sheqel"
+msgstr "Isroil yangi şekeli"
+
+#. Name for INR
+msgid "Indian Rupee"
+msgstr "Hindiston rupiyasi"
+
+#. Name for IQD
+msgid "Iraqi Dinar"
+msgstr "Iroq dinori"
+
+#. Name for IRR
+msgid "Iranian Rial"
+msgstr "Eron riali"
+
+#. Name for ISK
+msgid "Iceland Krona"
+msgstr "Island kronasi"
+
+#. Name for JMD
+msgid "Jamaican Dollar"
+msgstr "Yamayka dollari"
+
+#. Name for JOD
+msgid "Jordanian Dinar"
+msgstr "Iordaniya dinori"
+
+#. Name for JPY
+msgid "Yen"
+msgstr "Yena"
+
+#. Name for KES
+msgid "Kenyan Shilling"
+msgstr "Keniya şillingi"
+
+#. Name for KGS
+msgid "Som"
+msgstr "Qirğiziston somi"
+
+#. Name for KHR
+msgid "Riel"
+msgstr "Riyel"
+
+#. Name for KMF
+msgid "Comorian Franc"
+msgstr "Komor franki"
+
+#. Name for KPW
+msgid "North Korean Won"
+msgstr "Şimoliy Koreya voni"
+
+#. Name for KRW
+msgid "Won"
+msgstr "Von"
+
+#. Name for KWD
+msgid "Kuwaiti Dinar"
+msgstr "Quvayt dinori"
+
+#. Name for KYD
+msgid "Cayman Islands Dollar"
+msgstr "Kayman orollari dollari"
+
+#. Name for KZT
+msgid "Tenge"
+msgstr "Tenge"
+
+#. Name for LAK
+msgid "Lao Kip"
+msgstr "Laos kipi"
+
+#. Name for LBP
+msgid "Lebanese Pound"
+msgstr "Livan funti"
+
+#. Name for LKR
+msgid "Sri Lanka Rupee"
+msgstr "Şri-Lanka rupiyasi"
+
+#. Name for LRD
+msgid "Liberian Dollar"
+msgstr "Liberiya dollari"
+
+#. Name for LSL
+msgid "Loti"
+msgstr "Loti"
+
+#. Name for LYD
+msgid "Libyan Dinar"
+msgstr "Liviya dinori"
+
+#. Name for MAD
+msgid "Moroccan Dirham"
+msgstr "Marokaş dirhami"
+
+#. Name for MDL
+msgid "Moldovan Leu"
+msgstr "Moldova leyi"
+
+#. Name for MGA
+msgid "Malagasy Ariary"
+msgstr ""
+
+#. Name for MKD
+msgid "Denar"
+msgstr "Denar"
+
+#. Name for MMK
+msgid "Kyat"
+msgstr "Kyat"
+
+#. Name for MNT
+msgid "Tugrik"
+msgstr "Mongoliya tugriki"
+
+#. Name for MOP
+msgid "Pataca"
+msgstr "Pataka"
+
+#. Name for MRU
+msgid "Ouguiya"
+msgstr "Ugiya"
+
+#. Name for MUR
+msgid "Mauritius Rupee"
+msgstr "Mavrikiy rupiyasi"
+
+#. Name for MVR
+msgid "Rufiyaa"
+msgstr "Rufiya"
+
+#. Name for MWK
+msgid "Malawi Kwacha"
+msgstr "Malavi kvaçasi"
+
+#. Name for MXN
+msgid "Mexican Peso"
+msgstr "Meksika pesosi"
+
+#. Name for MXV
+msgid "Mexican Unidad de Inversion (UDI)"
+msgstr ""
+
+#. Name for MYR
+msgid "Malaysian Ringgit"
+msgstr "Malayziya ringgiti"
+
+#. Name for MZN
+msgid "Mozambique Metical"
+msgstr "Mozambik metikali"
+
+#. Name for NAD
+msgid "Namibia Dollar"
+msgstr "Namibiya dollari"
+
+#. Name for NGN
+msgid "Naira"
+msgstr "Nayra"
+
+#. Name for NIO
+msgid "Cordoba Oro"
+msgstr ""
+
+#. Name for NOK
+msgid "Norwegian Krone"
+msgstr "Norvegiya kronasi"
+
+#. Name for NPR
+msgid "Nepalese Rupee"
+msgstr "Nepal rupiyasi"
+
+#. Name for NZD
+msgid "New Zealand Dollar"
+msgstr "Yangi Zelandiya dollari"
+
+#. Name for OMR
+msgid "Rial Omani"
+msgstr "Ummon riali"
+
+#. Name for PAB
+msgid "Balboa"
+msgstr "Balboa"
+
+#. Name for PEN
+msgid "Sol"
+msgstr "Sol"
+
+#. Name for PGK
+msgid "Kina"
+msgstr "Kina"
+
+#. Name for PHP
+msgid "Philippine Peso"
+msgstr "Filippin pesosi"
+
+#. Name for PKR
+msgid "Pakistan Rupee"
+msgstr "Pokiston rupiyasi"
+
+#. Name for PLN
+msgid "Zloty"
+msgstr "Zlotiy"
+
+#. Name for PYG
+msgid "Guarani"
+msgstr "Guarani"
+
+#. Name for QAR
+msgid "Qatari Rial"
+msgstr "Qatar riali"
+
+#. Name for RON
+msgid "Romanian Leu"
+msgstr "Ruminiya leyi"
+
+#. Name for RSD
+msgid "Serbian Dinar"
+msgstr "Serbiya dinori"
+
+#. Name for RUB
+msgid "Russian Ruble"
+msgstr "Rossiya rubli"
+
+#. Name for RWF
+msgid "Rwanda Franc"
+msgstr "Ruanda franki"
+
+#. Name for SAR
+msgid "Saudi Riyal"
+msgstr "Saudiya riyali"
+
+#. Name for SBD
+msgid "Solomon Islands Dollar"
+msgstr "Solomon orollari dollari"
+
+#. Name for SCR
+msgid "Seychelles Rupee"
+msgstr "Seyşel rupiyasi"
+
+#. Name for SDG
+msgid "Sudanese Pound"
+msgstr "Sudan funti"
+
+#. Name for SEK
+msgid "Swedish Krona"
+msgstr "Şved kronasi"
+
+#. Name for SGD
+msgid "Singapore Dollar"
+msgstr "Singapur dollari"
+
+#. Name for SHP
+msgid "Saint Helena Pound"
+msgstr "Muqaddas Yelena oroli funti"
+
+#. Name for SLE
+msgid "Leone"
+msgstr "Leone"
+
+#. Name for SOS
+msgid "Somali Shilling"
+msgstr "Somali şillingi"
+
+#. Name for SRD
+msgid "Surinam Dollar"
+msgstr "Surinam dollari"
+
+#. Name for SSP
+msgid "South Sudanese Pound"
+msgstr "Janubiy Sudan funti"
+
+#. Name for STN
+msgid "Dobra"
+msgstr "Dobra"
+
+#. Name for SVC
+msgid "El Salvador Colon"
+msgstr "Salvador koloni"
+
+#. Name for SYP
+msgid "Syrian Pound"
+msgstr "Suriya funti"
+
+#. Name for SZL
+msgid "Lilangeni"
+msgstr "Lilangeni"
+
+#. Name for THB
+msgid "Baht"
+msgstr "Bat"
+
+#. Name for TJS
+msgid "Somoni"
+msgstr "Somoniy"
+
+#. Name for TMT
+msgid "Turkmenistan New Manat"
+msgstr "Turkmaniston yangi manati"
+
+#. Name for TND
+msgid "Tunisian Dinar"
+msgstr "Tunis dinori"
+
+#. Name for TOP
+msgid "Pa’anga"
+msgstr "Paanga"
+
+#. Name for TRY
+msgid "Turkish Lira"
+msgstr "Turk lirasi"
+
+#. Name for TTD
+msgid "Trinidad and Tobago Dollar"
+msgstr "Trinidad va Tobago dollari"
+
+#. Name for TWD
+msgid "New Taiwan Dollar"
+msgstr "Yangi Tayvan dollari"
+
+#. Name for TZS
+msgid "Tanzanian Shilling"
+msgstr "Tanzaniya şillingi"
+
+#. Name for UAH
+msgid "Hryvnia"
+msgstr "Grivna"
+
+#. Name for UGX
+msgid "Uganda Shilling"
+msgstr "Uganda şillingi"
+
+#. Name for USD
+msgid "US Dollar"
+msgstr "AQŞ dollari"
+
+#. Name for USN
+msgid "US Dollar (Next day)"
+msgstr ""
+
+#. Name for UYI
+msgid "Uruguay Peso en Unidades Indexadas (UI)"
+msgstr ""
+
+#. Name for UYU
+msgid "Peso Uruguayo"
+msgstr "Urugvay pesosi"
+
+#. Name for UYW
+msgid "Unidad Previsional"
+msgstr ""
+
+#. Name for UZS
+msgid "Uzbekistan Sum"
+msgstr "Özbekiston sömi"
+
+#. Name for VED, Name for VES
+msgid "Bolívar Soberano"
+msgstr "Bolivar"
+
+#. Name for VND
+msgid "Dong"
+msgstr "Dong"
+
+#. Name for VUV
+msgid "Vatu"
+msgstr "Vatu"
+
+#. Name for WST
+msgid "Tala"
+msgstr "Tala"
+
+#. Name for XAD
+msgid "Arab Accounting Dinar"
+msgstr ""
+
+#. Name for XAF
+msgid "CFA Franc BEAC"
+msgstr ""
+
+#. Name for XAG
+msgid "Silver"
+msgstr "Kumuş"
+
+#. Name for XAU
+msgid "Gold"
+msgstr "Oltin"
+
+#. Name for XBA
+msgid "Bond Markets Unit European Composite Unit (EURCO)"
+msgstr ""
+
+#. Name for XBB
+msgid "Bond Markets Unit European Monetary Unit (E.M.U.-6)"
+msgstr ""
+
+#. Name for XBC
+msgid "Bond Markets Unit European Unit of Account 9 (E.U.A.-9)"
+msgstr ""
+
+#. Name for XBD
+msgid "Bond Markets Unit European Unit of Account 17 (E.U.A.-17)"
+msgstr ""
+
+#. Name for XCD
+msgid "East Caribbean Dollar"
+msgstr "Şarqiy Karib dollari"
+
+#. Name for XCG
+msgid "Caribbean Guilder"
+msgstr ""
+
+#. Name for XDR
+msgid "SDR (Special Drawing Right)"
+msgstr ""
+
+#. Name for XOF
+msgid "CFA Franc BCEAO"
+msgstr ""
+
+#. Name for XPD
+msgid "Palladium"
+msgstr "Palladiy"
+
+#. Name for XPF
+msgid "CFP Franc"
+msgstr ""
+
+#. Name for XPT
+msgid "Platinum"
+msgstr "Platina"
+
+#. Name for XSU
+msgid "Sucre"
+msgstr "Sukre"
+
+#. Name for XTS
+msgid "Codes specifically reserved for testing purposes"
+msgstr ""
+
+#. Name for XUA
+msgid "ADB Unit of Account"
+msgstr ""
+
+#. Name for XXX
+msgid "The codes assigned for transactions where no currency is involved"
+msgstr ""
+
+#. Name for YER
+msgid "Yemeni Rial"
+msgstr "Yaman riali"
+
+#. Name for ZAR
+msgid "Rand"
+msgstr "Rand"
+
+#. Name for ZMW
+msgid "Zambian Kwacha"
+msgstr "Zambiya kvaçasi"
+
+#. Name for ZWG
+msgid "Zimbabwe Gold"
+msgstr ""

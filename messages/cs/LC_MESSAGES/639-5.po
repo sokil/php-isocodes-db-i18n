@@ -13,7 +13,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://salsa.debian.org/iso-codes-team/iso-codes/"
 "issues\n"
 "POT-Creation-Date: 2025-11-18 11:09+0100\n"
-"PO-Revision-Date: 2026-10-25 23:25+0000\n"
+"PO-Revision-Date: 2026-12-02 11:51+0000\n"
 "Last-Translator: Jindřich Šesták <khagaroth@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/iso-codes/iso-639-"
@@ -22,8 +22,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #. Name for aav
 msgid "Austro-Asiatic languages"
@@ -47,11 +47,11 @@ msgstr "apačské jazyky"
 
 #. Name for aqa
 msgid "Alacalufan languages"
-msgstr "Alakalufanské jazyky"
+msgstr "alakalufské jazyky"
 
 #. Name for aql
 msgid "Algic languages"
-msgstr "Algické jazyky"
+msgstr "algické jazyky"
 
 #. Name for art
 msgid "Artificial languages"
@@ -63,7 +63,7 @@ msgstr "athapaskánské jazyky"
 
 #. Name for auf
 msgid "Arauan languages"
-msgstr ""
+msgstr "arauanské jazyky"
 
 #. Name for aus
 msgid "Australian languages"
@@ -71,11 +71,11 @@ msgstr "australské jazyky"
 
 #. Name for awd
 msgid "Arawakan languages"
-msgstr ""
+msgstr "arawacké jazyky"
 
 #. Name for azc
 msgid "Uto-Aztecan languages"
-msgstr ""
+msgstr "juto-aztécké jazyky"
 
 #. Name for bad
 msgid "Banda languages"
@@ -127,11 +127,11 @@ msgstr "kartvelské jazyky"
 
 #. Name for cdc
 msgid "Chadic languages"
-msgstr ""
+msgstr "čadské jazyky"
 
 #. Name for cdd
 msgid "Caddoan languages"
-msgstr ""
+msgstr "kaddoské jazyky"
 
 #. Name for cel
 msgid "Celtic languages"
@@ -159,7 +159,7 @@ msgstr "kreolské jazyky a pidžiny"
 
 #. Name for csu
 msgid "Central Sudanic languages"
-msgstr ""
+msgstr "středosúdánské jazyky"
 
 #. Name for cus
 msgid "Cushitic languages"
@@ -171,7 +171,7 @@ msgstr "dajácké jazyky"
 
 #. Name for dmn
 msgid "Mande languages"
-msgstr ""
+msgstr "mandejské jazyky"
 
 #. Name for dra
 msgid "Dravidian languages"
@@ -179,7 +179,7 @@ msgstr "drávidské jazyky"
 
 #. Name for egx
 msgid "Egyptian languages"
-msgstr ""
+msgstr "egyptské jazyky"
 
 #. Name for esx
 msgid "Eskimo-Aleut languages"
@@ -187,7 +187,7 @@ msgstr "eskymácko-aleutské jazyky"
 
 #. Name for euq
 msgid "Basque (family)"
-msgstr ""
+msgstr "baskičtina (skupina)"
 
 #. Name for fiu
 msgid "Finno-Ugrian languages"
@@ -195,7 +195,7 @@ msgstr "ugrofinské jazyky"
 
 #. Name for fox
 msgid "Formosan languages"
-msgstr ""
+msgstr "formosanské jazyky"
 
 #. Name for gem
 msgid "Germanic languages"
@@ -215,7 +215,7 @@ msgstr "západogermánské jazyky"
 
 #. Name for grk
 msgid "Greek languages"
-msgstr ""
+msgstr "řecké jazyky"
 
 #. Name for hmx
 msgid "Hmong-Mien languages"
@@ -223,11 +223,11 @@ msgstr "hmong-mienské jazyky"
 
 #. Name for hok
 msgid "Hokan languages"
-msgstr ""
+msgstr "hokanské jazyky"
 
 #. Name for hyx
 msgid "Armenian (family)"
-msgstr ""
+msgstr "arménština (skupina)"
 
 #. Name for iir
 msgid "Indo-Iranian languages"
@@ -259,7 +259,7 @@ msgstr "italické jazyky"
 
 #. Name for jpx
 msgid "Japanese (family)"
-msgstr ""
+msgstr "japonština (skupina)"
 
 #. Name for kar
 msgid "Karen languages"
@@ -267,7 +267,7 @@ msgstr "karenské jazyky"
 
 #. Name for kdo
 msgid "Kordofanian languages"
-msgstr ""
+msgstr "kardofánské jazyky"
 
 #. Name for khi
 msgid "Khoisan languages"
@@ -307,7 +307,7 @@ msgstr "severoamerické indiánské jazyky"
 
 #. Name for ngf
 msgid "Trans-New Guinea languages"
-msgstr ""
+msgstr "trans-novoguinejské jazyky"
 
 #. Name for nic
 msgid "Niger-Kordofanian languages"
@@ -323,7 +323,7 @@ msgstr ""
 
 #. Name for omv
 msgid "Omotic languages"
-msgstr ""
+msgstr "omotské jazyky"
 
 #. Name for oto
 msgid "Otomian languages"
@@ -359,7 +359,7 @@ msgstr "prákrtské jazyky"
 
 #. Name for qwe
 msgid "Quechuan (family)"
-msgstr ""
+msgstr "kečuánština (skupina)"
 
 #. Name for roa
 msgid "Romance languages"
@@ -367,7 +367,7 @@ msgstr "románské jazyky"
 
 #. Name for sai
 msgid "South American Indian languages"
-msgstr ""
+msgstr "indiánské jazyky Jižní Ameriky"
 
 #. Name for sal
 msgid "Salishan languages"
@@ -467,7 +467,7 @@ msgstr "jupikovské jazyky"
 
 #. Name for zhx
 msgid "Chinese (family)"
-msgstr ""
+msgstr "čínština (skupina)"
 
 #. Name for zle
 msgid "East Slavic languages"

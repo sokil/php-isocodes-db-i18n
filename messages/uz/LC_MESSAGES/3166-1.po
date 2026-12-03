@@ -6,22 +6,24 @@
 # .
 # SPDX-FileCopyrightText: 2017 Chris Leonard <cjlhomeaddress@gmail.com>
 # SPDX-FileCopyrightText: 2018 Dr. Tobias Quathamer <toddy@debian.org>
+# Bilolbek Normuminov <enzyme@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: iso_3166-1\n"
 "Report-Msgid-Bugs-To: https://salsa.debian.org/iso-codes-team/iso-codes/"
 "issues\n"
 "POT-Creation-Date: 2025-11-18 11:09+0100\n"
-"PO-Revision-Date: 2017-12-29 07:46+0000\n"
-"Last-Translator: Chris Leonard <cjlhomeaddress@gmail.com>\n"
-"Language-Team: Uzbek <https://hosted.weblate.org/projects/iso-codes/"
-"iso-3166-1/uz/>\n"
+"PO-Revision-Date: 2026-11-27 07:30+0000\n"
+"Last-Translator: Bilolbek Normuminov "
+"<enzyme@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Uzbek <https://hosted.weblate.org/projects/iso-codes/iso-3166-"
+"1/uz/>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2.19-dev\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #. Name for ABW
 msgid "Aruba"
@@ -29,11 +31,11 @@ msgstr "Aruba"
 
 #. Name for AFG
 msgid "Afghanistan"
-msgstr "Afgʻoniston"
+msgstr "Afğoniston"
 
 #. Official name for AFG
 msgid "Islamic Republic of Afghanistan"
-msgstr ""
+msgstr "Afğoniston Islom Resbuplikasi"
 
 #. Name for AGO
 msgid "Angola"
@@ -41,7 +43,7 @@ msgstr "Angola"
 
 #. Official name for AGO
 msgid "Republic of Angola"
-msgstr ""
+msgstr "Angola Respublikasi"
 
 #. Name for AIA
 msgid "Anguilla"
@@ -57,7 +59,7 @@ msgstr "Albaniya"
 
 #. Official name for ALB
 msgid "Republic of Albania"
-msgstr ""
+msgstr "Albaniya Respublikasi"
 
 #. Name for AND
 msgid "Andorra"
@@ -65,11 +67,11 @@ msgstr "Andorra"
 
 #. Official name for AND
 msgid "Principality of Andorra"
-msgstr ""
+msgstr "Andorra kyanzligi"
 
 #. Name for ARE
 msgid "United Arab Emirates"
-msgstr "Birlashgan Arab Amirliklari"
+msgstr "Birlaşgan Arab Amirliklari"
 
 #. Name for ARG
 msgid "Argentina"
@@ -77,7 +79,7 @@ msgstr "Argentina"
 
 #. Official name for ARG
 msgid "Argentine Republic"
-msgstr ""
+msgstr "Argentina Respublikasi"
 
 #. Name for ARM
 msgid "Armenia"
@@ -85,19 +87,19 @@ msgstr "Armaniston"
 
 #. Official name for ARM
 msgid "Republic of Armenia"
-msgstr ""
+msgstr "Armaniston Respublikasi"
 
 #. Name for ASM
 msgid "American Samoa"
-msgstr "Sharqiy Samoa"
+msgstr "Amerika Samoasi"
 
 #. Name for ATA
 msgid "Antarctica"
-msgstr ""
+msgstr "Antarktika"
 
 #. Name for ATF
 msgid "French Southern Territories"
-msgstr ""
+msgstr "Fransiyaning janubiy hududlari"
 
 #. Name for ATG
 msgid "Antigua and Barbuda"
@@ -113,7 +115,7 @@ msgstr "Avstriya"
 
 #. Official name for AUT
 msgid "Republic of Austria"
-msgstr ""
+msgstr "Avstriya Respublikasi"
 
 #. Name for AZE
 msgid "Azerbaijan"
@@ -121,7 +123,7 @@ msgstr "Ozarbayjon"
 
 #. Official name for AZE
 msgid "Republic of Azerbaijan"
-msgstr ""
+msgstr "Ozarbayjon Respublikasi"
 
 #. Name for BDI
 msgid "Burundi"
@@ -129,7 +131,7 @@ msgstr "Burundi"
 
 #. Official name for BDI
 msgid "Republic of Burundi"
-msgstr ""
+msgstr "Burundi Respublikasi"
 
 #. Name for BEL
 msgid "Belgium"
@@ -137,7 +139,7 @@ msgstr "Belgiya"
 
 #. Official name for BEL
 msgid "Kingdom of Belgium"
-msgstr ""
+msgstr "Belgiya Qirolligi"
 
 #. Name for BEN
 msgid "Benin"
@@ -145,11 +147,11 @@ msgstr "Benin"
 
 #. Official name for BEN
 msgid "Republic of Benin"
-msgstr ""
+msgstr "Benin Respublikasi"
 
 #. Name for BES, Official name for BES
 msgid "Bonaire, Sint Eustatius and Saba"
-msgstr ""
+msgstr "Bonayre, Sint Estatius va Saba"
 
 #. Name for BFA
 msgid "Burkina Faso"
@@ -157,11 +159,11 @@ msgstr "Burkina Faso"
 
 #. Name for BGD
 msgid "Bangladesh"
-msgstr "Bangladesh"
+msgstr "Bangladeş"
 
 #. Official name for BGD
 msgid "People's Republic of Bangladesh"
-msgstr ""
+msgstr "Bangladeş Xalq Respublikasi"
 
 #. Name for BGR
 msgid "Bulgaria"
@@ -169,7 +171,7 @@ msgstr "Bolgariya"
 
 #. Official name for BGR
 msgid "Republic of Bulgaria"
-msgstr ""
+msgstr "Bolgariya Respublikasi"
 
 #. Name for BHR
 msgid "Bahrain"
@@ -177,15 +179,15 @@ msgstr "Bahrayn"
 
 #. Official name for BHR
 msgid "Kingdom of Bahrain"
-msgstr ""
+msgstr "Bahrayn Qirolligi"
 
 #. Name for BHS
 msgid "Bahamas"
-msgstr ""
+msgstr "Bagama orollari"
 
 #. Official name for BHS
 msgid "Commonwealth of the Bahamas"
-msgstr ""
+msgstr "Bagama Orollari Hamdöstligi"
 
 #. Name for BIH
 msgid "Bosnia and Herzegovina"
@@ -193,11 +195,11 @@ msgstr "Bosniya va Gersegovina"
 
 #. Official name for BIH
 msgid "Republic of Bosnia and Herzegovina"
-msgstr ""
+msgstr "Bosniya va Gersegovina Respublikasi"
 
 #. Name for BLM
 msgid "Saint Barthélemy"
-msgstr ""
+msgstr "Sen-Bartelemi"
 
 #. Name for BLR
 msgid "Belarus"
@@ -205,7 +207,7 @@ msgstr "Belarus"
 
 #. Official name for BLR
 msgid "Republic of Belarus"
-msgstr ""
+msgstr "Belarus Respublikasi"
 
 #. Name for BLZ
 msgid "Belize"
@@ -217,11 +219,11 @@ msgstr "Bermuda orollari"
 
 #. Name for BOL
 msgid "Bolivia, Plurinational State of"
-msgstr ""
+msgstr "Boliviya Köp Millatli Davlati"
 
 #. Official name for BOL
 msgid "Plurinational State of Bolivia"
-msgstr ""
+msgstr "Boliviya Köp Millatli Davlati"
 
 #. Common name for BOL
 msgid "Bolivia"
@@ -233,7 +235,7 @@ msgstr "Braziliya"
 
 #. Official name for BRA
 msgid "Federative Republic of Brazil"
-msgstr ""
+msgstr "Braziliya Federativ Respublikasi"
 
 #. Name for BRB
 msgid "Barbados"
@@ -241,7 +243,7 @@ msgstr "Barbados"
 
 #. Name for BRN
 msgid "Brunei Darussalam"
-msgstr ""
+msgstr "Bruney Darussalam"
 
 #. Name for BTN
 msgid "Bhutan"
@@ -249,11 +251,12 @@ msgstr "Butan"
 
 #. Official name for BTN
 msgid "Kingdom of Bhutan"
-msgstr ""
+msgstr "Butan Qirolligi"
 
 #. Name for BVT
+#, fuzzy
 msgid "Bouvet Island"
-msgstr ""
+msgstr "Buve oroli"
 
 #. Name for BWA
 msgid "Botswana"
@@ -261,7 +264,7 @@ msgstr "Botsvana"
 
 #. Official name for BWA
 msgid "Republic of Botswana"
-msgstr ""
+msgstr "Botsvana Respublikasi"
 
 #. Name for CAF
 msgid "Central African Republic"
@@ -273,27 +276,27 @@ msgstr "Kanada"
 
 #. Name for CCK
 msgid "Cocos (Keeling) Islands"
-msgstr ""
+msgstr "Kokos (Kiling) orollari"
 
 #. Name for CHE
 msgid "Switzerland"
-msgstr "Shveysariya"
+msgstr "Şveysariya"
 
 #. Official name for CHE
 msgid "Swiss Confederation"
-msgstr ""
+msgstr "Şveysariya Konfederatsiyasi"
 
 #. Name for CHL
 msgid "Chile"
-msgstr "Chili"
+msgstr "Çili"
 
 #. Official name for CHL
 msgid "Republic of Chile"
-msgstr ""
+msgstr "Çili Respublikasi"
 
 #. Name for CHN
 msgid "China"
-msgstr ""
+msgstr "Xitoy"
 
 #. Official name for CHN
 msgid "People's Republic of China"
@@ -301,11 +304,11 @@ msgstr "Xitoy Xalq Respublikasi"
 
 #. Name for CIV
 msgid "Côte d'Ivoire"
-msgstr ""
+msgstr "Kot-d’Ivuar"
 
 #. Official name for CIV
 msgid "Republic of Côte d'Ivoire"
-msgstr ""
+msgstr "Kot-d’Ivuar Respublikasi"
 
 #. Name for CMR
 msgid "Cameroon"
@@ -313,15 +316,15 @@ msgstr "Kamerun"
 
 #. Official name for CMR
 msgid "Republic of Cameroon"
-msgstr ""
+msgstr "Kamerun Respublikasi"
 
 #. Name for COD
 msgid "Congo, The Democratic Republic of the"
-msgstr ""
+msgstr "Kongo Demokratik Respublikasi"
 
 #. Name for COG
 msgid "Congo"
-msgstr ""
+msgstr "Kongo"
 
 #. Official name for COG
 msgid "Republic of the Congo"
@@ -337,23 +340,24 @@ msgstr "Kolumbiya"
 
 #. Official name for COL
 msgid "Republic of Colombia"
-msgstr ""
+msgstr "Kolumbiya Respublikasi"
 
 #. Name for COM
 msgid "Comoros"
 msgstr "Komoros"
 
 #. Official name for COM
+#, fuzzy
 msgid "Union of the Comoros"
-msgstr ""
+msgstr "Komor Federativ Respublikasi"
 
 #. Name for CPV
 msgid "Cabo Verde"
-msgstr ""
+msgstr "Kabo-Verde"
 
 #. Official name for CPV
 msgid "Republic of Cabo Verde"
-msgstr ""
+msgstr "Kabo-Verde Respublikasi"
 
 #. Name for CRI
 msgid "Costa Rica"
@@ -361,7 +365,7 @@ msgstr "Kosta Rika"
 
 #. Official name for CRI
 msgid "Republic of Costa Rica"
-msgstr ""
+msgstr "Kosta-Rika Respublikasi"
 
 #. Name for CUB
 msgid "Cuba"
@@ -369,15 +373,15 @@ msgstr "Kuba"
 
 #. Official name for CUB
 msgid "Republic of Cuba"
-msgstr ""
+msgstr "Kuba Respublikasi"
 
 #. Name for CUW, Official name for CUW
 msgid "Curaçao"
-msgstr ""
+msgstr "Kyurasao"
 
 #. Name for CXR
 msgid "Christmas Island"
-msgstr ""
+msgstr "Rojdestvo oroli"
 
 #. Name for CYM
 msgid "Cayman Islands"
@@ -385,27 +389,27 @@ msgstr "Kayman orollari"
 
 #. Name for CYP
 msgid "Cyprus"
-msgstr "Qibris"
+msgstr "Kipr"
 
 #. Official name for CYP
 msgid "Republic of Cyprus"
-msgstr ""
+msgstr "Kipr Respublikasi"
 
 #. Name for CZE
 msgid "Czechia"
-msgstr ""
+msgstr "Çexiya"
 
 #. Official name for CZE
 msgid "Czech Republic"
-msgstr "Chexiya"
+msgstr "Çexiya"
 
 #. Name for DEU
 msgid "Germany"
-msgstr "Olmoniya"
+msgstr "Germaniya"
 
 #. Official name for DEU
 msgid "Federal Republic of Germany"
-msgstr ""
+msgstr "Germaniya Federativ Respublikasi"
 
 #. Name for DJI
 msgid "Djibouti"
@@ -413,7 +417,7 @@ msgstr "Jibuti"
 
 #. Official name for DJI
 msgid "Republic of Djibouti"
-msgstr ""
+msgstr "Jibuti Respublikasi"
 
 #. Name for DMA
 msgid "Dominica"
@@ -421,7 +425,7 @@ msgstr "Dominika"
 
 #. Official name for DMA
 msgid "Commonwealth of Dominica"
-msgstr ""
+msgstr "Dominika Hamdöstligi"
 
 #. Name for DNK
 msgid "Denmark"
@@ -429,7 +433,7 @@ msgstr "Daniya"
 
 #. Official name for DNK
 msgid "Kingdom of Denmark"
-msgstr ""
+msgstr "Daniya Qirolligi"
 
 #. Name for DOM
 msgid "Dominican Republic"
@@ -441,7 +445,7 @@ msgstr "Jazoir"
 
 #. Official name for DZA
 msgid "People's Democratic Republic of Algeria"
-msgstr ""
+msgstr "Jazoir Xalq Demokratik Respublikasi"
 
 #. Name for ECU
 msgid "Ecuador"
@@ -449,7 +453,7 @@ msgstr "Ekvador"
 
 #. Official name for ECU
 msgid "Republic of Ecuador"
-msgstr ""
+msgstr "Ekvador Respublikasi"
 
 #. Name for EGY
 msgid "Egypt"
@@ -457,7 +461,7 @@ msgstr "Misr"
 
 #. Official name for EGY
 msgid "Arab Republic of Egypt"
-msgstr ""
+msgstr "Misr Arab Respublikasi"
 
 #. Name for ERI
 msgid "Eritrea"
@@ -465,11 +469,11 @@ msgstr "Eritreya"
 
 #. Official name for ERI
 msgid "the State of Eritrea"
-msgstr ""
+msgstr "Eritreya Davlati"
 
 #. Name for ESH
 msgid "Western Sahara"
-msgstr "Gʻarbiy sahroi kabir"
+msgstr "Ğarbiy Sahroyi Kabir"
 
 #. Name for ESP
 msgid "Spain"
@@ -477,15 +481,15 @@ msgstr "Ispaniya"
 
 #. Official name for ESP
 msgid "Kingdom of Spain"
-msgstr ""
+msgstr "Ispaniya Qirolligi"
 
 #. Name for EST
 msgid "Estonia"
-msgstr ""
+msgstr "Estoniya"
 
 #. Official name for EST
 msgid "Republic of Estonia"
-msgstr ""
+msgstr "Estoniya Respublikasi"
 
 #. Name for ETH
 msgid "Ethiopia"
@@ -493,15 +497,15 @@ msgstr "Efiopiya"
 
 #. Official name for ETH
 msgid "Federal Democratic Republic of Ethiopia"
-msgstr ""
+msgstr "Efiopiya Federativ Demokratik Respublikasi"
 
 #. Name for FIN
 msgid "Finland"
-msgstr "Finlandiya"
+msgstr "Finlyandiya"
 
 #. Official name for FIN
 msgid "Republic of Finland"
-msgstr ""
+msgstr "Finlyandiya Respublikasi"
 
 #. Name for FJI
 msgid "Fiji"
@@ -509,11 +513,11 @@ msgstr "Fiji"
 
 #. Official name for FJI
 msgid "Republic of Fiji"
-msgstr ""
+msgstr "Fiji Respublikasi"
 
 #. Name for FLK
 msgid "Falkland Islands (Malvinas)"
-msgstr ""
+msgstr "Folklend orollari (Malvin orollari)"
 
 #. Name for FRA
 msgid "France"
@@ -521,7 +525,7 @@ msgstr "Fransiya"
 
 #. Official name for FRA
 msgid "French Republic"
-msgstr ""
+msgstr "Fransiya Respublikasi"
 
 #. Name for FRO
 msgid "Faroe Islands"
@@ -529,11 +533,11 @@ msgstr "Farer orollari"
 
 #. Name for FSM
 msgid "Micronesia, Federated States of"
-msgstr ""
+msgstr "Mikroneziya Federativ Ştatlari"
 
 #. Official name for FSM
 msgid "Federated States of Micronesia"
-msgstr "Mikroneziya Federativ Shtatlari"
+msgstr "Mikroneziya Federativ Ştatlari"
 
 #. Name for GAB
 msgid "Gabon"
@@ -541,23 +545,23 @@ msgstr "Gabon"
 
 #. Official name for GAB
 msgid "Gabonese Republic"
-msgstr ""
+msgstr "Gabon Respublikasi"
 
 #. Name for GBR
 msgid "United Kingdom"
-msgstr "Birlashgan Qirollik"
+msgstr "Birlaşgan Qirollik"
 
 #. Official name for GBR
 msgid "United Kingdom of Great Britain and Northern Ireland"
-msgstr ""
+msgstr "Buyuk Britaniya va Şimoliy Irlandiya Birlaşgan Qirolligi"
 
 #. Name for GEO
 msgid "Georgia"
-msgstr "Gurjiston"
+msgstr "Gruziya"
 
 #. Name for GGY
 msgid "Guernsey"
-msgstr ""
+msgstr "Gernsi"
 
 #. Name for GHA
 msgid "Ghana"
@@ -565,7 +569,7 @@ msgstr "Gana"
 
 #. Official name for GHA
 msgid "Republic of Ghana"
-msgstr ""
+msgstr "Gana Respublikasi"
 
 #. Name for GIB
 msgid "Gibraltar"
@@ -577,7 +581,7 @@ msgstr "Gvineya"
 
 #. Official name for GIN
 msgid "Republic of Guinea"
-msgstr ""
+msgstr "Gvineya Respublikasi"
 
 #. Name for GLP
 msgid "Guadeloupe"
@@ -585,13 +589,11 @@ msgstr "Gvadelupa"
 
 #. Name for GMB
 msgid "Gambia"
-msgstr ""
+msgstr "Gambiya"
 
 #. Official name for GMB
-#, fuzzy
-#| msgid "Republic of the Congo"
 msgid "Republic of the Gambia"
-msgstr "Kongo Respublikasi"
+msgstr "Gambiya Respublikasi"
 
 #. Name for GNB
 msgid "Guinea-Bissau"
@@ -599,23 +601,23 @@ msgstr "Gvineya-Bissau"
 
 #. Official name for GNB
 msgid "Republic of Guinea-Bissau"
-msgstr ""
+msgstr "Gvineya-Bisau Respublikasi"
 
 #. Name for GNQ
 msgid "Equatorial Guinea"
-msgstr "Ekvatorli Gvineya"
+msgstr "Ekvatorial Gvineya"
 
 #. Official name for GNQ
 msgid "Republic of Equatorial Guinea"
-msgstr ""
+msgstr "Ekvatorial Gvineya Respublikasi"
 
 #. Name for GRC
 msgid "Greece"
-msgstr "Yunoniston"
+msgstr "Gretsiya"
 
 #. Official name for GRC
 msgid "Hellenic Republic"
-msgstr ""
+msgstr "Gretsiya Respublikasi"
 
 #. Name for GRD
 msgid "Grenada"
@@ -631,7 +633,7 @@ msgstr "Gvatemala"
 
 #. Official name for GTM
 msgid "Republic of Guatemala"
-msgstr ""
+msgstr "Gvatemala Respublikasi"
 
 #. Name for GUF
 msgid "French Guiana"
@@ -647,7 +649,7 @@ msgstr "Gayana"
 
 #. Official name for GUY
 msgid "Republic of Guyana"
-msgstr ""
+msgstr "Gayana Respublikasi"
 
 #. Name for HKG
 msgid "Hong Kong"
@@ -655,11 +657,12 @@ msgstr "Gonkong"
 
 #. Official name for HKG
 msgid "Hong Kong Special Administrative Region of China"
-msgstr ""
+msgstr "Gonkong, Xitoyning maxsus ma’muriy rayoni"
 
 #. Name for HMD
+#, fuzzy
 msgid "Heard Island and McDonald Islands"
-msgstr ""
+msgstr "Herd oroli va Makdonald orollari"
 
 #. Name for HND
 msgid "Honduras"
@@ -667,7 +670,7 @@ msgstr "Gonduras"
 
 #. Official name for HND
 msgid "Republic of Honduras"
-msgstr ""
+msgstr "Gonduras Respublikasi"
 
 #. Name for HRV
 msgid "Croatia"
@@ -675,7 +678,7 @@ msgstr "Xorvatiya"
 
 #. Official name for HRV
 msgid "Republic of Croatia"
-msgstr ""
+msgstr "Xorvatiya Respublikasi"
 
 #. Name for HTI
 msgid "Haiti"
@@ -683,11 +686,11 @@ msgstr "Gaiti"
 
 #. Official name for HTI
 msgid "Republic of Haiti"
-msgstr ""
+msgstr "Gaiti Respublikasi"
 
 #. Name for HUN, Official name for HUN
 msgid "Hungary"
-msgstr "Mojariston"
+msgstr "Vengriya"
 
 #. Name for IDN
 msgid "Indonesia"
@@ -695,11 +698,11 @@ msgstr "Indoneziya"
 
 #. Official name for IDN
 msgid "Republic of Indonesia"
-msgstr ""
+msgstr "Indoneziya Respublikasi"
 
 #. Name for IMN
 msgid "Isle of Man"
-msgstr ""
+msgstr "Man oroli"
 
 #. Name for IND
 msgid "India"
@@ -707,11 +710,11 @@ msgstr "Hindiston"
 
 #. Official name for IND
 msgid "Republic of India"
-msgstr ""
+msgstr "Hindiston Respublikasi"
 
 #. Name for IOT
 msgid "British Indian Ocean Territory"
-msgstr ""
+msgstr "Britaniyaning Hind okeanidagi hududi"
 
 #. Name for IRL
 msgid "Ireland"
@@ -719,15 +722,15 @@ msgstr "Irlandiya"
 
 #. Name for IRN
 msgid "Iran, Islamic Republic of"
-msgstr ""
+msgstr "Eron Islom Respublikasi"
 
 #. Official name for IRN
 msgid "Islamic Republic of Iran"
-msgstr ""
+msgstr "Eron Islom Respublikasi"
 
 #. Common name for IRN
 msgid "Iran"
-msgstr ""
+msgstr "Eron"
 
 #. Name for IRQ
 msgid "Iraq"
@@ -735,7 +738,7 @@ msgstr "Iroq"
 
 #. Official name for IRQ
 msgid "Republic of Iraq"
-msgstr ""
+msgstr "Iroq Respublikasi"
 
 #. Name for ISL
 msgid "Iceland"
@@ -743,7 +746,7 @@ msgstr "Islandiya"
 
 #. Official name for ISL
 msgid "Republic of Iceland"
-msgstr ""
+msgstr "Islandiya Respublikasi"
 
 #. Name for ISR
 msgid "Israel"
@@ -751,7 +754,7 @@ msgstr "Isroil"
 
 #. Official name for ISR
 msgid "State of Israel"
-msgstr ""
+msgstr "Isroil Davlati"
 
 #. Name for ITA
 msgid "Italy"
@@ -759,15 +762,16 @@ msgstr "Italiya"
 
 #. Official name for ITA
 msgid "Italian Republic"
-msgstr ""
+msgstr "Italiya Respublikasi"
 
 #. Name for JAM
 msgid "Jamaica"
 msgstr "Yamayka"
 
 #. Name for JEY
+#, fuzzy
 msgid "Jersey"
-msgstr ""
+msgstr "Jersi"
 
 #. Name for JOR
 msgid "Jordan"
@@ -775,7 +779,7 @@ msgstr "Iordaniya"
 
 #. Official name for JOR
 msgid "Hashemite Kingdom of Jordan"
-msgstr ""
+msgstr "Iordaniya Hoşimiylar Qirolligi"
 
 #. Name for JPN
 msgid "Japan"
@@ -783,11 +787,11 @@ msgstr "Yaponiya"
 
 #. Name for KAZ
 msgid "Kazakhstan"
-msgstr "Qozogʻiston"
+msgstr "Qozoğiston"
 
 #. Official name for KAZ
 msgid "Republic of Kazakhstan"
-msgstr ""
+msgstr "Qozoğiston Respublikasi"
 
 #. Name for KEN
 msgid "Kenya"
@@ -795,15 +799,15 @@ msgstr "Keniya"
 
 #. Official name for KEN
 msgid "Republic of Kenya"
-msgstr ""
+msgstr "Keniya Respublikasi"
 
 #. Name for KGZ
 msgid "Kyrgyzstan"
-msgstr "Qirgʻiziston"
+msgstr "Qirğiziston"
 
 #. Official name for KGZ
 msgid "Kyrgyz Republic"
-msgstr ""
+msgstr "Qirğiz Respublikasi"
 
 #. Name for KHM
 msgid "Cambodia"
@@ -811,7 +815,7 @@ msgstr "Kambodja"
 
 #. Official name for KHM
 msgid "Kingdom of Cambodia"
-msgstr ""
+msgstr "Kambodja Qirolligi"
 
 #. Name for KIR
 msgid "Kiribati"
@@ -819,7 +823,7 @@ msgstr "Kiribati"
 
 #. Official name for KIR
 msgid "Republic of Kiribati"
-msgstr ""
+msgstr "Kiribati Respublikasi"
 
 #. Name for KNA
 msgid "Saint Kitts and Nevis"
@@ -827,13 +831,11 @@ msgstr "Saint Kitts va Nevis"
 
 #. Name for KOR
 msgid "Korea, Republic of"
-msgstr ""
+msgstr "Koreya Respublikasi"
 
 #. Common name for KOR
-#, fuzzy
-#| msgid "South Africa"
 msgid "South Korea"
-msgstr "Janubiy Afrika Respublikasi"
+msgstr "Janubiy Koreya"
 
 #. Name for KWT
 msgid "Kuwait"
@@ -841,15 +843,15 @@ msgstr "Quvayt"
 
 #. Official name for KWT
 msgid "State of Kuwait"
-msgstr ""
+msgstr "Quvayt Davlati"
 
 #. Name for LAO
 msgid "Lao People's Democratic Republic"
-msgstr ""
+msgstr "Laos Xalq Demokratik Respublikasi"
 
 #. Common name for LAO
 msgid "Laos"
-msgstr ""
+msgstr "Laos"
 
 #. Name for LBN
 msgid "Lebanon"
@@ -857,7 +859,7 @@ msgstr "Livan"
 
 #. Official name for LBN
 msgid "Lebanese Republic"
-msgstr ""
+msgstr "Livan Respublikasi"
 
 #. Name for LBR
 msgid "Liberia"
@@ -865,7 +867,7 @@ msgstr "Liberiya"
 
 #. Official name for LBR
 msgid "Republic of Liberia"
-msgstr ""
+msgstr "Liberiya Respublikasi"
 
 #. Name for LBY, Official name for LBY
 msgid "Libya"
@@ -877,19 +879,19 @@ msgstr "Saint Lucia"
 
 #. Name for LIE
 msgid "Liechtenstein"
-msgstr "Lixtenshteyn"
+msgstr "Lixtenşteyn"
 
 #. Official name for LIE
 msgid "Principality of Liechtenstein"
-msgstr ""
+msgstr "Lixtenşteyn Knyazligi"
 
 #. Name for LKA
 msgid "Sri Lanka"
-msgstr "Shri-Lanka"
+msgstr "Şri-Lanka"
 
 #. Official name for LKA
 msgid "Democratic Socialist Republic of Sri Lanka"
-msgstr ""
+msgstr "Şri-Lanka Demokratik Sotsialistik Respublikasi"
 
 #. Name for LSO
 msgid "Lesotho"
@@ -897,7 +899,7 @@ msgstr "Lesoto"
 
 #. Official name for LSO
 msgid "Kingdom of Lesotho"
-msgstr ""
+msgstr "Lesoto Qirolligi"
 
 #. Name for LTU
 msgid "Lithuania"
@@ -905,7 +907,7 @@ msgstr "Litva"
 
 #. Official name for LTU
 msgid "Republic of Lithuania"
-msgstr ""
+msgstr "Litva Respublikasi"
 
 #. Name for LUX
 msgid "Luxembourg"
@@ -913,7 +915,7 @@ msgstr "Lyuksemburg"
 
 #. Official name for LUX
 msgid "Grand Duchy of Luxembourg"
-msgstr ""
+msgstr "Lyuksemburg Buyuk Gersogligi"
 
 #. Name for LVA
 msgid "Latvia"
@@ -921,27 +923,27 @@ msgstr "Latviya"
 
 #. Official name for LVA
 msgid "Republic of Latvia"
-msgstr ""
+msgstr "Latviya Respublikasi"
 
 #. Name for MAC
 msgid "Macao"
-msgstr ""
+msgstr "Makao"
 
 #. Official name for MAC
 msgid "Macao Special Administrative Region of China"
-msgstr ""
+msgstr "Makao, Xitoyning maxsus ma’muriy rayoni"
 
 #. Name for MAF
 msgid "Saint Martin (French part)"
-msgstr ""
+msgstr "Sen-Marten (Fransiya qismi)"
 
 #. Name for MAR
 msgid "Morocco"
-msgstr "Marokash"
+msgstr "Marokaş"
 
 #. Official name for MAR
 msgid "Kingdom of Morocco"
-msgstr ""
+msgstr "Marokaş Qirolligi"
 
 #. Name for MCO
 msgid "Monaco"
@@ -949,15 +951,15 @@ msgstr "Monako"
 
 #. Official name for MCO
 msgid "Principality of Monaco"
-msgstr ""
+msgstr "Monako Knyazligi"
 
 #. Name for MDA
 msgid "Moldova, Republic of"
-msgstr ""
+msgstr "Moldova Respublikasi"
 
 #. Official name for MDA
 msgid "Republic of Moldova"
-msgstr ""
+msgstr "Moldova Respublikasi"
 
 #. Common name for MDA
 msgid "Moldova"
@@ -969,15 +971,15 @@ msgstr "Madagaskar"
 
 #. Official name for MDG
 msgid "Republic of Madagascar"
-msgstr ""
+msgstr "Madagaskar Respublikasi"
 
 #. Name for MDV
 msgid "Maldives"
-msgstr "Maldivalar"
+msgstr "Maldiv orollari"
 
 #. Official name for MDV
 msgid "Republic of Maldives"
-msgstr ""
+msgstr "Maldiv Respublikasi"
 
 #. Name for MEX
 msgid "Mexico"
@@ -985,27 +987,23 @@ msgstr "Meksika"
 
 #. Official name for MEX
 msgid "United Mexican States"
-msgstr ""
+msgstr "Meksika Qöşma Ştatlari"
 
 #. Name for MHL
 msgid "Marshall Islands"
-msgstr ""
+msgstr "Marşall orollari"
 
 #. Official name for MHL
 msgid "Republic of the Marshall Islands"
-msgstr ""
+msgstr "Marşall Orollari Respublikasi"
 
 #. Name for MKD
-#, fuzzy
-#| msgid "New Caledonia"
 msgid "North Macedonia"
-msgstr "Yangi kaledoniya"
+msgstr "Şimoliy Makedoniya"
 
 #. Official name for MKD
-#, fuzzy
-#| msgid "Republic of the Congo"
 msgid "Republic of North Macedonia"
-msgstr "Kongo Respublikasi"
+msgstr "Şimoliy Makedoniya Respublikasi"
 
 #. Name for MLI
 msgid "Mali"
@@ -1013,7 +1011,7 @@ msgstr "Mali"
 
 #. Official name for MLI
 msgid "Republic of Mali"
-msgstr ""
+msgstr "Mali Respublikasi"
 
 #. Name for MLT
 msgid "Malta"
@@ -1021,7 +1019,7 @@ msgstr "Malta"
 
 #. Official name for MLT
 msgid "Republic of Malta"
-msgstr ""
+msgstr "Malta Respublikasi"
 
 #. Name for MMR
 msgid "Myanmar"
@@ -1029,23 +1027,23 @@ msgstr "Birma"
 
 #. Official name for MMR
 msgid "Republic of Myanmar"
-msgstr ""
+msgstr "Myanma Respublikasi"
 
 #. Name for MNE, Official name for MNE
 msgid "Montenegro"
-msgstr "Chernogoriya"
+msgstr "Çernogoriya"
 
 #. Name for MNG
 msgid "Mongolia"
-msgstr "Moʻgʻuliston"
+msgstr "Mongoliya"
 
 #. Name for MNP
 msgid "Northern Mariana Islands"
-msgstr "Shimoliy Mariana orollari"
+msgstr "Şimoliy Mariana Orollari"
 
 #. Official name for MNP
 msgid "Commonwealth of the Northern Mariana Islands"
-msgstr ""
+msgstr "Şimoliy Mariana Orollari Hamdöstligi"
 
 #. Name for MOZ
 msgid "Mozambique"
@@ -1053,7 +1051,7 @@ msgstr "Mozambik"
 
 #. Official name for MOZ
 msgid "Republic of Mozambique"
-msgstr ""
+msgstr "Mozambik Respublikasi"
 
 #. Name for MRT
 msgid "Mauritania"
@@ -1061,23 +1059,23 @@ msgstr "Mavritaniya"
 
 #. Official name for MRT
 msgid "Islamic Republic of Mauritania"
-msgstr ""
+msgstr "Mavritaniya Islom Respublikasi"
 
 #. Name for MSR
 msgid "Montserrat"
-msgstr ""
+msgstr "Montserrat"
 
 #. Name for MTQ
 msgid "Martinique"
-msgstr ""
+msgstr "Martinika"
 
 #. Name for MUS
 msgid "Mauritius"
-msgstr "Mavritsiya"
+msgstr "Mavrikiy"
 
 #. Official name for MUS
 msgid "Republic of Mauritius"
-msgstr ""
+msgstr "Mavrikiy Respublikasi"
 
 #. Name for MWI
 msgid "Malawi"
@@ -1085,7 +1083,7 @@ msgstr "Malavi"
 
 #. Official name for MWI
 msgid "Republic of Malawi"
-msgstr ""
+msgstr "Malavi Respublikasi"
 
 #. Name for MYS
 msgid "Malaysia"
@@ -1101,11 +1099,11 @@ msgstr "Namibiya"
 
 #. Official name for NAM
 msgid "Republic of Namibia"
-msgstr ""
+msgstr "Namibiya Respublikasi"
 
 #. Name for NCL
 msgid "New Caledonia"
-msgstr "Yangi kaledoniya"
+msgstr "Yangi Kaledoniya"
 
 #. Name for NER
 msgid "Niger"
@@ -1113,11 +1111,11 @@ msgstr "Niger"
 
 #. Official name for NER
 msgid "Republic of the Niger"
-msgstr ""
+msgstr "Niger Respublikasi"
 
 #. Name for NFK
 msgid "Norfolk Island"
-msgstr ""
+msgstr "Norfolk oroli"
 
 #. Name for NGA
 msgid "Nigeria"
@@ -1125,7 +1123,7 @@ msgstr "Nigeriya"
 
 #. Official name for NGA
 msgid "Federal Republic of Nigeria"
-msgstr ""
+msgstr "Nigeriya Federativ Respublikasi"
 
 #. Name for NIC
 msgid "Nicaragua"
@@ -1133,19 +1131,19 @@ msgstr "Nikaragua"
 
 #. Official name for NIC
 msgid "Republic of Nicaragua"
-msgstr ""
+msgstr "Nikaragua Respublikasi"
 
 #. Name for NIU, Official name for NIU
 msgid "Niue"
-msgstr ""
+msgstr "Niue"
 
 #. Name for NLD
 msgid "Netherlands"
-msgstr "Niderlandlar"
+msgstr "Niderlandiya"
 
 #. Official name for NLD
 msgid "Kingdom of the Netherlands"
-msgstr ""
+msgstr "Niderlandiya Qirolligi"
 
 #. Name for NOR
 msgid "Norway"
@@ -1153,7 +1151,7 @@ msgstr "Norvegiya"
 
 #. Official name for NOR
 msgid "Kingdom of Norway"
-msgstr ""
+msgstr "Norvegiya Qirolligi"
 
 #. Name for NPL
 msgid "Nepal"
@@ -1161,7 +1159,7 @@ msgstr "Nepal"
 
 #. Official name for NPL
 msgid "Federal Democratic Republic of Nepal"
-msgstr ""
+msgstr "Nepal Federativ Demokratik Respublikasi"
 
 #. Name for NRU
 msgid "Nauru"
@@ -1169,7 +1167,7 @@ msgstr "Nauru"
 
 #. Official name for NRU
 msgid "Republic of Nauru"
-msgstr ""
+msgstr "Nauru Respublikasi"
 
 #. Name for NZL
 msgid "New Zealand"
@@ -1181,7 +1179,7 @@ msgstr "Oman"
 
 #. Official name for OMN
 msgid "Sultanate of Oman"
-msgstr ""
+msgstr "Ummon Sultonligi"
 
 #. Name for PAK
 msgid "Pakistan"
@@ -1189,7 +1187,7 @@ msgstr "Pokiston"
 
 #. Official name for PAK
 msgid "Islamic Republic of Pakistan"
-msgstr ""
+msgstr "Pokiston Islom Respublikasi"
 
 #. Name for PAN
 msgid "Panama"
@@ -1197,11 +1195,11 @@ msgstr "Panama"
 
 #. Official name for PAN
 msgid "Republic of Panama"
-msgstr ""
+msgstr "Panama Respublikasi"
 
 #. Name for PCN
 msgid "Pitcairn"
-msgstr ""
+msgstr "Pitkern"
 
 #. Name for PER
 msgid "Peru"
@@ -1209,7 +1207,7 @@ msgstr "Peru"
 
 #. Official name for PER
 msgid "Republic of Peru"
-msgstr ""
+msgstr "Peru Respublikasi"
 
 #. Name for PHL
 msgid "Philippines"
@@ -1217,7 +1215,7 @@ msgstr "Filippin"
 
 #. Official name for PHL
 msgid "Republic of the Philippines"
-msgstr ""
+msgstr "Filippin Respublikasi"
 
 #. Name for PLW
 msgid "Palau"
@@ -1225,7 +1223,7 @@ msgstr "Palau"
 
 #. Official name for PLW
 msgid "Republic of Palau"
-msgstr ""
+msgstr "Palau Respublikasi"
 
 #. Name for PNG
 msgid "Papua New Guinea"
@@ -1233,15 +1231,15 @@ msgstr "Papua Yangi Gvineya"
 
 #. Official name for PNG
 msgid "Independent State of Papua New Guinea"
-msgstr ""
+msgstr "Papua Yangi Gvineya Mustaqil Davlati"
 
 #. Name for POL
 msgid "Poland"
-msgstr "Polsha"
+msgstr "Polşa"
 
 #. Official name for POL
 msgid "Republic of Poland"
-msgstr ""
+msgstr "Polşa Respublikasi"
 
 #. Name for PRI
 msgid "Puerto Rico"
@@ -1249,17 +1247,15 @@ msgstr "Puerto-Riko"
 
 #. Name for PRK
 msgid "Korea, Democratic People's Republic of"
-msgstr ""
+msgstr "Koreya Xalq Demokratik Respublikasi"
 
 #. Official name for PRK
 msgid "Democratic People's Republic of Korea"
-msgstr ""
+msgstr "Koreya Xalq Demokratik Respublikasi"
 
 #. Common name for PRK
-#, fuzzy
-#| msgid "New Caledonia"
 msgid "North Korea"
-msgstr "Yangi kaledoniya"
+msgstr "Şimoliy Koreya"
 
 #. Name for PRT
 msgid "Portugal"
@@ -1267,7 +1263,7 @@ msgstr "Portugaliya"
 
 #. Official name for PRT
 msgid "Portuguese Republic"
-msgstr ""
+msgstr "Portugaliya Respublikasi"
 
 #. Name for PRY
 msgid "Paraguay"
@@ -1275,19 +1271,19 @@ msgstr "Paragvay"
 
 #. Official name for PRY
 msgid "Republic of Paraguay"
-msgstr ""
+msgstr "Paragvay Respublikasi"
 
 #. Name for PSE
 msgid "Palestine, State of"
-msgstr ""
+msgstr "Falastin Davlati"
 
 #. Official name for PSE
 msgid "the State of Palestine"
-msgstr ""
+msgstr "Falastin Davlati"
 
 #. Name for PYF
 msgid "French Polynesia"
-msgstr ""
+msgstr "Fransuz Polineziyasi"
 
 #. Name for QAT
 msgid "Qatar"
@@ -1295,11 +1291,11 @@ msgstr "Qatar"
 
 #. Official name for QAT
 msgid "State of Qatar"
-msgstr ""
+msgstr "Qatar Davlati"
 
 #. Name for REU
 msgid "Réunion"
-msgstr ""
+msgstr "Reyunion"
 
 #. Name for ROU
 msgid "Romania"
@@ -1307,7 +1303,7 @@ msgstr "Ruminiya"
 
 #. Name for RUS
 msgid "Russian Federation"
-msgstr ""
+msgstr "Rossiya Federatsiyasi"
 
 #. Name for RWA
 msgid "Rwanda"
@@ -1315,7 +1311,7 @@ msgstr "Ruanda"
 
 #. Official name for RWA
 msgid "Rwandese Republic"
-msgstr ""
+msgstr "Ruanda Respublikasi"
 
 #. Name for SAU
 msgid "Saudi Arabia"
@@ -1323,7 +1319,7 @@ msgstr "Saudiya Arabistoni"
 
 #. Official name for SAU
 msgid "Kingdom of Saudi Arabia"
-msgstr ""
+msgstr "Saudiya Arabistoni Qirolligi"
 
 #. Name for SDN
 msgid "Sudan"
@@ -1331,7 +1327,7 @@ msgstr "Sudan"
 
 #. Official name for SDN
 msgid "Republic of the Sudan"
-msgstr ""
+msgstr "Sudan Respublikasi"
 
 #. Name for SEN
 msgid "Senegal"
@@ -1339,7 +1335,7 @@ msgstr "Senegal"
 
 #. Official name for SEN
 msgid "Republic of Senegal"
-msgstr ""
+msgstr "Senegal Respublikasi"
 
 #. Name for SGP
 msgid "Singapore"
@@ -1347,19 +1343,20 @@ msgstr "Singapur"
 
 #. Official name for SGP
 msgid "Republic of Singapore"
-msgstr ""
+msgstr "Singapur Respublikasi"
 
 #. Name for SGS
 msgid "South Georgia and the South Sandwich Islands"
-msgstr ""
+msgstr "Janubiy Georgiya va Janubiy Sendviç orollari"
 
 #. Name for SHN
 msgid "Saint Helena, Ascension and Tristan da Cunha"
-msgstr ""
+msgstr "Muqaddas Yelena oroli, Vozneseniye va Tristan da Kunya"
 
 #. Name for SJM
+#, fuzzy
 msgid "Svalbard and Jan Mayen"
-msgstr ""
+msgstr "Svalbard va Yan Mayen"
 
 #. Name for SLB
 msgid "Solomon Islands"
@@ -1371,7 +1368,7 @@ msgstr "Syerra Leone"
 
 #. Official name for SLE
 msgid "Republic of Sierra Leone"
-msgstr ""
+msgstr "Syerra-Leone Respublikasi"
 
 #. Name for SLV
 msgid "El Salvador"
@@ -1379,7 +1376,7 @@ msgstr "El Salvador"
 
 #. Official name for SLV
 msgid "Republic of El Salvador"
-msgstr ""
+msgstr "El Salvador Respublikasi"
 
 #. Name for SMR
 msgid "San Marino"
@@ -1387,7 +1384,7 @@ msgstr "San Marino"
 
 #. Official name for SMR
 msgid "Republic of San Marino"
-msgstr ""
+msgstr "San-Marino Respublikasi"
 
 #. Name for SOM
 msgid "Somalia"
@@ -1395,7 +1392,7 @@ msgstr "Somali"
 
 #. Official name for SOM
 msgid "Federal Republic of Somalia"
-msgstr ""
+msgstr "Somali Federativ Respublikasi"
 
 #. Name for SPM
 msgid "Saint Pierre and Miquelon"
@@ -1407,7 +1404,7 @@ msgstr "Serbiya"
 
 #. Official name for SRB
 msgid "Republic of Serbia"
-msgstr ""
+msgstr "Serbiya Respublikasi"
 
 #. Name for SSD
 msgid "South Sudan"
@@ -1415,7 +1412,7 @@ msgstr "Janubiy Sudan"
 
 #. Official name for SSD
 msgid "Republic of South Sudan"
-msgstr ""
+msgstr "Janubiy Sudan Respublikasi"
 
 #. Name for STP
 msgid "Sao Tome and Principe"
@@ -1423,7 +1420,7 @@ msgstr "San-Tome va Prinsipi"
 
 #. Official name for STP
 msgid "Democratic Republic of Sao Tome and Principe"
-msgstr ""
+msgstr "San Tome va Prinsipi Demokratik Respublikasi"
 
 #. Name for SUR
 msgid "Suriname"
@@ -1431,7 +1428,7 @@ msgstr "Surinam"
 
 #. Official name for SUR
 msgid "Republic of Suriname"
-msgstr ""
+msgstr "Surinam Respublikasi"
 
 #. Name for SVK
 msgid "Slovakia"
@@ -1439,7 +1436,7 @@ msgstr "Slovakiya"
 
 #. Official name for SVK
 msgid "Slovak Republic"
-msgstr ""
+msgstr "Slovakiya Respublikasi"
 
 #. Name for SVN
 msgid "Slovenia"
@@ -1447,55 +1444,56 @@ msgstr "Sloveniya"
 
 #. Official name for SVN
 msgid "Republic of Slovenia"
-msgstr ""
+msgstr "Sloveniya Respublikasi"
 
 #. Name for SWE
 msgid "Sweden"
-msgstr "Shvetsiya"
+msgstr "Şvetsiya"
 
 #. Official name for SWE
 msgid "Kingdom of Sweden"
-msgstr ""
+msgstr "Şvetsiya Qirolligi"
 
 #. Name for SWZ
 msgid "Eswatini"
-msgstr ""
+msgstr "Esvatini"
 
 #. Official name for SWZ
 msgid "Kingdom of Eswatini"
-msgstr ""
+msgstr "Esvatini Qirolligi"
 
 #. Name for SXM, Official name for SXM
+#, fuzzy
 msgid "Sint Maarten (Dutch part)"
-msgstr ""
+msgstr "Sint Maarten (Niderlandiya qismi)"
 
 #. Name for SYC
 msgid "Seychelles"
-msgstr "Seyshell orollari"
+msgstr "Seyşell orollari"
 
 #. Official name for SYC
 msgid "Republic of Seychelles"
-msgstr ""
+msgstr "Seyşel Orollari Respublikasi"
 
 #. Name for SYR
 msgid "Syrian Arab Republic"
-msgstr ""
+msgstr "Suriya Arab Respublikasi"
 
 #. Common name for SYR
 msgid "Syria"
-msgstr ""
+msgstr "Suriya"
 
 #. Name for TCA
 msgid "Turks and Caicos Islands"
-msgstr "Terks va Kaykos orollari"
+msgstr "Turks va Kaykos orollari"
 
 #. Name for TCD
 msgid "Chad"
-msgstr "Chad"
+msgstr "Çad"
 
 #. Official name for TCD
 msgid "Republic of Chad"
-msgstr ""
+msgstr "Çad Respublikasi"
 
 #. Name for TGO
 msgid "Togo"
@@ -1503,7 +1501,7 @@ msgstr "Togo"
 
 #. Official name for TGO
 msgid "Togolese Republic"
-msgstr ""
+msgstr "Togo Respublikasi"
 
 #. Name for THA
 msgid "Thailand"
@@ -1511,7 +1509,7 @@ msgstr "Tailand"
 
 #. Official name for THA
 msgid "Kingdom of Thailand"
-msgstr ""
+msgstr "Tailand Qirolligi"
 
 #. Name for TJK
 msgid "Tajikistan"
@@ -1519,11 +1517,11 @@ msgstr "Tojikiston"
 
 #. Official name for TJK
 msgid "Republic of Tajikistan"
-msgstr ""
+msgstr "Tojikiston Respublikasi"
 
 #. Name for TKL
 msgid "Tokelau"
-msgstr ""
+msgstr "Tokelau"
 
 #. Name for TKM
 msgid "Turkmenistan"
@@ -1531,11 +1529,11 @@ msgstr "Turkmaniston"
 
 #. Name for TLS
 msgid "Timor-Leste"
-msgstr ""
+msgstr "Şarqiy Timor"
 
 #. Official name for TLS
 msgid "Democratic Republic of Timor-Leste"
-msgstr ""
+msgstr "Şarqiy Timor Demokratik Respublikasi"
 
 #. Name for TON
 msgid "Tonga"
@@ -1543,7 +1541,7 @@ msgstr "Tonga"
 
 #. Official name for TON
 msgid "Kingdom of Tonga"
-msgstr ""
+msgstr "Tonga Qirolligi"
 
 #. Name for TTO
 msgid "Trinidad and Tobago"
@@ -1551,7 +1549,7 @@ msgstr "Trinidad va Tobago"
 
 #. Official name for TTO
 msgid "Republic of Trinidad and Tobago"
-msgstr ""
+msgstr "Trinidad va Tobago Respublikasi"
 
 #. Name for TUN
 msgid "Tunisia"
@@ -1559,17 +1557,15 @@ msgstr "Tunis"
 
 #. Official name for TUN
 msgid "Republic of Tunisia"
-msgstr ""
+msgstr "Tunis Respublikasi"
 
 #. Name for TUR
 msgid "Türkiye"
-msgstr ""
+msgstr "Turkiya"
 
 #. Official name for TUR
-#, fuzzy
-#| msgid "Republic of the Congo"
 msgid "Republic of Türkiye"
-msgstr "Kongo Respublikasi"
+msgstr "Turkiya Respublikasi"
 
 #. Name for TUV
 msgid "Tuvalu"
@@ -1577,7 +1573,7 @@ msgstr "Tuvalu"
 
 #. Name for TWN, Official name for TWN
 msgid "Taiwan, Province of China"
-msgstr ""
+msgstr "Tayvan, Xitoy provinsiyasi"
 
 #. Common name for TWN
 msgid "Taiwan"
@@ -1585,11 +1581,11 @@ msgstr "Xitoy Respublikasi"
 
 #. Name for TZA
 msgid "Tanzania, United Republic of"
-msgstr ""
+msgstr "Tanzaniya Birlaşgan Respublikasi"
 
 #. Official name for TZA
 msgid "United Republic of Tanzania"
-msgstr ""
+msgstr "Tanzaniya Birlaşgan Respublikasi"
 
 #. Common name for TZA
 msgid "Tanzania"
@@ -1601,7 +1597,7 @@ msgstr "Uganda"
 
 #. Official name for UGA
 msgid "Republic of Uganda"
-msgstr ""
+msgstr "Uganda Respublikasi"
 
 #. Name for UKR
 msgid "Ukraine"
@@ -1609,7 +1605,7 @@ msgstr "Ukraina"
 
 #. Name for UMI
 msgid "United States Minor Outlying Islands"
-msgstr ""
+msgstr "AQŞʼning kiçik çekka orollari"
 
 #. Name for URY
 msgid "Uruguay"
@@ -1617,27 +1613,28 @@ msgstr "Urugvay"
 
 #. Official name for URY
 msgid "Eastern Republic of Uruguay"
-msgstr ""
+msgstr "Urugvay Şarqiy Respublikasi"
 
 #. Name for USA
 msgid "United States"
-msgstr ""
+msgstr "Amerika Qöşma Ştatlari"
 
 #. Official name for USA
 msgid "United States of America"
-msgstr "Amerika Qoʻshma Shtatlari"
+msgstr "Amerika Qöşma Ştatlari"
 
 #. Name for UZB
 msgid "Uzbekistan"
-msgstr "Oʻzbekiston"
+msgstr "Özbekiston"
 
 #. Official name for UZB
 msgid "Republic of Uzbekistan"
-msgstr ""
+msgstr "Özbekiston Respublikasi"
 
 #. Name for VAT
+#, fuzzy
 msgid "Holy See (Vatican City State)"
-msgstr ""
+msgstr "Vatikan şahar-davlati"
 
 #. Name for VCT
 msgid "Saint Vincent and the Grenadines"
@@ -1645,11 +1642,11 @@ msgstr "Sent Vinsent va Grenadinlar"
 
 #. Name for VEN
 msgid "Venezuela, Bolivarian Republic of"
-msgstr ""
+msgstr "Venesuela Bolivar Respublikasi"
 
 #. Official name for VEN
 msgid "Bolivarian Republic of Venezuela"
-msgstr ""
+msgstr "Venesuela Bolivar Respublikasi"
 
 #. Common name for VEN
 msgid "Venezuela"
@@ -1657,27 +1654,27 @@ msgstr "Venesuela"
 
 #. Name for VGB
 msgid "Virgin Islands, British"
-msgstr ""
+msgstr "Virgin orollari, Britaniya"
 
 #. Official name for VGB
 msgid "British Virgin Islands"
-msgstr ""
+msgstr "Britaniya Virgin Orollari"
 
 #. Name for VIR
 msgid "Virgin Islands, U.S."
-msgstr ""
+msgstr "Virgin orollari, AQŞ"
 
 #. Official name for VIR
 msgid "Virgin Islands of the United States"
-msgstr ""
+msgstr "AQŞ Virgin Orollari"
 
 #. Name for VNM
 msgid "Viet Nam"
-msgstr ""
+msgstr "Vyetnam"
 
 #. Official name for VNM
 msgid "Socialist Republic of Viet Nam"
-msgstr ""
+msgstr "Vyetnam Sotsialistik Respublikasi"
 
 #. Common name for VNM
 msgid "Vietnam"
@@ -1689,11 +1686,11 @@ msgstr "Vanuatu"
 
 #. Official name for VUT
 msgid "Republic of Vanuatu"
-msgstr ""
+msgstr "Vanuatu Respublikasi"
 
 #. Name for WLF
 msgid "Wallis and Futuna"
-msgstr ""
+msgstr "Uollis va Futuna"
 
 #. Name for WSM
 msgid "Samoa"
@@ -1701,7 +1698,7 @@ msgstr "Samoa"
 
 #. Official name for WSM
 msgid "Independent State of Samoa"
-msgstr ""
+msgstr "Samoa Mustaqil Davlati"
 
 #. Name for YEM
 msgid "Yemen"
@@ -1709,7 +1706,7 @@ msgstr "Yaman"
 
 #. Official name for YEM
 msgid "Republic of Yemen"
-msgstr ""
+msgstr "Yaman Respublikasi"
 
 #. Name for ZAF
 msgid "South Africa"
@@ -1717,7 +1714,7 @@ msgstr "Janubiy Afrika Respublikasi"
 
 #. Official name for ZAF
 msgid "Republic of South Africa"
-msgstr ""
+msgstr "Janubiy Afrika Respublikasi"
 
 #. Name for ZMB
 msgid "Zambia"
@@ -1725,7 +1722,7 @@ msgstr "Zambiya"
 
 #. Official name for ZMB
 msgid "Republic of Zambia"
-msgstr ""
+msgstr "Zambiya Respublikasi"
 
 #. Name for ZWE
 msgid "Zimbabwe"
@@ -1733,4 +1730,4 @@ msgstr "Zimbabve"
 
 #. Official name for ZWE
 msgid "Republic of Zimbabwe"
-msgstr ""
+msgstr "Zimbabve Respublikasi"

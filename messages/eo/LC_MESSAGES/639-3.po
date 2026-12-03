@@ -7,22 +7,24 @@
 # SPDX-FileCopyrightText: 2002 Alastair McKinstry <mckinstry@debian.org>
 # SPDX-FileCopyrightText: 2004-2005 Edmund GRIMLEY EVANS <edmundo@rano.org>
 # SPDX-FileCopyrightText: 2021 phlostically <phlostically@mailinator.com>
+# phlostically <phlostically@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: iso_639-3\n"
 "Report-Msgid-Bugs-To: https://salsa.debian.org/iso-codes-team/iso-codes/"
 "issues\n"
 "POT-Creation-Date: 2025-11-18 11:09+0100\n"
-"PO-Revision-Date: 2021-12-13 10:15+0000\n"
-"Last-Translator: phlostically <phlostically@mailinator.com>\n"
-"Language-Team: Esperanto <https://hosted.weblate.org/projects/iso-codes/"
-"iso-639-3/eo/>\n"
+"PO-Revision-Date: 2026-11-23 07:11+0000\n"
+"Last-Translator: phlostically <phlostically@users.noreply.hosted.weblate.org>"
+"\n"
+"Language-Team: Esperanto <https://hosted.weblate.org/projects/iso-codes/iso-"
+"639-3/eo/>\n"
 "Language: eo\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.10-dev\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #. Name for aaa
 msgid "Ghotuo"
@@ -556,7 +558,7 @@ msgstr ""
 
 #. Name for aen
 msgid "Armenian Sign Language"
-msgstr "Armena gestolingvo"
+msgstr "Armena signolingvo"
 
 #. Name for aeq
 msgid "Aer"
@@ -1005,10 +1007,8 @@ msgid "Andajin"
 msgstr "Burunda"
 
 #. Name for ajs
-#, fuzzy
-#| msgid "Algerian Sign Language"
 msgid "Algerian Jewish Sign Language"
-msgstr "Alĝeria gestolingvo"
+msgstr "Alĝeria juda gestolingvo"
 
 #. Name for aju
 msgid "Judeo-Moroccan Arabic"
@@ -1204,9 +1204,8 @@ msgid "Gheg Albanian"
 msgstr "Albana"
 
 #. Inverted name for aln
-#, fuzzy
 msgid "Albanian, Gheg"
-msgstr "Albana"
+msgstr "Albana (gheg)"
 
 #. Name for alo
 msgid "Larike-Wakasihu"
@@ -1614,16 +1613,12 @@ msgid "Sa'a"
 msgstr "Sasaka"
 
 #. Name for apc
-#, fuzzy
-#| msgid "South Levantine Arabic"
 msgid "Levantine Arabic"
-msgstr "Suda levantena araba"
+msgstr "Levantena araba"
 
 #. Inverted name for apc
-#, fuzzy
-#| msgid "Arabic, South Levantine"
 msgid "Arabic, Levantine"
-msgstr "Araba, suda levantena"
+msgstr "Araba, levantena"
 
 #. Name for apd
 msgid "Sudanese Arabic"
@@ -2029,7 +2024,7 @@ msgstr "Iloka"
 
 #. Name for ast
 msgid "Asturian"
-msgstr "Asturia gestolingvo"
+msgstr "Astura"
 
 #. Name for asu
 msgid "Tocantins Asurini"
@@ -6303,7 +6298,7 @@ msgstr ""
 
 #. Name for ceb
 msgid "Cebuano"
-msgstr "Cebuana"
+msgstr "Cebua"
 
 #. Name for ceg
 #, fuzzy
@@ -6797,10 +6792,8 @@ msgid "Chontal, Lowland Oaxaca"
 msgstr ""
 
 #. Name for cls
-#, fuzzy
-#| msgid "Classical Syriac"
 msgid "Classical Sanskrit"
-msgstr "Klasika siria"
+msgstr "Klasika sanskrito"
 
 #. Name for clt
 #, fuzzy
@@ -7877,7 +7870,7 @@ msgstr ""
 
 #. Name for dak
 msgid "Dakota"
-msgstr "Dakotaa"
+msgstr "Dakota"
 
 #. Name for dal
 #, fuzzy
@@ -9584,7 +9577,7 @@ msgstr "Moderna greka (post 1453)"
 
 #. Inverted name for ell
 msgid "Greek, Modern (1453-)"
-msgstr "Moderna greka (post 1453)"
+msgstr "Greka, moderna (post 1453)"
 
 #. Name for elm
 #, fuzzy
@@ -9666,11 +9659,11 @@ msgstr "Frisa"
 
 #. Name for ems
 msgid "Pacific Gulf Yupik"
-msgstr ""
+msgstr "Pacifik-Golfa Jupika"
 
 #. Inverted name for ems
 msgid "Yupik, Pacific Gulf"
-msgstr ""
+msgstr "Jupika, Pacifik-Golfa"
 
 #. Name for emu
 #, fuzzy
@@ -9908,24 +9901,23 @@ msgstr ""
 
 #. Name for ess
 msgid "Central Siberian Yupik"
-msgstr ""
+msgstr "Centra-Siberia Jupika"
 
 #. Inverted name for ess
 msgid "Yupik, Central Siberian"
-msgstr ""
+msgstr "Jupika, Centra-Siberia"
 
 #. Name for est
 msgid "Estonian"
 msgstr "Estona"
 
 #. Name for esu
-#, fuzzy
 msgid "Central Yupik"
-msgstr "Santala"
+msgstr "Centra Jupika"
 
 #. Inverted name for esu
 msgid "Yupik, Central"
-msgstr ""
+msgstr "Jupika, Centra"
 
 #. Name for esy
 #, fuzzy
@@ -9941,9 +9933,8 @@ msgid "Etchemin"
 msgstr ""
 
 #. Name for eth
-#, fuzzy
 msgid "Ethiopian Sign Language"
-msgstr "Otomiaj lingvoj"
+msgstr "Etiopa signolingvo"
 
 #. Name for etn
 msgid "Eton (Vanuatu)"
@@ -10558,11 +10549,11 @@ msgstr "Gvarania"
 
 #. Name for gac
 msgid "Mixed Great Andamanese"
-msgstr ""
+msgstr "Miksita grand-andamana"
 
 #. Inverted name for gac
 msgid "Great Andamanese, Mixed"
-msgstr ""
+msgstr "Grand-andamana, miksita"
 
 #. Name for gad
 #, fuzzy
@@ -11471,11 +11462,11 @@ msgstr "Germana, meza alt- (ĉ. 1050–1500)"
 
 #. Name for gml
 msgid "Middle Low German"
-msgstr "Meza malaltgermana"
+msgstr "Meza platdiĉa"
 
 #. Inverted name for gml
 msgid "German, Middle Low"
-msgstr "Germana, meza malalt-"
+msgstr "Platdiĉa, meza"
 
 #. Name for gmm
 msgid "Gbaya-Mbodomo"
@@ -12021,11 +12012,11 @@ msgstr ""
 
 #. Name for gul
 msgid "Sea Island Creole English"
-msgstr ""
+msgstr "Marinsula kreola angla"
 
 #. Inverted name for gul
 msgid "Creole English, Sea Island"
-msgstr ""
+msgstr "Marinsula kreola angla"
 
 #. Name for gum
 #, fuzzy
@@ -12485,11 +12476,11 @@ msgstr "Haŭsa"
 
 #. Name for hca
 msgid "Andaman Creole Hindi"
-msgstr "Kreola hindia de Andaman"
+msgstr "Andamana kreola hindia"
 
 #. Inverted name for hca
 msgid "Creole Hindi, Andaman"
-msgstr "Kreola hindia de Andaman"
+msgstr "Kreola hindia, andamana"
 
 #. Name for hch
 #, fuzzy
@@ -13149,9 +13140,8 @@ msgid "Hungarian Sign Language"
 msgstr "Hungara gestolingvo"
 
 #. Name for hsl
-#, fuzzy
 msgid "Hausa Sign Language"
-msgstr "Gestolingvoj"
+msgstr "Haŭsa signolingvo"
 
 #. Name for hsn
 msgid "Xiang Chinese"
@@ -13333,7 +13323,7 @@ msgstr "Zuna"
 
 #. Name for hvc
 msgid "Haitian Vodoun Culture Language"
-msgstr ""
+msgstr "Haitia vudua kulturlingvo"
 
 #. Name for hve
 msgid "San Dionisio Del Mar Huave"
@@ -13385,15 +13375,12 @@ msgid "Armenian"
 msgstr "Armena"
 
 #. Name for hyw
-#, fuzzy
 msgid "Western Armenian"
-msgstr "Frisa"
+msgstr "Okcidenta armena"
 
 #. Inverted name for hyw
-#, fuzzy
-#| msgid "Frisian, Western"
 msgid "Armenian, Western"
-msgstr "Frisa, okcidenta"
+msgstr "Armena, okcidenta"
 
 #. Name for iai
 #, fuzzy
@@ -13697,11 +13684,11 @@ msgstr "Sota, suda"
 
 #. Name for ike
 msgid "Eastern Canadian Inuktitut"
-msgstr ""
+msgstr "Orient-Kanada Inuita"
 
 #. Inverted name for ike
 msgid "Inuktitut, Eastern Canadian"
-msgstr ""
+msgstr "Inuita, Orient-Kanada"
 
 #. Name for ikh
 msgid "Ikhin-Arokho"
@@ -13744,7 +13731,7 @@ msgstr ""
 
 #. Name for iku
 msgid "Inuktitut"
-msgstr "Inuktituta"
+msgstr "Inuita"
 
 #. Name for ikv
 msgid "Iku-Gora-Ankwa"
@@ -13863,7 +13850,7 @@ msgstr "Manksa"
 
 #. Name for ina
 msgid "Interlingua (International Auxiliary Language Association)"
-msgstr "Interlingvao (IALA)"
+msgstr "Interlingvao (Internacia Helplingvo-Asocio)"
 
 #. Name for inb
 #, fuzzy
@@ -14311,11 +14298,11 @@ msgstr "Varaja"
 
 #. Name for jas
 msgid "New Caledonian Javanese"
-msgstr ""
+msgstr "Nov-Kaledonia Java"
 
 #. Inverted name for jas
 msgid "Javanese, New Caledonian"
-msgstr ""
+msgstr "Java, Nov-Kaledonia"
 
 #. Name for jat
 #, fuzzy
@@ -18683,7 +18670,7 @@ msgstr ""
 
 #. Name for lfn
 msgid "Lingua Franca Nova"
-msgstr "Lingvo franka nova"
+msgstr "Elefeno"
 
 #. Name for lga
 #, fuzzy
@@ -18741,10 +18728,8 @@ msgid "Lengo"
 msgstr "Luisena"
 
 #. Name for lgs
-#, fuzzy
-#| msgid "Guinean Sign Language"
 msgid "Guinea-Bissau Sign Language"
-msgstr "Gvinea gestolingvo"
+msgstr "Gvinea-Bisaŭa signolingvo"
 
 #. Name for lgt
 #, fuzzy
@@ -19570,10 +19555,8 @@ msgid "Lasgerdi"
 msgstr ""
 
 #. Name for lsb
-#, fuzzy
-#| msgid "Indian Sign Language"
 msgid "Burundian Sign Language"
-msgstr "Barata gestolingvo"
+msgstr "Burunda signolingvo"
 
 #. Name for lsc
 #, fuzzy
@@ -19611,10 +19594,8 @@ msgid "Saamia"
 msgstr "Sasaka"
 
 #. Name for lsn
-#, fuzzy
-#| msgid "Libyan Sign Language"
 msgid "Tibetan Sign Language"
-msgstr "Libia gestolingvo"
+msgstr "Tibeta signolingvo"
 
 #. Name for lso
 msgid "Laos Sign Language"
@@ -19644,9 +19625,8 @@ msgid "Sivia Sign Language"
 msgstr "Bolivia gestolingvo"
 
 #. Name for lsw
-#, fuzzy
 msgid "Seychelles Sign Language"
-msgstr "Gestolingvoj"
+msgstr "Sejŝela signolingvo"
 
 #. Name for lsy
 msgid "Mauritian Sign Language"
@@ -19893,10 +19873,8 @@ msgid "Luwo"
 msgstr ""
 
 #. Name for lws
-#, fuzzy
-#| msgid "Malaysian Sign Language"
 msgid "Malawian Sign Language"
-msgstr "Malajzia gestolingvo"
+msgstr "Malavia signolingvo"
 
 #. Name for lwt
 msgid "Lewotobi"
@@ -20068,11 +20046,11 @@ msgstr "Maria"
 
 #. Name for max
 msgid "North Moluccan Malay"
-msgstr ""
+msgstr "Nord-moluka malaja"
 
 #. Inverted name for max
 msgid "Malay, North Moluccan"
-msgstr ""
+msgstr "Malaja, nord-moluka"
 
 #. Name for maz
 #, fuzzy
@@ -23586,11 +23564,11 @@ msgstr ""
 
 #. Name for nci
 msgid "Classical Nahuatl"
-msgstr ""
+msgstr "Klasika naŭatla"
 
 #. Inverted name for nci
 msgid "Nahuatl, Classical"
-msgstr ""
+msgstr "Naŭatla, klasika"
 
 #. Name for ncj
 #, fuzzy
@@ -24141,14 +24119,12 @@ msgid "Nahuatl, Morelos"
 msgstr "Nahuatla"
 
 #. Name for nhn
-#, fuzzy
 msgid "Central Nahuatl"
-msgstr "Santala"
+msgstr "Centra naŭatla"
 
 #. Inverted name for nhn
-#, fuzzy
 msgid "Nahuatl, Central"
-msgstr "Nahuatla"
+msgstr "Naŭatla, centra"
 
 #. Name for nho
 #, fuzzy
@@ -25063,9 +25039,8 @@ msgid "Ewage-Notu"
 msgstr ""
 
 #. Name for nov
-#, fuzzy
 msgid "Novial"
-msgstr "Niasa"
+msgstr "Novialo"
 
 #. Name for now
 msgid "Nyambo"
@@ -26011,12 +25986,11 @@ msgstr "Aramea, malnova (ĝis 700 a.K.)"
 
 #. Name for oav
 msgid "Old Avar"
-msgstr ""
+msgstr "Malnova avara"
 
 #. Inverted name for oav
-#, fuzzy
 msgid "Avar, Old"
-msgstr "Norena"
+msgstr "Avara, malnova"
 
 #. Name for obi
 msgid "Obispeño"
@@ -26374,16 +26348,12 @@ msgid "Okpe (Northwestern Edo)"
 msgstr ""
 
 #. Name for okz
-#, fuzzy
-#| msgid "Central Khmer"
 msgid "Old Khmer"
-msgstr "Centra ĥmera"
+msgstr "Malnova kmera"
 
 #. Inverted name for okz
-#, fuzzy
-#| msgid "Khmer, Central"
 msgid "Khmer, Old"
-msgstr "Ĥmera, centra"
+msgstr "Kmera, malnova"
 
 #. Name for ola
 msgid "Walungge"
@@ -26485,14 +26455,12 @@ msgid "Manipuri, Old"
 msgstr ""
 
 #. Name for omr
-#, fuzzy
 msgid "Old Marathi"
-msgstr "Marata"
+msgstr "Malnova marata"
 
 #. Inverted name for omr
-#, fuzzy
 msgid "Marathi, Old"
-msgstr "Marata"
+msgstr "Marata, malnova"
 
 #. Name for omt
 msgid "Omotik"
@@ -26521,14 +26489,12 @@ msgid "Mon, Old"
 msgstr "Norena"
 
 #. Name for omy
-#, fuzzy
 msgid "Old Malay"
-msgstr "Banda"
+msgstr "Malnova malaja"
 
 #. Inverted name for omy
-#, fuzzy
 msgid "Malay, Old"
-msgstr "Malajala"
+msgstr "Malaja, malnova"
 
 #. Name for ona
 msgid "Ona"
@@ -26683,9 +26649,8 @@ msgid "Oroqen"
 msgstr ""
 
 #. Name for ori
-#, fuzzy
 msgid "Oriya (macrolanguage)"
-msgstr "Konkana"
+msgstr "Odia (makrolingvo)"
 
 #. Name for orm
 msgid "Oromo"
@@ -26764,16 +26729,12 @@ msgid "Osing"
 msgstr "Oseta"
 
 #. Name for osn
-#, fuzzy
-#| msgid "Sundanese"
 msgid "Old Sundanese"
-msgstr "Sunda"
+msgstr "Malnova sunda"
 
 #. Inverted name for osn
-#, fuzzy
-#| msgid "Sundanese"
 msgid "Sundanese, Old"
-msgstr "Sunda"
+msgstr "Sunda, malnova"
 
 #. Name for oso
 #, fuzzy
@@ -26928,11 +26889,11 @@ msgstr ""
 
 #. Name for oty
 msgid "Old Tamil"
-msgstr "Malnova tamula"
+msgstr "Malnova tamila"
 
 #. Inverted name for oty
 msgid "Tamil, Old"
-msgstr "Tamula, malnova"
+msgstr "Tamila, malnova"
 
 #. Name for otz
 msgid "Ixtenco Otomi"
@@ -26978,14 +26939,12 @@ msgid "Owiniga"
 msgstr ""
 
 #. Name for owl
-#, fuzzy
 msgid "Old Welsh"
-msgstr "Kimra"
+msgstr "Malnova kimra"
 
 #. Inverted name for owl
-#, fuzzy
 msgid "Welsh, Old"
-msgstr "Kimra"
+msgstr "Kimra, malnova"
 
 #. Name for oyb
 msgid "Oy"
@@ -27352,14 +27311,12 @@ msgid "Kayan"
 msgstr "Kosraja"
 
 #. Name for pea
-#, fuzzy
 msgid "Peranakan Indonesian"
-msgstr "Bataka"
+msgstr "Peranakan-a indonezia"
 
 #. Inverted name for pea
-#, fuzzy
 msgid "Indonesian, Peranakan"
-msgstr "Indonezia"
+msgstr "Indonezia de Peranakan"
 
 #. Name for peb
 msgid "Eastern Pomo"
@@ -27940,11 +27897,11 @@ msgstr "Pampanga"
 
 #. Name for pmh
 msgid "Māhārāṣṭri Prākrit"
-msgstr ""
+msgstr "Maharaŝtra prakrito"
 
 #. Inverted name for pmh
 msgid "Prākrit, Māhārāṣṭri"
-msgstr ""
+msgstr "Prakrito, maharaŝtra"
 
 #. Name for pmi
 #, fuzzy
@@ -27966,9 +27923,8 @@ msgid "Pumi, Southern"
 msgstr "Sota, suda"
 
 #. Name for pml
-#, fuzzy
 msgid "Lingua Franca"
-msgstr "Lingala"
+msgstr "Lingvafrankao"
 
 #. Name for pmm
 #, fuzzy
@@ -28453,10 +28409,8 @@ msgid "Awyu, Asue"
 msgstr ""
 
 #. Name for psc
-#, fuzzy
-#| msgid "Indian Sign Language"
 msgid "Iranian Sign Language"
-msgstr "Barata gestolingvo"
+msgstr "Irana signolingvo"
 
 #. Name for psd
 msgid "Plains Indian Sign Language"
@@ -28497,7 +28451,7 @@ msgstr "Sota, suda"
 
 #. Name for psl
 msgid "Puerto Rican Sign Language"
-msgstr "Porto-Rika gestolingvo"
+msgstr "Puertorika gestolingvo"
 
 #. Name for psm
 #, fuzzy
@@ -28532,13 +28486,12 @@ msgid "Kaulong"
 msgstr "Konga"
 
 #. Name for pst
-#, fuzzy
 msgid "Central Pashto"
-msgstr "Santala"
+msgstr "Centra paŝtuna"
 
 #. Inverted name for pst
 msgid "Pashto, Central"
-msgstr ""
+msgstr "Paŝtuna, centra"
 
 #. Name for psu
 msgid "Sauraseni Prākrit"
@@ -28845,11 +28798,11 @@ msgstr "Keĉua"
 
 #. Name for quf
 msgid "Lambayeque Quechua"
-msgstr ""
+msgstr "Lambayeque-a keĉua"
 
 #. Inverted name for quf
 msgid "Quechua, Lambayeque"
-msgstr ""
+msgstr "Keĉua de Lambayeque"
 
 #. Name for qug
 msgid "Chimborazo Highland Quichua"
@@ -28861,11 +28814,11 @@ msgstr ""
 
 #. Name for quh
 msgid "South Bolivian Quechua"
-msgstr ""
+msgstr "Sud-Bolivia keĉua"
 
 #. Inverted name for quh
 msgid "Quechua, South Bolivian"
-msgstr ""
+msgstr "Keĉua, Sud-Bolivia"
 
 #. Name for qui
 #, fuzzy
@@ -28874,19 +28827,19 @@ msgstr "Aleuta"
 
 #. Name for quk
 msgid "Chachapoyas Quechua"
-msgstr ""
+msgstr "Chachapoyas-a Keĉua"
 
 #. Inverted name for quk
 msgid "Quechua, Chachapoyas"
-msgstr ""
+msgstr "Keĉua de Chachapoyas"
 
 #. Name for qul
 msgid "North Bolivian Quechua"
-msgstr ""
+msgstr "Nord-Bolivia keĉua"
 
 #. Inverted name for qul
 msgid "Quechua, North Bolivian"
-msgstr ""
+msgstr "Keĉua, Nord-Bolivia"
 
 #. Name for qum
 msgid "Sipacapense"
@@ -29095,11 +29048,11 @@ msgstr ""
 
 #. Name for qwc
 msgid "Classical Quechua"
-msgstr ""
+msgstr "Klasika keĉua"
 
 #. Inverted name for qwc
 msgid "Quechua, Classical"
-msgstr ""
+msgstr "Keĉua, klasika"
 
 #. Name for qwh
 msgid "Huaylas Ancash Quechua"
@@ -29512,9 +29465,8 @@ msgid "Ringgou"
 msgstr ""
 
 #. Name for rhg
-#, fuzzy
 msgid "Rohingya"
-msgstr "Ndonga"
+msgstr "Rohinĝa"
 
 #. Name for rhp
 #, fuzzy
@@ -29640,7 +29592,7 @@ msgstr ""
 
 #. Name for rme
 msgid "Angloromani"
-msgstr ""
+msgstr "Angloromaa"
 
 #. Name for rmf
 msgid "Kalo Finnish Romani"
@@ -29677,11 +29629,11 @@ msgstr "Romaa"
 
 #. Name for rml
 msgid "Baltic Romani"
-msgstr "Balta cigana"
+msgstr "Balta romaa"
 
 #. Inverted name for rml
 msgid "Romani, Baltic"
-msgstr "Balta cigana"
+msgstr "Balta romaa"
 
 #. Name for rmm
 #, fuzzy
@@ -29690,22 +29642,19 @@ msgstr "Romaa"
 
 #. Name for rmn
 msgid "Balkan Romani"
-msgstr ""
+msgstr "Balkana romaa"
 
 #. Inverted name for rmn
-#, fuzzy
 msgid "Romani, Balkan"
-msgstr "Rumana"
+msgstr "Romaa, balkana"
 
 #. Name for rmo
-#, fuzzy
 msgid "Sinte Romani"
-msgstr "Rumana"
+msgstr "Sintia"
 
 #. Inverted name for rmo
-#, fuzzy
 msgid "Romani, Sinte"
-msgstr "Rumana"
+msgstr "Sintia"
 
 #. Name for rmp
 msgid "Rempi"
@@ -29725,14 +29674,12 @@ msgid "Domari"
 msgstr "Dogra"
 
 #. Name for rmu
-#, fuzzy
 msgid "Tavringer Romani"
-msgstr "Sarda"
+msgstr "Romaa de Tavringer"
 
 #. Inverted name for rmu
-#, fuzzy
 msgid "Romani, Tavringer"
-msgstr "Rumana"
+msgstr "Romaa de Tavringer"
 
 #. Name for rmv
 #, fuzzy
@@ -29741,11 +29688,11 @@ msgstr "Rumana"
 
 #. Name for rmw
 msgid "Welsh Romani"
-msgstr "Kimra cigana"
+msgstr "Kimra romaa"
 
 #. Inverted name for rmw
 msgid "Romani, Welsh"
-msgstr "Cigana, kimra"
+msgstr "Romaa, kimra"
 
 #. Name for rmx
 #, fuzzy
@@ -29753,14 +29700,12 @@ msgid "Romam"
 msgstr "Romaa"
 
 #. Name for rmy
-#, fuzzy
 msgid "Vlax Romani"
-msgstr "Rumana"
+msgstr "Romaa de Vlax"
 
 #. Inverted name for rmy
-#, fuzzy
 msgid "Romani, Vlax"
-msgstr "Rumana"
+msgstr "Romaa de Vlax"
 
 #. Name for rmz
 #, fuzzy
@@ -29931,10 +29876,8 @@ msgid "Miriwoong Sign Language"
 msgstr "Gestolingvoj"
 
 #. Name for rsn
-#, fuzzy
-#| msgid "Ugandan Sign Language"
 msgid "Rwandan Sign Language"
-msgstr "Uganda gestolingvo"
+msgstr "Ruanda signolingvo"
 
 #. Name for rsw
 #, fuzzy
@@ -30012,14 +29955,12 @@ msgid "Rundi"
 msgstr "Burunda"
 
 #. Name for ruo
-#, fuzzy
 msgid "Istro Romanian"
-msgstr "Rumana"
+msgstr "Rumana de Istro"
 
 #. Inverted name for ruo
-#, fuzzy
 msgid "Romanian, Istro"
-msgstr "Rumana"
+msgstr "Rumana de Istro"
 
 #. Name for rup
 msgid "Macedo-Romanian"
@@ -30764,9 +30705,8 @@ msgid "Sehwi"
 msgstr "Svazia"
 
 #. Name for sga
-#, fuzzy
 msgid "Old Irish (to 900)"
-msgstr "Irlanda, malnova (ĝis 900)"
+msgstr "Malnova Irlanda (ĝis 900)"
 
 #. Inverted name for sga
 msgid "Irish, Old (to 900)"
@@ -31979,9 +31919,8 @@ msgid "Arabic, Siculo"
 msgstr "Araba"
 
 #. Name for sqs
-#, fuzzy
 msgid "Sri Lankan Sign Language"
-msgstr "Sorabaj lingvoj"
+msgstr "Srilanka signolingvo"
 
 #. Name for sqt
 msgid "Soqotri"
@@ -32504,9 +32443,8 @@ msgid "Serili"
 msgstr "Serba"
 
 #. Name for svk
-#, fuzzy
 msgid "Slovakian Sign Language"
-msgstr "Sorabaj lingvoj"
+msgstr "Slovaka signolingvo"
 
 #. Name for svm
 #, fuzzy
@@ -32528,14 +32466,12 @@ msgid "Swahili (macrolanguage)"
 msgstr ""
 
 #. Name for swb
-#, fuzzy
 msgid "Maore Comorian"
-msgstr "Tongana"
+msgstr "Maore-a komora"
 
 #. Inverted name for swb
-#, fuzzy
 msgid "Comorian, Maore"
-msgstr "Korsika"
+msgstr "Komora de Maore"
 
 #. Name for swc
 msgid "Congo Swahili"
@@ -32562,7 +32498,7 @@ msgstr "Serba"
 
 #. Name for swh
 msgid "Swahili (individual language)"
-msgstr ""
+msgstr "Svahila (individua lingvo)"
 
 #. Name for swi
 msgid "Sui"
@@ -32836,10 +32772,8 @@ msgid "Suabo"
 msgstr "Sangoa"
 
 #. Name for szs
-#, fuzzy
-#| msgid "Colombian Sign Language"
 msgid "Solomon Islands Sign Language"
-msgstr "Kolombia gestolingvo"
+msgstr "Salomona signolingvo"
 
 #. Name for szv
 msgid "Isu (Fako Division)"
@@ -36461,11 +36395,11 @@ msgstr "Korea"
 
 #. Name for vkp
 msgid "Korlai Creole Portuguese"
-msgstr ""
+msgstr "Korlai-a Kreola portugala"
 
 #. Inverted name for vkp
 msgid "Creole Portuguese, Korlai"
-msgstr ""
+msgstr "Kreola portugala de Korlai"
 
 #. Name for vkt
 msgid "Tenggarong Kutai Malay"
@@ -36907,10 +36841,8 @@ msgid "Wagdi"
 msgstr ""
 
 #. Name for wbs
-#, fuzzy
-#| msgid "Bengkala Sign Language"
 msgid "West Bengal Sign Language"
-msgstr "Gestolingvo de Bengkala"
+msgstr "Okcident-Bengalia signolingvo"
 
 #. Name for wbt
 #, fuzzy
@@ -37235,11 +37167,11 @@ msgstr "Valama"
 
 #. Name for wlc
 msgid "Mwali Comorian"
-msgstr ""
+msgstr "Mwali-a komora"
 
 #. Inverted name for wlc
 msgid "Comorian, Mwali"
-msgstr ""
+msgstr "Komora de Mwali"
 
 #. Name for wle
 #, fuzzy
@@ -37421,11 +37353,11 @@ msgstr "Sangoa"
 
 #. Name for wni
 msgid "Ndzwani Comorian"
-msgstr ""
+msgstr "Ndzwani-a komora"
 
 #. Inverted name for wni
 msgid "Comorian, Ndzwani"
-msgstr ""
+msgstr "Komora de Ndzwani"
 
 #. Name for wnk
 msgid "Wanukaka"
@@ -37490,13 +37422,12 @@ msgid "Woleaian"
 msgstr "Moldava"
 
 #. Name for wof
-#, fuzzy
 msgid "Gambian Wolof"
-msgstr "Gvarania"
+msgstr "Gambia volofa"
 
 #. Inverted name for wof
 msgid "Wolof, Gambian"
-msgstr ""
+msgstr "Volofa, gambia"
 
 #. Name for wog
 msgid "Wogamusin"
@@ -38247,16 +38178,12 @@ msgid "Khetrani"
 msgstr "Kasia"
 
 #. Name for xhm
-#, fuzzy
-#| msgid "Middle English (1100-1500)"
 msgid "Middle Khmer (1400 to 1850 CE)"
-msgstr "Meza angla (1100–1500)"
+msgstr "Meza kmera (1400–1850 K.E.)"
 
 #. Inverted name for xhm
-#, fuzzy
-#| msgid "English, Middle (1100-1500)"
 msgid "Khmer, Middle (1400 to 1850 CE)"
-msgstr "Angla, meza (1100–1500)"
+msgstr "Kmera, meza (1400–1850 K.E.)"
 
 #. Name for xho
 msgid "Xhosa"
@@ -38799,15 +38726,12 @@ msgid "Pirriya"
 msgstr "Orija"
 
 #. Name for xpb
-#, fuzzy
 msgid "Northeastern Tasmanian"
-msgstr "Norda samea"
+msgstr "Nordorienta tasmania"
 
 #. Inverted name for xpb
-#, fuzzy
-#| msgid "Thai, Northeastern"
 msgid "Tasmanian, Northeastern"
-msgstr "Taja, nordorienta"
+msgstr "Tasmania, nordorienta"
 
 #. Name for xpc
 #, fuzzy
@@ -38815,14 +38739,12 @@ msgid "Pecheneg"
 msgstr "Ĉeĉena"
 
 #. Name for xpd
-#, fuzzy
 msgid "Oyster Bay Tasmanian"
-msgstr "Rumana"
+msgstr "Ostrogolfa tasmania"
 
 #. Inverted name for xpd
-#, fuzzy
 msgid "Tasmanian, Oyster Bay"
-msgstr "Rumana"
+msgstr "Tasmania, ostrogolfa"
 
 #. Name for xpe
 #, fuzzy
@@ -38834,28 +38756,24 @@ msgid "Kpelle, Liberia"
 msgstr ""
 
 #. Name for xpf
-#, fuzzy
 msgid "Southeast Tasmanian"
-msgstr "Sota, suda"
+msgstr "Sudorienta tasmania"
 
 #. Inverted name for xpf
-#, fuzzy
 msgid "Tasmanian, Southeast"
-msgstr "Sota, suda"
+msgstr "Tasmania, sudorienta"
 
 #. Name for xpg
 msgid "Phrygian"
 msgstr "Friga"
 
 #. Name for xph
-#, fuzzy
 msgid "North Midlands Tasmanian"
-msgstr "Sota, suda"
+msgstr "Nord-mezlanda tasmania"
 
 #. Inverted name for xph
-#, fuzzy
 msgid "Tasmanian, North Midlands"
-msgstr "Sota, suda"
+msgstr "Tasmania, nord-mezlanda"
 
 #. Name for xpi
 #, fuzzy
@@ -38922,36 +38840,28 @@ msgid "Punic"
 msgstr "Punika"
 
 #. Name for xpv
-#, fuzzy
 msgid "Northern Tasmanian"
-msgstr "Norda samea"
+msgstr "Norda tasmania"
 
 #. Inverted name for xpv
-#, fuzzy
-#| msgid "Thai, Northern"
 msgid "Tasmanian, Northern"
-msgstr "Taja, norda"
+msgstr "Tasmania, norda"
 
 #. Name for xpw
-#, fuzzy
 msgid "Northwestern Tasmanian"
-msgstr "Norda samea"
+msgstr "Nordokcidenta tasmania"
 
 #. Inverted name for xpw
-#, fuzzy
-#| msgid "Thai, Northeastern"
 msgid "Tasmanian, Northwestern"
-msgstr "Taja, nordorienta"
+msgstr "Tasmania, nordokcidenta"
 
 #. Name for xpx
-#, fuzzy
 msgid "Southwestern Tasmanian"
-msgstr "Sota, suda"
+msgstr "Sudokcidenta tasmania"
 
 #. Inverted name for xpx
-#, fuzzy
 msgid "Tasmanian, Southwestern"
-msgstr "Sota, suda"
+msgstr "Tasmania, sudokcidenta"
 
 #. Name for xpy
 #, fuzzy
@@ -38959,14 +38869,12 @@ msgid "Puyo"
 msgstr "Paŝtua"
 
 #. Name for xpz
-#, fuzzy
-#| msgid "Luo (Kenya and Tanzania)"
 msgid "Bruny Island Tasmanian"
-msgstr "Lua (Kenjo kaj Tanzanio)"
+msgstr "Tasmania de Bruny-insulo"
 
 #. Inverted name for xpz
 msgid "Tasmanian, Bruny Island"
-msgstr ""
+msgstr "Tasmania de Bruny-insulo"
 
 #. Name for xqa
 #, fuzzy
@@ -40477,10 +40385,8 @@ msgid "Yugoslavian Sign Language"
 msgstr "Jugoslava gestolingvo"
 
 #. Name for ysm
-#, fuzzy
-#| msgid "Bamako Sign Language"
 msgid "Myanmar Sign Language"
-msgstr "Bamaka gestolingvo"
+msgstr "Birma signolingvo"
 
 #. Name for ysn
 #, fuzzy
@@ -40564,14 +40470,12 @@ msgid "Arabic, Judeo-Tripolitanian"
 msgstr "Araba, juda-Tripolia"
 
 #. Name for yue
-#, fuzzy
 msgid "Yue Chinese"
-msgstr "Ĉina"
+msgstr "Kantona"
 
 #. Inverted name for yue
-#, fuzzy
 msgid "Chinese, Yue"
-msgstr "Ĉina"
+msgstr "Kantona"
 
 #. Name for yuf
 msgid "Havasupai-Walapai-Yavapai"
@@ -41035,11 +40939,11 @@ msgstr ""
 
 #. Name for zdj
 msgid "Ngazidja Comorian"
-msgstr ""
+msgstr "Ngazidja-a komora"
 
 #. Inverted name for zdj
 msgid "Comorian, Ngazidja"
-msgstr ""
+msgstr "Komora de Ngazidja"
 
 #. Name for zea
 msgid "Zeeuws"
@@ -41115,9 +41019,8 @@ msgid "Magori"
 msgstr "Maoria"
 
 #. Name for zha
-#, fuzzy
 msgid "Zhuang"
-msgstr "Zuna"
+msgstr "Ĝuanga"
 
 #. Name for zhb
 #, fuzzy
@@ -41771,9 +41674,8 @@ msgid "Kaskean"
 msgstr "Kosraja"
 
 #. Name for zsl
-#, fuzzy
 msgid "Zambian Sign Language"
-msgstr "Gestolingvoj"
+msgstr "Zambia signolingvo"
 
 #. Name for zsm
 msgid "Standard Malay"
