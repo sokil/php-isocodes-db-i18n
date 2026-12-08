@@ -8,14 +8,16 @@
 # SPDX-FileCopyrightText: 2004-2011, 2013 Edmund GRIMLEY EVANS <edmundo@rano.org>
 # SPDX-FileCopyrightText: 2021 phlostically <phlostically@mailinator.com>
 # phlostically <phlostically@mailinator.com>, 2026.
+# phlostically <phlostically@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: iso_639-2\n"
 "Report-Msgid-Bugs-To: https://salsa.debian.org/iso-codes-team/iso-codes/"
 "issues\n"
 "POT-Creation-Date: 2025-11-18 11:09+0100\n"
-"PO-Revision-Date: 2026-05-06 08:31+0000\n"
-"Last-Translator: phlostically <phlostically@mailinator.com>\n"
+"PO-Revision-Date: 2026-11-22 18:00+0000\n"
+"Last-Translator: phlostically <phlostically@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Esperanto <https://hosted.weblate.org/projects/iso-codes/iso-"
 "639-2/eo/>\n"
 "Language: eo\n"
@@ -23,7 +25,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #. Name for aar
 msgid "Afar"
@@ -63,7 +65,7 @@ msgstr "Afrikansa"
 
 #. Name for ain
 msgid "Ainu"
-msgstr "Aina"
+msgstr "Ajnua"
 
 #. Name for aka
 msgid "Akan"
@@ -91,7 +93,7 @@ msgstr "Amhara"
 
 #. Name for ang
 msgid "English, Old (ca. 450-1100)"
-msgstr "Angla, malnova (ĉ. 450-1100)"
+msgstr "Anglosaksa (ĉ. 450–1100)"
 
 #. Name for anp
 msgid "Angika"
@@ -307,7 +309,7 @@ msgstr "Kaŭkazaj lingvoj"
 
 #. Name for ceb
 msgid "Cebuano"
-msgstr "Cebuana"
+msgstr "Cebua"
 
 #. Name for cel
 msgid "Celtic languages"
@@ -429,7 +431,7 @@ msgstr "Kimra"
 
 #. Name for dak
 msgid "Dakota"
-msgstr "Dakotaa"
+msgstr "Dakota"
 
 #. Name for dan
 msgid "Danish"
@@ -511,7 +513,7 @@ msgstr "Ekaĝuka"
 
 #. Name for ell
 msgid "Greek, Modern (1453-)"
-msgstr "Greka (post 1453)"
+msgstr "Greka, moderna (post 1453)"
 
 #. Name for elx
 msgid "Elamite"
@@ -799,7 +801,7 @@ msgstr "Iloka"
 
 #. Name for ina
 msgid "Interlingua (International Auxiliary Language Association)"
-msgstr "Interlingvao (IALA)"
+msgstr "Interlingvao (Internacia Helplingvo-Asocio)"
 
 #. Name for inc
 msgid "Indic languages"
@@ -1229,7 +1231,7 @@ msgstr "Erzja"
 
 #. Name for nah
 msgid "Nahuatl languages"
-msgstr "Nahuatlaj lingvoj"
+msgstr "Naŭatlaj lingvoj"
 
 #. Name for nai
 msgid "North American Indian languages"

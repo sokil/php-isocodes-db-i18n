@@ -9,22 +9,24 @@
 # SPDX-FileCopyrightText: 2004 Konstantinos Margaritis <markos@debian.org>
 # SPDX-FileCopyrightText: 2006, 2010 QUAD-nrg.net <yodesy@quad-nrg.net>
 # SPDX-FileCopyrightText: 2019 THANOS SIOURDAKIS <siourdakisthanos@gmail.com>
+# Jim Spentzos <dspentzos@users.noreply.hosted.weblate.org>, 2026.
+# Chris Leonard <cjl@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: iso_3166-1\n"
 "Report-Msgid-Bugs-To: https://salsa.debian.org/iso-codes-team/iso-codes/"
 "issues\n"
 "POT-Creation-Date: 2025-11-18 11:09+0100\n"
-"PO-Revision-Date: 2019-06-18 19:05+0000\n"
-"Last-Translator: THANOS SIOURDAKIS <siourdakisthanos@gmail.com>\n"
-"Language-Team: Greek <https://hosted.weblate.org/projects/iso-codes/"
-"iso-3166-1/el/>\n"
+"PO-Revision-Date: 2026-11-13 12:51+0000\n"
+"Last-Translator: Chris Leonard <cjl@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Greek <https://hosted.weblate.org/projects/iso-codes/iso-3166-"
+"1/el/>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.7\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #. Name for ABW
 msgid "Aruba"
@@ -44,7 +46,7 @@ msgstr "Ανγκόλα"
 
 #. Official name for AGO
 msgid "Republic of Angola"
-msgstr "Δημοκρατία της Ανγκόλα"
+msgstr "Δημοκρατία της Ανγκόλας"
 
 #. Name for AIA
 msgid "Anguilla"
@@ -116,7 +118,7 @@ msgstr "Αυστρία"
 
 #. Official name for AUT
 msgid "Republic of Austria"
-msgstr "Αυστριακή Δημοκρατία"
+msgstr "Δημοκρατία της Αυστρίας"
 
 #. Name for AZE
 msgid "Azerbaijan"
@@ -197,7 +199,7 @@ msgstr "Βοσνία και Ερζεγοβίνη"
 
 #. Official name for BIH
 msgid "Republic of Bosnia and Herzegovina"
-msgstr "Δημοκρατία της Βοσνίας-Ερζεγοβίνης"
+msgstr "Δημοκρατία της Βοσνίας και Ερζεγοβίνης"
 
 #. Name for BLM
 msgid "Saint Barthélemy"
@@ -221,7 +223,7 @@ msgstr "Βερμούδες"
 
 #. Name for BOL
 msgid "Bolivia, Plurinational State of"
-msgstr "Βολιβία, Πολυεθνική Πολιτεία της"
+msgstr "Βολιβία (Πολυεθνική Πολιτεία)"
 
 #. Official name for BOL
 msgid "Plurinational State of Bolivia"
@@ -237,7 +239,7 @@ msgstr "Βραζιλία"
 
 #. Official name for BRA
 msgid "Federative Republic of Brazil"
-msgstr "Ομόσπονδη Δημοκρατία της Βραζιλίας"
+msgstr "Ομοσπονδιακή Δημοκρατία της Βραζιλίας"
 
 #. Name for BRB
 msgid "Barbados"
@@ -270,7 +272,7 @@ msgstr "Δημοκρατία της Μποτσουάνας"
 # or "Νήσοι Κάυμαν"
 #. Name for CAF
 msgid "Central African Republic"
-msgstr "Δημοκρατία Κεντρικής Αφρικής"
+msgstr "Κεντροαφρικανική Δημοκρατία"
 
 #. Name for CAN
 msgid "Canada"
@@ -310,7 +312,7 @@ msgstr "Ακτή Ελεφαντοστού"
 
 #. Official name for CIV
 msgid "Republic of Côte d'Ivoire"
-msgstr "Δημοκρατία της Ακτής του Ελεφαντοστού"
+msgstr "Δημοκρατία της Ακτής Ελεφαντοστού"
 
 #. Name for CMR
 msgid "Cameroon"
@@ -322,7 +324,7 @@ msgstr "Δημοκρατία του Καμερούν"
 
 #. Name for COD
 msgid "Congo, The Democratic Republic of the"
-msgstr "Κονγκό, Λαϊκή Δημοκρατία του"
+msgstr "Κονγκό (Λαϊκή Δημοκρατία)"
 
 #. Name for COG
 msgid "Congo"
@@ -386,7 +388,7 @@ msgstr "Νήσοι Χριστουγέννων"
 
 #. Name for CYM
 msgid "Cayman Islands"
-msgstr "Νησιά Κέιμαν"
+msgstr "Νήσοι Κέιμαν"
 
 #. Name for CYP
 msgid "Cyprus"
@@ -531,11 +533,11 @@ msgstr "Γαλλική Δημοκρατία"
 
 #. Name for FRO
 msgid "Faroe Islands"
-msgstr "Νησιά Φερόε"
+msgstr "Νήσοι Φερόες"
 
 #. Name for FSM
 msgid "Micronesia, Federated States of"
-msgstr "Μικρονησία, Ομόσπονδες Πολιτείες της"
+msgstr "Μικρονησία (Ομόσπονδες Πολιτείες)"
 
 #. Official name for FSM
 msgid "Federated States of Micronesia"
@@ -724,7 +726,7 @@ msgstr "Ιρλανδία"
 
 #. Name for IRN
 msgid "Iran, Islamic Republic of"
-msgstr "Ιράν, Ισλαμική Δημοκρατία του"
+msgstr "Ιράν (Ισλαμική Δημοκρατία)"
 
 #. Official name for IRN
 msgid "Islamic Republic of Iran"
@@ -732,7 +734,7 @@ msgstr "Ισλαμική Δημοκρατία του Ιράν"
 
 #. Common name for IRN
 msgid "Iran"
-msgstr ""
+msgstr "Ιράν"
 
 #. Name for IRQ
 msgid "Iraq"
@@ -834,13 +836,11 @@ msgstr "Άγιος Χριστόφορος και Νέβις"
 
 #. Name for KOR
 msgid "Korea, Republic of"
-msgstr "Κορέα, Δημοκρατία της"
+msgstr "Κορέα (Δημοκρατία)"
 
 #. Common name for KOR
-#, fuzzy
-#| msgid "South Africa"
 msgid "South Korea"
-msgstr "Νότια Αφρική"
+msgstr "Νότια Κορέα"
 
 #. Name for KWT
 msgid "Kuwait"
@@ -856,7 +856,7 @@ msgstr "Λαϊκή Δημοκρατία του Λάος"
 
 #. Common name for LAO
 msgid "Laos"
-msgstr ""
+msgstr "Λάος"
 
 #. Name for LBN
 msgid "Lebanon"
@@ -888,7 +888,7 @@ msgstr "Λίχτενσταϊν"
 
 #. Official name for LIE
 msgid "Principality of Liechtenstein"
-msgstr "Πριγκιπάτο του Λιχτενστάιν"
+msgstr "Πριγκιπάτο του Λίχτενσταϊν"
 
 #. Name for LKA
 msgid "Sri Lanka"
@@ -904,7 +904,7 @@ msgstr "Λεσότο"
 
 #. Official name for LSO
 msgid "Kingdom of Lesotho"
-msgstr "Βασίλειο του Λεσόθο"
+msgstr "Βασίλειο του Λεσότο"
 
 #. Name for LTU
 msgid "Lithuania"
@@ -936,7 +936,7 @@ msgstr "Μακάο"
 
 #. Official name for MAC
 msgid "Macao Special Administrative Region of China"
-msgstr "Μακάο Ειδική Διοικητική Περιοχή της Κίνας"
+msgstr "Μακάο (Ειδική Διοικητική Περιοχή της Κίνας)"
 
 #. Name for MAF
 msgid "Saint Martin (French part)"
@@ -960,7 +960,7 @@ msgstr "Πριγκιπάτο του Μονακό"
 
 #. Name for MDA
 msgid "Moldova, Republic of"
-msgstr "Μολδαβίας, Δημοκρατία της"
+msgstr "Μολδαβία (Δημοκρατία)"
 
 #. Official name for MDA
 msgid "Republic of Moldova"
@@ -1048,7 +1048,7 @@ msgstr "Βόρειες Μαριάνες Νήσοι"
 
 #. Official name for MNP
 msgid "Commonwealth of the Northern Mariana Islands"
-msgstr "Κοινοπολιτεία των Νήσων Βορείων Μαριάννων"
+msgstr "Κοινοπολιτεία των Βορείων Μαριάνων Νήσων"
 
 #. Name for MOZ
 msgid "Mozambique"
@@ -1142,7 +1142,7 @@ msgstr "Δημοκρατία της Νικαράγουας"
 
 #. Name for NIU, Official name for NIU
 msgid "Niue"
-msgstr "Νιούεϊ"
+msgstr "Νιούε"
 
 #. Name for NLD
 msgid "Netherlands"
@@ -1207,7 +1207,7 @@ msgstr "Δημοκρατία του Παναμά"
 
 #. Name for PCN
 msgid "Pitcairn"
-msgstr "Πίτκαϊρν"
+msgstr "Πίτκαιρν"
 
 #. Name for PER
 msgid "Peru"
@@ -1239,7 +1239,7 @@ msgstr "Παπούα Νέα Γουινέα"
 
 #. Official name for PNG
 msgid "Independent State of Papua New Guinea"
-msgstr "Ανεξάρτητο Κράτος της Παπούα Νέα Γουινέα"
+msgstr "Ανεξάρτητο Κράτος της Παπούα Νέας Γουινέας"
 
 # or "Πίτκαιρν"
 # or "Πιτκαίρν"
@@ -1257,17 +1257,15 @@ msgstr "Πουέρτο Ρίκο"
 
 #. Name for PRK
 msgid "Korea, Democratic People's Republic of"
-msgstr "Κορέα, Λαοκρατική Δημοκρατία της"
+msgstr "Κορέα (Λαοκρατική Δημοκρατία)"
 
 #. Official name for PRK
 msgid "Democratic People's Republic of Korea"
 msgstr "Λαοκρατική Δημοκρατία της Κορέας"
 
 #. Common name for PRK
-#, fuzzy
-#| msgid "North Macedonia"
 msgid "North Korea"
-msgstr "Βόρεια Μακεδονία"
+msgstr "Βόρεια Κορέα"
 
 #. Name for PRT
 msgid "Portugal"
@@ -1289,7 +1287,7 @@ msgstr "Δημοκρατία της Παραγουάης"
 
 #. Name for PSE
 msgid "Palestine, State of"
-msgstr "Παλαιστίνη"
+msgstr "Παλαιστίνη (Κράτος)"
 
 #. Official name for PSE
 msgid "the State of Palestine"
@@ -1366,7 +1364,7 @@ msgstr "Νήσοι Νότια Γεωργία και Νότιες Σάντουι�
 
 #. Name for SHN
 msgid "Saint Helena, Ascension and Tristan da Cunha"
-msgstr "Σεντ Ελένα, Ασενσιόν και Τριστάν ντα Κούνχα"
+msgstr "Αγία Ελένη, Ασενσιόν και Τριστάν ντα Κούνια"
 
 #. Name for SJM
 msgid "Svalbard and Jan Mayen"
@@ -1410,7 +1408,7 @@ msgstr "Ομοσπονδιακή Δημοκρατία της Σομαλίας"
 
 #. Name for SPM
 msgid "Saint Pierre and Miquelon"
-msgstr "Σαιν Πιερ και Μικελόν"
+msgstr "Άγιος Πέτρος και Μικελόν"
 
 #. Name for SRB
 msgid "Serbia"
@@ -1494,11 +1492,11 @@ msgstr "Αραβική Δημοκρατία της Συρίας"
 
 #. Common name for SYR
 msgid "Syria"
-msgstr ""
+msgstr "Συρία"
 
 #. Name for TCA
 msgid "Turks and Caicos Islands"
-msgstr "Τερκς και Κάικος Νήσοι"
+msgstr "Νήσοι Τερκς και Κέικος"
 
 # or "Κεντροαφρικανική Δημοκρατία"
 #. Name for TCD
@@ -1543,7 +1541,7 @@ msgstr "Τουρκμενιστάν"
 
 #. Name for TLS
 msgid "Timor-Leste"
-msgstr "Τιμόρ-Λέστε"
+msgstr "Ανατολικό Τιμόρ"
 
 #. Official name for TLS
 msgid "Democratic Republic of Timor-Leste"
@@ -1563,7 +1561,7 @@ msgstr "Τρινιντάντ και Τομπάγκο"
 
 #. Official name for TTO
 msgid "Republic of Trinidad and Tobago"
-msgstr "Δημοκρατία Τρινιδάδ και Τομπάγκο"
+msgstr "Δημοκρατία Τρινιντάντ και Τομπάγκο"
 
 #. Name for TUN
 msgid "Tunisia"
@@ -1575,11 +1573,9 @@ msgstr "Δημοκρατία της Τυνησίας"
 
 #. Name for TUR
 msgid "Türkiye"
-msgstr ""
+msgstr "Τουρκία"
 
 #. Official name for TUR
-#, fuzzy
-#| msgid "Republic of Turkey"
 msgid "Republic of Türkiye"
 msgstr "Δημοκρατία της Τουρκίας"
 
@@ -1589,7 +1585,7 @@ msgstr "Τουβαλού"
 
 #. Name for TWN, Official name for TWN
 msgid "Taiwan, Province of China"
-msgstr "Ταϊβάν, Επαρχία της Κίνας"
+msgstr "Ταϊβάν (Επαρχία της Κίνας)"
 
 #. Common name for TWN
 msgid "Taiwan"
@@ -1597,11 +1593,11 @@ msgstr "Ταϊβάν"
 
 #. Name for TZA
 msgid "Tanzania, United Republic of"
-msgstr "Τανζανία, Ενωμένη Δημοκρατία της"
+msgstr "Τανζανία (Ηνωμένη Δημοκρατία)"
 
 #. Official name for TZA
 msgid "United Republic of Tanzania"
-msgstr "Ενωμένη Δημοκρατία της Τανζανίας"
+msgstr "Ηνωμένη Δημοκρατία της Τανζανίας"
 
 #. Common name for TZA
 msgid "Tanzania"
@@ -1637,7 +1633,7 @@ msgstr "Ηνωμένες Πολιτείες"
 
 #. Official name for USA
 msgid "United States of America"
-msgstr "Ηνωμένες Πολιτείες Αμερικής"
+msgstr "Ηνωμένες Πολιτείες της Αμερικής"
 
 #. Name for UZB
 msgid "Uzbekistan"
@@ -1649,7 +1645,7 @@ msgstr "Δημοκρατία του Ουζμπεκιστάν"
 
 #. Name for VAT
 msgid "Holy See (Vatican City State)"
-msgstr "Αγία Έδρα (το Κράτος της Πόλεως του Βατικανού)"
+msgstr "Αγία Έδρα (Κράτος της Πόλης του Βατικανού)"
 
 #. Name for VCT
 msgid "Saint Vincent and the Grenadines"
@@ -1657,7 +1653,7 @@ msgstr "Άγιος Βικέντιος και Γρεναδίνες"
 
 #. Name for VEN
 msgid "Venezuela, Bolivarian Republic of"
-msgstr "Βενεζουέλα, Βολιβαριανή Δημοκρατία της"
+msgstr "Βενεζουέλα (Βολιβαριανή Δημοκρατία)"
 
 #. Official name for VEN
 msgid "Bolivarian Republic of Venezuela"
@@ -1669,7 +1665,7 @@ msgstr "Βενεζουέλα"
 
 #. Name for VGB
 msgid "Virgin Islands, British"
-msgstr "Παρθένοι Νήσοι, Βρετανικές"
+msgstr "Παρθένοι Νήσοι (Βρετανικές)"
 
 #. Official name for VGB
 msgid "British Virgin Islands"
@@ -1677,11 +1673,11 @@ msgstr "Βρετανικές Παρθένοι Νήσοι"
 
 #. Name for VIR
 msgid "Virgin Islands, U.S."
-msgstr "Παρθένοι Νήσοι, Η.Π.Α."
+msgstr "Παρθένοι Νήσοι (Αμερικανικές)"
 
 #. Official name for VIR
 msgid "Virgin Islands of the United States"
-msgstr "Παρθένοι Νήσοι των Ηνωμένων Πολιτειών"
+msgstr "Αμερικανικές Παρθένοι Νήσοι"
 
 #. Name for VNM
 msgid "Viet Nam"

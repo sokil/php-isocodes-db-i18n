@@ -12,14 +12,16 @@
 # SPDX-FileCopyrightText: 2020 Quentin PAGÈS <quentinantonin@free.fr>
 # SPDX-FileCopyrightText: 2025 "Josep M. Ferrer" <txemaq@gmail.com>
 # "Josep M. Ferrer" <txemaq@gmail.com>, 2025, 2026.
+# "Josep M. Ferrer" <txemaq@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: iso_639-3\n"
 "Report-Msgid-Bugs-To: https://salsa.debian.org/iso-codes-team/iso-codes/"
 "issues\n"
 "POT-Creation-Date: 2025-11-18 11:09+0100\n"
-"PO-Revision-Date: 2026-07-06 10:01+0000\n"
-"Last-Translator: \"Josep M. Ferrer\" <txemaq@gmail.com>\n"
+"PO-Revision-Date: 2026-12-02 11:51+0000\n"
+"Last-Translator: \"Josep M. Ferrer\" "
+"<txemaq@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/iso-codes/iso-"
 "639-3/ca/>\n"
 "Language: ca\n"
@@ -27,7 +29,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.7.1.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #. Name for aaa
 msgid "Ghotuo"
@@ -13003,7 +13005,7 @@ msgstr "tol"
 
 #. Name for jid
 msgid "Bu (Kaduna State)"
-msgstr "bu (Estat de Kaduna)"
+msgstr "bu (estat de Kaduna)"
 
 #. Name for jie
 msgid "Jilbe"
@@ -18019,7 +18021,7 @@ msgstr "maring"
 
 #. Name for mbx
 msgid "Mari (East Sepik Province)"
-msgstr "mari (Província de Sepik Est)"
+msgstr "mari (província de Sepik Est)"
 
 #. Name for mby
 msgid "Memoni"
@@ -34091,7 +34093,7 @@ msgstr "khetrani"
 
 #. Name for xhm
 msgid "Middle Khmer (1400 to 1850 CE)"
-msgstr "Khmer mitjà (1400 a 1850 dC)"
+msgstr "khmer mitjà (1400 a 1850 dC)"
 
 #. Inverted name for xhm
 msgid "Khmer, Middle (1400 to 1850 CE)"
@@ -34207,182 +34209,163 @@ msgstr "kachok"
 
 #. Name for xkl
 msgid "Mainstream Kenyah"
-msgstr ""
+msgstr "kenyah general"
 
 #. Name for xkn
 msgid "Kayan River Kayan"
-msgstr ""
+msgstr "kayan del riu kayan"
 
 #. Inverted name for xkn
 msgid "Kayan, Kayan River"
-msgstr ""
+msgstr "kayan, riu kayan"
 
 #. Name for xko
 msgid "Kiorr"
-msgstr ""
+msgstr "kiorr"
 
 #. Name for xkp
 msgid "Kabatei"
-msgstr ""
+msgstr "kabatei"
 
 #. Name for xkq
-#, fuzzy
 msgid "Koroni"
-msgstr "Coreà"
+msgstr "koroni"
 
 #. Name for xkr
 msgid "Xakriabá"
-msgstr ""
+msgstr "xakriabá"
 
 #. Name for xks
 msgid "Kumbewaha"
-msgstr ""
+msgstr "kumbewaha"
 
 #. Name for xkt
-#, fuzzy
 msgid "Kantosi"
-msgstr "Acció"
+msgstr "kantosi"
 
 #. Name for xku
-#, fuzzy
 msgid "Kaamba"
-msgstr "kannada"
+msgstr "kaamba"
 
 #. Name for xkv
 msgid "Kgalagadi"
-msgstr ""
+msgstr "kgalagadi"
 
 #. Name for xkw
 msgid "Kembra"
-msgstr ""
+msgstr "kembra"
 
 #. Name for xkx
-#, fuzzy
 msgid "Karore"
-msgstr "Coreà"
+msgstr "karore"
 
 #. Name for xky
-#, fuzzy
 msgid "Uma' Lasan"
-msgstr "Ucraïnès"
+msgstr "uma' lasan"
 
 #. Name for xkz
-#, fuzzy
 msgid "Kurtokha"
-msgstr "Turc"
+msgstr "kurtokha"
 
 #. Name for xla
 msgid "Kamula"
-msgstr ""
+msgstr "kamula"
 
 #. Name for xlb
 msgid "Loup B"
-msgstr ""
+msgstr "loup B"
 
 #. Name for xlc
-#, fuzzy
 msgid "Lycian"
-msgstr "Croat (hr)"
+msgstr "lici"
 
 #. Name for xld
-#, fuzzy
 msgid "Lydian"
-msgstr "Acció"
+msgstr "lidi"
 
 #. Name for xle
-#, fuzzy
 msgid "Lemnian"
-msgstr "Romanès"
+msgstr "lemni"
 
 #. Name for xlg
 msgid "Ligurian (Ancient)"
-msgstr ""
+msgstr "lígur (antic)"
 
 #. Name for xli
-#, fuzzy
 msgid "Liburnian"
-msgstr "Estonià (et)"
+msgstr "liburni"
 
 #. Name for xln
-#, fuzzy
 msgid "Alanic"
-msgstr "Albanès"
+msgstr "alà"
 
 #. Name for xlo
 msgid "Loup A"
-msgstr ""
+msgstr "loup A"
 
 #. Name for xlp
 msgid "Lepontic"
-msgstr ""
+msgstr "lepòntic"
 
 #. Name for xls
-#, fuzzy
 msgid "Lusitanian"
-msgstr "Estonià (et)"
+msgstr "lusità"
 
 #. Name for xlu
 msgid "Cuneiform Luwian"
-msgstr ""
+msgstr "luvi cuneïforme"
 
 #. Inverted name for xlu
 msgid "Luwian, Cuneiform"
-msgstr ""
+msgstr "luvi, cuneïforme"
 
 #. Name for xly
 msgid "Elymian"
-msgstr ""
+msgstr "elimi"
 
 #. Name for xma
 msgid "Mushungulu"
-msgstr ""
+msgstr "mushungulu"
 
 #. Name for xmb
-#, fuzzy
 msgid "Mbonga"
-msgstr "tsonga"
+msgstr "mbonga"
 
 #. Name for xmc
 msgid "Makhuwa-Marrevone"
-msgstr ""
+msgstr "makhuwa-marrevone"
 
 #. Name for xmd
 msgid "Mbudum"
-msgstr ""
+msgstr "mbudum"
 
 #. Name for xme
-#, fuzzy
 msgid "Median"
-msgstr "Macedoni"
+msgstr "mede"
 
 #. Name for xmf
-#, fuzzy
 msgid "Mingrelian"
-msgstr "mongol"
+msgstr "mingrelià"
 
 #. Name for xmg
-#, fuzzy
 msgid "Mengaka"
-msgstr "Bàltic"
+msgstr "mengaka"
 
 #. Name for xmh
 msgid "Kugu-Muminh"
-msgstr ""
+msgstr "kugu-muminh"
 
 #. Name for xmj
-#, fuzzy
 msgid "Majera"
-msgstr "marathi"
+msgstr "majera"
 
 #. Name for xmk
-#, fuzzy
 msgid "Ancient Macedonian"
-msgstr "Macedoni"
+msgstr "macedoni antic"
 
 #. Inverted name for xmk
-#, fuzzy
 msgid "Macedonian, Ancient"
-msgstr "Macedoni"
+msgstr "macedoni, antic"
 
 #. Name for xml
 msgid "Malaysian Sign Language"
@@ -34398,216 +34381,195 @@ msgstr "malai, Manado"
 
 #. Name for xmn
 msgid "Manichaean Middle Persian"
-msgstr ""
+msgstr "persa mitjà maniqueu"
 
 #. Inverted name for xmn
 msgid "Persian, Manichaean Middle"
-msgstr ""
+msgstr "persa, mitjà maniqueu"
 
 #. Name for xmo
-#, fuzzy
 msgid "Morerebi"
-msgstr "Marges"
+msgstr "morerebi"
 
 #. Name for xmp
 msgid "Kuku-Mu'inh"
-msgstr ""
+msgstr "kuku-mu'inh"
 
 #. Name for xmq
 msgid "Kuku-Mangk"
-msgstr ""
+msgstr "kuku-mangk"
 
 #. Name for xmr
 msgid "Meroitic"
-msgstr ""
+msgstr "meroític"
 
 #. Name for xms
 msgid "Moroccan Sign Language"
 msgstr "llengua de signes marroquina"
 
 #. Name for xmt
-#, fuzzy
 msgid "Matbat"
-msgstr "marathi"
+msgstr "matbat"
 
 #. Name for xmu
-#, fuzzy
 msgid "Kamu"
-msgstr "Turc"
+msgstr "kamu"
 
 #. Name for xmv
 msgid "Antankarana Malagasy"
-msgstr ""
+msgstr "malgaix antankarana"
 
 #. Inverted name for xmv
-#, fuzzy
 msgid "Malagasy, Antankarana"
-msgstr "Balsa"
+msgstr "malgaix, antankarana"
 
 #. Name for xmw
-#, fuzzy
 msgid "Tsimihety Malagasy"
-msgstr "Balsa"
+msgstr "malgaix tsimihety"
 
 #. Inverted name for xmw
 msgid "Malagasy, Tsimihety"
-msgstr ""
+msgstr "malgaix, tsimihety"
 
 #. Name for xmx
 msgid "Salawati"
-msgstr "Salawati"
+msgstr "salawati"
 
 #. Name for xmy
 msgid "Mayaguduna"
-msgstr ""
+msgstr "mayaguduna"
 
 #. Name for xmz
 msgid "Mori Bawah"
-msgstr ""
+msgstr "mori bawah"
 
 #. Name for xna
 msgid "Ancient North Arabian"
-msgstr ""
+msgstr "àrab del nord antic"
 
 #. Inverted name for xna
 msgid "North Arabian, Ancient"
-msgstr ""
+msgstr "àrab del nord, antic"
 
 #. Name for xnb
 msgid "Kanakanabu"
-msgstr ""
+msgstr "kanakanabu"
 
 #. Name for xng
-#, fuzzy
 msgid "Middle Mongolian"
-msgstr "mongol"
+msgstr "mongol mitjà"
 
 #. Inverted name for xng
-#, fuzzy
 msgid "Mongolian, Middle"
-msgstr "mongol"
+msgstr "mongol, mitjà"
 
 #. Name for xnh
-#, fuzzy
 msgid "Kuanhua"
-msgstr "Turc"
+msgstr "kuanhua"
 
 #. Name for xni
-#, fuzzy
 msgid "Ngarigu"
-msgstr "nauruà"
+msgstr "ngarigu"
 
 #. Name for xnj
 msgid "Ngoni (Tanzania)"
-msgstr "Ngoni (Tanzània)"
+msgstr "ngoni (Tanzània)"
 
 #. Name for xnk
-#, fuzzy
 msgid "Nganakarti"
-msgstr "Hongarès"
+msgstr "nganakarti"
 
 #. Name for xnm
 msgid "Ngumbarl"
-msgstr "Ngumbarl"
+msgstr "ngumbarl"
 
 #. Name for xnn
-#, fuzzy
 msgid "Northern Kankanay"
-msgstr "sotho"
+msgstr "kankanay septentrional"
 
 #. Inverted name for xnn
 msgid "Kankanay, Northern"
-msgstr ""
+msgstr "kankanay, septentrional"
 
 #. Name for xno
 msgid "Anglo-Norman"
-msgstr ""
+msgstr "anglonormand"
 
 #. Name for xnq
 msgid "Ngoni (Mozambique)"
-msgstr ""
+msgstr "ngoni (Moçambic)"
 
 #. Name for xnr
-#, fuzzy
 msgid "Kangri"
-msgstr "Turc"
+msgstr "kangri"
 
 #. Name for xns
-#, fuzzy
 msgid "Kanashi"
-msgstr "caixmiri"
+msgstr "kanashi"
 
 #. Name for xnt
-#, fuzzy
 msgid "Narragansett"
-msgstr "Balsa"
+msgstr "narragansett"
 
 #. Name for xnu
 msgid "Nukunul"
-msgstr ""
+msgstr "nunukul"
 
 #. Name for xny
 msgid "Nyiyaparli"
-msgstr ""
+msgstr "nyiyaparli"
 
 #. Name for xnz
 msgid "Kenzi"
-msgstr ""
+msgstr "kenzi"
 
 #. Name for xoc
 msgid "O'chi'chi'"
-msgstr ""
+msgstr "o'chi'chi'"
 
 #. Name for xod
-#, fuzzy
 msgid "Kokoda"
-msgstr "Coreà"
+msgstr "kokoda"
 
 #. Name for xog
-#, fuzzy
 msgid "Soga"
-msgstr "Noruec"
+msgstr "soga"
 
 #. Name for xoi
 msgid "Kominimung"
-msgstr ""
+msgstr "kominimung"
 
 #. Name for xok
 msgid "Xokleng"
-msgstr ""
+msgstr "xokleng"
 
 #. Name for xom
 msgid "Komo (Sudan)"
-msgstr ""
+msgstr "komo (Sudan)"
 
 #. Name for xon
-#, fuzzy
 msgid "Konkomba"
-msgstr "Coreà"
+msgstr "konkomba"
 
 #. Name for xoo
 msgid "Xukurú"
-msgstr ""
+msgstr "xukurú"
 
 #. Name for xop
-#, fuzzy
 msgid "Kopar"
-msgstr "Coreà"
+msgstr "kopar"
 
 #. Name for xor
-#, fuzzy
 msgid "Korubo"
-msgstr "ioruba"
+msgstr "korubo"
 
 #. Name for xow
-#, fuzzy
 msgid "Kowaki"
-msgstr "Coreà"
+msgstr "kowaki"
 
 #. Name for xpa
-#, fuzzy
 msgid "Pirriya"
-msgstr "oriya"
+msgstr "pirriya"
 
 #. Name for xpb
 msgid "Northeastern Tasmanian"
@@ -34618,17 +34580,16 @@ msgid "Tasmanian, Northeastern"
 msgstr "tasmanià, nord-est"
 
 #. Name for xpc
-#, fuzzy
 msgid "Pecheneg"
-msgstr "Txec"
+msgstr "petxeneg"
 
 #. Name for xpd
 msgid "Oyster Bay Tasmanian"
-msgstr "Tasmanià d'Oyster Bay"
+msgstr "tasmanià d'Oyster Bay"
 
 #. Inverted name for xpd
 msgid "Tasmanian, Oyster Bay"
-msgstr "Tasmanià, Oyster Bay"
+msgstr "tasmanià, Oyster Bay"
 
 #. Name for xpe
 msgid "Liberia Kpelle"
@@ -34647,9 +34608,8 @@ msgid "Tasmanian, Southeast"
 msgstr "tasmanià, sud-est"
 
 #. Name for xpg
-#, fuzzy
 msgid "Phrygian"
-msgstr "Imprimeix"
+msgstr "frigi"
 
 #. Name for xph
 msgid "North Midlands Tasmanian"
@@ -34660,69 +34620,64 @@ msgid "Tasmanian, North Midlands"
 msgstr "tasmanià, terres mitjanes del nord"
 
 #. Name for xpi
-#, fuzzy
 msgid "Pictish"
-msgstr "Polonès"
+msgstr "picte"
 
 #. Name for xpj
 msgid "Mpalitjanh"
-msgstr ""
+msgstr "mpalitjanh"
 
 #. Name for xpk
 msgid "Kulina Pano"
-msgstr ""
+msgstr "pano kulina"
 
 #. Inverted name for xpk
 msgid "Pano, Kulina"
-msgstr ""
+msgstr "pano, kulina"
 
 #. Name for xpl
 msgid "Port Sorell Tasmanian"
-msgstr "Tasmanià de Port Sorell"
+msgstr "tasmanià de Port Sorell"
 
 #. Inverted name for xpl
 msgid "Tasmanian, Port Sorell"
-msgstr "Tasmanià, Port Sorell"
+msgstr "tasmanià, Port Sorell"
 
 #. Name for xpm
 msgid "Pumpokol"
-msgstr ""
+msgstr "pumpokol"
 
 #. Name for xpn
 msgid "Kapinawá"
-msgstr ""
+msgstr "kapinawá"
 
 #. Name for xpo
 msgid "Pochutec"
-msgstr ""
+msgstr "pochutec"
 
 #. Name for xpp
 msgid "Puyo-Paekche"
-msgstr ""
+msgstr "puyo-paekche"
 
 #. Name for xpq
 msgid "Mohegan-Pequot"
-msgstr ""
+msgstr "mohegan-pequot"
 
 #. Name for xpr
-#, fuzzy
 msgid "Parthian"
-msgstr "Imprimeix"
+msgstr "part"
 
 #. Name for xps
-#, fuzzy
 msgid "Pisidian"
-msgstr "Imprimeix"
+msgstr "pisidi"
 
 #. Name for xpt
-#, fuzzy
 msgid "Punthamara"
-msgstr "aimara"
+msgstr "punthamara"
 
 #. Name for xpu
-#, fuzzy
 msgid "Punic"
-msgstr "kirundi"
+msgstr "púnic"
 
 #. Name for xpv
 msgid "Northern Tasmanian"
@@ -34750,143 +34705,127 @@ msgstr "tasmanià, sud-oest"
 
 #. Name for xpy
 msgid "Puyo"
-msgstr ""
+msgstr "puyo"
 
 #. Name for xpz
 msgid "Bruny Island Tasmanian"
-msgstr "Tasmanià de Bruny Island"
+msgstr "tasmanià de Bruny Island"
 
 #. Inverted name for xpz
 msgid "Tasmanian, Bruny Island"
-msgstr ""
+msgstr "tasmanià, Bruny Island"
 
 #. Name for xqa
-#, fuzzy
 msgid "Karakhanid"
-msgstr "Tai"
+msgstr "qarakhànida"
 
 #. Name for xqt
-#, fuzzy
 msgid "Qatabanian"
-msgstr "Albanès"
+msgstr "qatabanita"
 
 #. Name for xra
 msgid "Krahô"
-msgstr ""
+msgstr "krahô"
 
 #. Name for xrb
 msgid "Eastern Karaboro"
-msgstr ""
+msgstr "karaboro oriental"
 
 #. Inverted name for xrb
 msgid "Karaboro, Eastern"
-msgstr ""
+msgstr "karaboro, oriental"
 
 #. Name for xrd
 msgid "Gundungurra"
-msgstr ""
+msgstr "gundungurra"
 
 #. Name for xre
-#, fuzzy
 msgid "Kreye"
-msgstr "Grec"
+msgstr "kreye"
 
 #. Name for xrg
-#, fuzzy
 msgid "Minang"
-msgstr "fijià"
+msgstr "minang"
 
 #. Name for xri
 msgid "Krikati-Timbira"
-msgstr ""
+msgstr "krikati-timbira"
 
 #. Name for xrm
-#, fuzzy
 msgid "Armazic"
-msgstr "Àrab"
+msgstr "armazic"
 
 #. Name for xrn
-#, fuzzy
 msgid "Arin"
-msgstr "armeni"
+msgstr "arin"
 
 #. Name for xrr
 msgid "Raetic"
-msgstr ""
+msgstr "rètic"
 
 #. Name for xrt
 msgid "Aranama-Tamique"
-msgstr ""
+msgstr "aranama-tamique"
 
 #. Name for xru
-#, fuzzy
 msgid "Marriammu"
-msgstr "Marges"
+msgstr "marriammu"
 
 #. Name for xrw
-#, fuzzy
 msgid "Karawa"
-msgstr "Marges"
+msgstr "karawa"
 
 #. Name for xsa
-#, fuzzy
 msgid "Sabaean"
-msgstr "samoà"
+msgstr "sabeu"
 
 #. Name for xsb
-#, fuzzy
 msgid "Sambal"
-msgstr "samoà"
+msgstr "sambal"
 
 #. Name for xsc
-#, fuzzy
 msgid "Scythian"
-msgstr "Ucraïnès"
+msgstr "escita"
 
 #. Name for xsd
-#, fuzzy
 msgid "Sidetic"
-msgstr "sindhi"
+msgstr "sidètic"
 
 #. Name for xse
-#, fuzzy
 msgid "Sempan"
-msgstr "samoà"
+msgstr "sempan"
 
 #. Name for xsh
-#, fuzzy
 msgid "Shamang"
-msgstr "samoà"
+msgstr "shamang"
 
 #. Name for xsi
 msgid "Sio"
-msgstr ""
+msgstr "sio"
 
 #. Name for xsj
 msgid "Subi"
-msgstr "Subi"
+msgstr "subi"
 
 #. Name for xsl
 msgid "South Slavey"
-msgstr ""
+msgstr "slave del sud"
 
 #. Inverted name for xsl
 msgid "Slavey, South"
-msgstr ""
+msgstr "slave, sud"
 
 #. Name for xsm
-#, fuzzy
 msgid "Kasem"
-msgstr "caixmiri"
+msgstr "kasem"
 
 #. Name for xsn
 msgid "Sanga (Nigeria)"
-msgstr ""
+msgstr "sanga (Nigèria)"
 
 #. Name for xso
-#, fuzzy
 msgid "Solano"
-msgstr "sango"
+msgstr "solano"
 
 #. Name for xsp
 msgid "Silopi"
@@ -34894,26 +34833,23 @@ msgstr "silopi"
 
 #. Name for xsq
 msgid "Makhuwa-Saka"
-msgstr ""
+msgstr "makhuwa-saka"
 
 #. Name for xsr
-#, fuzzy
 msgid "Sherpa"
-msgstr "Serbi"
+msgstr "xerpa"
 
 #. Name for xsu
 msgid "Sanumá"
-msgstr ""
+msgstr "sanumá"
 
 #. Name for xsv
-#, fuzzy
 msgid "Sudovian"
-msgstr "Eslovè"
+msgstr "sudovià"
 
 #. Name for xsy
-#, fuzzy
 msgid "Saisiyat"
-msgstr "Sans-serif"
+msgstr "saisiyat"
 
 #. Name for xta
 msgid "Alcozauca Mixtec"
@@ -34933,7 +34869,7 @@ msgstr "mixtec, Chazumba"
 
 #. Name for xtc
 msgid "Katcha-Kadugli-Miri"
-msgstr ""
+msgstr "katcha-kadugli-miri"
 
 #. Name for xtd
 msgid "Diuxi-Tilantongo Mixtec"
@@ -34945,19 +34881,19 @@ msgstr "mixtec, Diuxi-Tilantongo"
 
 #. Name for xte
 msgid "Ketengban"
-msgstr ""
+msgstr "ketengban"
 
 #. Name for xtg
 msgid "Transalpine Gaulish"
-msgstr ""
+msgstr "gal transalpí"
 
 #. Inverted name for xtg
 msgid "Gaulish, Transalpine"
-msgstr ""
+msgstr "gal, transalpí"
 
 #. Name for xth
 msgid "Yitha Yitha"
-msgstr ""
+msgstr "yitha yitha"
 
 #. Name for xti
 msgid "Sinicahua Mixtec"
@@ -35013,15 +34949,15 @@ msgstr "mixtec, San Miguel Piedras"
 
 #. Name for xtq
 msgid "Tumshuqese"
-msgstr ""
+msgstr "tumshuqès"
 
 #. Name for xtr
 msgid "Early Tripuri"
-msgstr ""
+msgstr "tripuri antic"
 
 #. Inverted name for xtr
 msgid "Tripuri, Early"
-msgstr ""
+msgstr "tripuri, antic"
 
 #. Name for xts
 msgid "Sindihui Mixtec"
@@ -35048,14 +34984,12 @@ msgid "Mixtec, Cuyamecalco"
 msgstr "mixtec, Cuyamecalco"
 
 #. Name for xtv
-#, fuzzy
 msgid "Thawa"
-msgstr "Marges"
+msgstr "thawa"
 
 #. Name for xtw
-#, fuzzy
 msgid "Tawandê"
-msgstr "tswana"
+msgstr "tawandê"
 
 #. Name for xty
 msgid "Yoloxochitl Mixtec"
@@ -35067,132 +35001,123 @@ msgstr "mixtec, Yoloxochitl"
 
 #. Name for xua
 msgid "Alu Kurumba"
-msgstr ""
+msgstr "alu kurumba"
 
 #. Inverted name for xua
 msgid "Kurumba, Alu"
-msgstr ""
+msgstr "kurumba, alu"
 
 #. Name for xub
 msgid "Betta Kurumba"
-msgstr ""
+msgstr "betta kurumba"
 
 #. Inverted name for xub
 msgid "Kurumba, Betta"
-msgstr ""
+msgstr "kurumba, betta"
 
 #. Name for xud
 msgid "Umiida"
-msgstr ""
+msgstr "umiida"
 
 #. Name for xug
 msgid "Kunigami"
-msgstr ""
+msgstr "kunigami"
 
 #. Name for xuj
 msgid "Jennu Kurumba"
-msgstr ""
+msgstr "jennu kurumba"
 
 #. Inverted name for xuj
 msgid "Kurumba, Jennu"
-msgstr ""
+msgstr "kurumba, jennu"
 
 #. Name for xul
 msgid "Ngunawal"
-msgstr ""
+msgstr "ngunawal"
 
 #. Name for xum
-#, fuzzy
 msgid "Umbrian"
-msgstr "Estonià (et)"
+msgstr "umbre"
 
 #. Name for xun
-#, fuzzy
 msgid "Unggaranggu"
-msgstr "Ucraïnès"
+msgstr "unggaranggu"
 
 #. Name for xuo
 msgid "Kuo"
-msgstr ""
+msgstr "kuo"
 
 #. Name for xup
 msgid "Upper Umpqua"
-msgstr ""
+msgstr "alt umpqua"
 
 #. Inverted name for xup
 msgid "Umpqua, Upper"
-msgstr ""
+msgstr "umpqua, alt"
 
 #. Name for xur
-#, fuzzy
 msgid "Urartian"
-msgstr "Croat"
+msgstr "urartià"
 
 #. Name for xut
 msgid "Kuthant"
-msgstr ""
+msgstr "kuthant"
 
 #. Name for xuu
-#, fuzzy
 msgid "Kxoe"
-msgstr "Coreà"
+msgstr "kxoe"
 
 #. Name for xve
 msgid "Venetic"
-msgstr ""
+msgstr "venètic"
 
 #. Name for xvi
-#, fuzzy
 msgid "Kamviri"
-msgstr "caixmiri"
+msgstr "kamviri"
 
 #. Name for xvn
 msgid "Vandalic"
-msgstr ""
+msgstr "vàndal"
 
 #. Name for xvo
-#, fuzzy
 msgid "Volscian"
-msgstr "Romanès"
+msgstr "volsc"
 
 #. Name for xvs
-#, fuzzy
 msgid "Vestinian"
-msgstr "Estonià"
+msgstr "vestí"
 
 #. Name for xwa
-#, fuzzy
 msgid "Kwaza"
-msgstr "kazakh"
+msgstr "kwaza"
 
 #. Name for xwc
 msgid "Woccon"
-msgstr ""
+msgstr "woccon"
 
 #. Name for xwd
 msgid "Wadi Wadi"
-msgstr ""
+msgstr "wadi wadi"
 
 #. Name for xwe
 msgid "Xwela Gbe"
-msgstr ""
+msgstr "xwela gbe"
 
 #. Inverted name for xwe
 msgid "Gbe, Xwela"
-msgstr ""
+msgstr "gbe, xwela"
 
 #. Name for xwg
 msgid "Kwegu"
-msgstr ""
+msgstr "kwegu"
 
 #. Name for xwj
 msgid "Wajuk"
-msgstr ""
+msgstr "wajuk"
 
 #. Name for xwk
-#, fuzzy
 msgid "Wangkumara"
-msgstr "sango"
+msgstr "wangkumara"
 
 #. Name for xwl
 msgid "Western Xwla Gbe"
@@ -35204,409 +35129,367 @@ msgstr "gbe, xwla occidental"
 
 #. Name for xwo
 msgid "Written Oirat"
-msgstr ""
+msgstr "oirat escrit"
 
 #. Inverted name for xwo
 msgid "Oirat, Written"
-msgstr ""
+msgstr "oirat, escrit"
 
 #. Name for xwr
 msgid "Kwerba Mamberamo"
-msgstr ""
+msgstr "kwerba mamberamo"
 
 #. Name for xwt
 msgid "Wotjobaluk"
-msgstr ""
+msgstr "wotjobaluk"
 
 #. Name for xww
 msgid "Wemba Wemba"
-msgstr ""
+msgstr "wemba wemba"
 
 #. Name for xxb
-#, fuzzy
 msgid "Boro (Ghana)"
-msgstr "Indonesi"
+msgstr "boro (Ghana)"
 
 #. Name for xxk
 msgid "Ke'o"
-msgstr ""
+msgstr "ke'o"
 
 #. Name for xxm
 msgid "Minkin"
-msgstr ""
+msgstr "minkin"
 
 #. Name for xxr
-#, fuzzy
 msgid "Koropó"
-msgstr "Coreà"
+msgstr "koropó"
 
 #. Name for xxt
-#, fuzzy
 msgid "Tambora"
-msgstr "tagàlog"
+msgstr "tambora"
 
 #. Name for xya
 msgid "Yaygir"
-msgstr ""
+msgstr "yaygir"
 
 #. Name for xyb
-#, fuzzy
 msgid "Yandjibara"
-msgstr "Format"
+msgstr "yandjibara"
 
 #. Name for xyj
 msgid "Mayi-Yapi"
-msgstr ""
+msgstr "mayi-yapi"
 
 #. Name for xyk
-#, fuzzy
 msgid "Mayi-Kulan"
-msgstr "Balsa"
+msgstr "mayi-kulan"
 
 #. Name for xyl
-#, fuzzy
 msgid "Yalakalore"
-msgstr "Fitxer"
+msgstr "yalakalore"
 
 #. Name for xyt
 msgid "Mayi-Thakurti"
-msgstr ""
+msgstr "mayi-thakurti"
 
 #. Name for xyy
 msgid "Yorta Yorta"
-msgstr ""
+msgstr "yorta yorta"
 
 #. Name for xzh
 msgid "Zhang-Zhung"
-msgstr ""
+msgstr "zhang-zhung"
 
 #. Name for xzm
-#, fuzzy
 msgid "Zemgalian"
-msgstr "Nou _àlies"
+msgstr "zemgalià"
 
 #. Name for xzp
 msgid "Ancient Zapotec"
-msgstr ""
+msgstr "zapoteca antic"
 
 #. Inverted name for xzp
-#, fuzzy
 msgid "Zapotec, Ancient"
-msgstr "Macedoni"
+msgstr "zapoteca, antic"
 
 #. Name for yaa
 msgid "Yaminahua"
-msgstr ""
+msgstr "yaminawa"
 
 #. Name for yab
 msgid "Yuhup"
-msgstr ""
+msgstr "yuhup"
 
 #. Name for yac
 msgid "Pass Valley Yali"
-msgstr ""
+msgstr "yali de Pass Valley"
 
 #. Inverted name for yac
 msgid "Yali, Pass Valley"
-msgstr ""
+msgstr "yali, Pass Valley"
 
 #. Name for yad
-#, fuzzy
 msgid "Yagua"
-msgstr "Balsa"
+msgstr "yagua"
 
 #. Name for yae
 msgid "Pumé"
-msgstr ""
+msgstr "pumé"
 
 #. Name for yaf
 msgid "Yaka (Democratic Republic of Congo)"
-msgstr ""
+msgstr "yaka (República Democràtica del Congo)"
 
 #. Name for yag
 msgid "Yámana"
-msgstr ""
+msgstr "yámana"
 
 #. Name for yah
 msgid "Yazgulyam"
-msgstr ""
+msgstr "yazgulyam"
 
 #. Name for yai
-#, fuzzy
 msgid "Yagnobi"
-msgstr "Format"
+msgstr "yagnobi"
 
 #. Name for yaj
 msgid "Banda-Yangere"
 msgstr "banda-yangere"
 
 #. Name for yak
-#, fuzzy
 msgid "Yakama"
-msgstr "Format"
+msgstr "yakama"
 
 #. Name for yal
 msgid "Yalunka"
-msgstr ""
+msgstr "yalunka"
 
 #. Name for yam
 msgid "Yamba"
-msgstr ""
+msgstr "yamba"
 
 #. Name for yan
-#, fuzzy
 msgid "Mayangna"
-msgstr "malaialam"
+msgstr "mayangna"
 
 #. Name for yao
-#, fuzzy
 msgid "Yao"
-msgstr "Format"
+msgstr "yao"
 
 #. Name for yap
-#, fuzzy
 msgid "Yapese"
-msgstr "Japonès"
+msgstr "yapese"
 
 #. Name for yaq
 msgid "Yaqui"
-msgstr ""
+msgstr "yaqui"
 
 #. Name for yar
 msgid "Yabarana"
-msgstr ""
+msgstr "yabarana"
 
 #. Name for yas
 msgid "Nugunu (Cameroon)"
-msgstr ""
+msgstr "nugunu (Camerun)"
 
 #. Name for yat
 msgid "Yambeta"
-msgstr ""
+msgstr "yambeta"
 
 #. Name for yau
-#, fuzzy
 msgid "Yuwana"
-msgstr "tswana"
+msgstr "yuwana"
 
 #. Name for yav
 msgid "Yangben"
-msgstr ""
+msgstr "yangben"
 
 #. Name for yaw
 msgid "Yawalapití"
-msgstr ""
+msgstr "yawalapití"
 
 #. Name for yax
-#, fuzzy
 msgid "Yauma"
-msgstr "Balsa"
+msgstr "yauma"
 
 #. Name for yay
 msgid "Agwagwune"
-msgstr ""
+msgstr "agwagwune"
 
 #. Name for yaz
 msgid "Lokaa"
-msgstr ""
+msgstr "lokaa"
 
 #. Name for yba
-#, fuzzy
 msgid "Yala"
-msgstr "Balsa"
+msgstr "yala"
 
 #. Name for ybb
 msgid "Yemba"
-msgstr ""
+msgstr "yemba"
 
 #. Name for ybe
 msgid "West Yugur"
-msgstr ""
+msgstr "yugur occidental"
 
 #. Inverted name for ybe
 msgid "Yugur, West"
-msgstr ""
+msgstr "yugur, occidental"
 
 #. Name for ybh
 msgid "Yakha"
-msgstr ""
+msgstr "yakha"
 
 #. Name for ybi
 msgid "Yamphu"
-msgstr ""
+msgstr "yamphu"
 
 #. Name for ybj
-#, fuzzy
 msgid "Hasha"
-msgstr "Balsa"
+msgstr "hasha"
 
 #. Name for ybk
-#, fuzzy
 msgid "Bokha"
-msgstr "bhutanès"
+msgstr "bokha"
 
 #. Name for ybl
 msgid "Yukuben"
-msgstr ""
+msgstr "yukuben"
 
 #. Name for ybm
-#, fuzzy
 msgid "Yaben"
-msgstr "Coreà"
+msgstr "yaben"
 
 #. Name for ybn
 msgid "Yabaâna"
-msgstr ""
+msgstr "yabaâna"
 
 #. Name for ybo
-#, fuzzy
 msgid "Yabong"
-msgstr "Format"
+msgstr "yabong"
 
 #. Name for ybx
-#, fuzzy
 msgid "Yawiyo"
-msgstr "Format"
+msgstr "yawiyo"
 
 #. Name for yby
 msgid "Yaweyuha"
-msgstr ""
+msgstr "yaweyuha"
 
 #. Name for ych
-#, fuzzy
 msgid "Chesu"
-msgstr "Xinès"
+msgstr "chesu"
 
 #. Name for ycl
-#, fuzzy
 msgid "Lolopo"
-msgstr "wòlof"
+msgstr "lolopo"
 
 #. Name for ycn
-#, fuzzy
 msgid "Yucuna"
-msgstr "quètxua"
+msgstr "yucuna"
 
 #. Name for ycp
-#, fuzzy
 msgid "Chepya"
-msgstr "Indonesi"
+msgstr "chepya"
 
 #. Name for ycr
-#, fuzzy
 msgid "Yilan Creole"
-msgstr "malaialam"
+msgstr "crioll de Yilan"
 
 #. Name for yda
-#, fuzzy
 msgid "Yanda"
-msgstr "Marges"
+msgstr "yanda"
 
 #. Name for ydd
-#, fuzzy
 msgid "Eastern Yiddish"
-msgstr "jiddish"
+msgstr "ídix oriental"
 
 #. Inverted name for ydd
-#, fuzzy
 msgid "Yiddish, Eastern"
-msgstr "jiddish"
+msgstr "ídix, oriental"
 
 #. Name for yde
 msgid "Yangum Dey"
-msgstr ""
+msgstr "yangum dey"
 
 #. Name for ydg
-#, fuzzy
 msgid "Yidgha"
-msgstr "jiddish"
+msgstr "yidgha"
 
 #. Name for ydk
-#, fuzzy
 msgid "Yoidik"
-msgstr "jiddish"
+msgstr "yoidik"
 
 #. Name for yea
 msgid "Ravula"
-msgstr ""
+msgstr "ravula"
 
 #. Name for yec
-#, fuzzy
 msgid "Yeniche"
-msgstr "Francès"
+msgstr "yeniche"
 
 #. Name for yee
 msgid "Yimas"
-msgstr ""
+msgstr "yimas"
 
 #. Name for yei
 msgid "Yeni"
-msgstr ""
+msgstr "yeni"
 
 #. Name for yej
-#, fuzzy
 msgid "Yevanic"
-msgstr "Islandès"
+msgstr "ievànic"
 
 #. Name for yel
 msgid "Yela"
-msgstr ""
+msgstr "yela"
 
 #. Name for yer
-#, fuzzy
 msgid "Tarok"
-msgstr "Tai"
+msgstr "tarok"
 
 #. Name for yes
-#, fuzzy
 msgid "Nyankpa"
-msgstr "Marges"
+msgstr "nyankpa"
 
 #. Name for yet
 msgid "Yetfa"
-msgstr ""
+msgstr "yetfa"
 
 #. Name for yeu
 msgid "Yerukula"
-msgstr ""
+msgstr "yerukula"
 
 #. Name for yev
-#, fuzzy
 msgid "Yapunda"
-msgstr "Marges"
+msgstr "yapunda"
 
 #. Name for yey
 msgid "Yeyi"
-msgstr ""
+msgstr "yeyi"
 
 #. Name for yga
-#, fuzzy
 msgid "Malyangapa"
-msgstr "malaialam"
+msgstr "malyangapa"
 
 #. Name for ygi
-#, fuzzy
 msgid "Yiningayi"
-msgstr "Turc"
+msgstr "yiningayi"
 
 #. Name for ygl
 msgid "Yangum Gel"
-msgstr ""
+msgstr "yangum gel"
 
 #. Name for ygm
-#, fuzzy
 msgid "Yagomi"
-msgstr "Format"
+msgstr "yagomi"
 
 #. Name for ygp
-#, fuzzy
 msgid "Gepo"
-msgstr "Grec"
+msgstr "gepo"
 
 #. Name for ygr
-#, fuzzy
 msgid "Yagaria"
-msgstr "Búlgar"
+msgstr "yagaria"
 
 #. Name for ygs
 msgid "Yolŋu Sign Language"
@@ -35614,22 +35497,19 @@ msgstr "llengua de signes Yolŋu"
 
 #. Name for ygu
 msgid "Yugul"
-msgstr ""
+msgstr "yugul"
 
 #. Name for ygw
-#, fuzzy
 msgid "Yagwoia"
-msgstr "Marges"
+msgstr "yagwoia"
 
 #. Name for yha
-#, fuzzy
 msgid "Baha Buyang"
-msgstr "Marges"
+msgstr "baha buyang"
 
 #. Inverted name for yha
-#, fuzzy
 msgid "Buyang, Baha"
-msgstr "Bàltic"
+msgstr "buyang, baha"
 
 #. Name for yhd
 msgid "Judeo-Iraqi Arabic"
@@ -35641,467 +35521,407 @@ msgstr "àrab, judeoiraquí"
 
 #. Name for yhl
 msgid "Hlepho Phowa"
-msgstr ""
+msgstr "hlepho phowa"
 
 #. Inverted name for yhl
 msgid "Phowa, Hlepho"
-msgstr ""
+msgstr "phowa, hlepho"
 
 #. Name for yhs
 msgid "Yan-nhaŋu Sign Language"
 msgstr "llengua de signes Yan-nhaŋu"
 
 #. Name for yia
-#, fuzzy
 msgid "Yinggarda"
-msgstr "Le_gal"
+msgstr "yinggarda"
 
 #. Name for yid
 msgid "Yiddish"
-msgstr "jiddish"
+msgstr "ídix"
 
 #. Name for yif
-#, fuzzy
 msgid "Ache"
-msgstr "Xinès"
+msgstr "ache"
 
 #. Name for yig
 msgid "Wusa Nasu"
-msgstr ""
+msgstr "wusa nasu"
 
 #. Inverted name for yig
 msgid "Nasu, Wusa"
-msgstr ""
+msgstr "nasu, wusa"
 
 #. Name for yih
-#, fuzzy
 msgid "Western Yiddish"
-msgstr "Ucraïnès"
+msgstr "ídix occidental"
 
 #. Inverted name for yih
-#, fuzzy
 msgid "Yiddish, Western"
-msgstr "jiddish"
+msgstr "ídix, occidental"
 
 #. Name for yii
-#, fuzzy
 msgid "Yidiny"
-msgstr "jiddish"
+msgstr "yidiny"
 
 #. Name for yij
 msgid "Yindjibarndi"
-msgstr ""
+msgstr "yindjibarndi"
 
 #. Name for yik
 msgid "Dongshanba Lalo"
-msgstr ""
+msgstr "lalo dongshanba"
 
 #. Inverted name for yik
 msgid "Lalo, Dongshanba"
-msgstr ""
+msgstr "lalo, dongshanba"
 
 #. Name for yil
 msgid "Yindjilandji"
-msgstr ""
+msgstr "yindjilandji"
 
 #. Name for yim
-#, fuzzy
 msgid "Yimchungru Naga"
-msgstr "Croat (hr)"
+msgstr "naga yimchungru"
 
 #. Inverted name for yim
 msgid "Naga, Yimchungru"
-msgstr ""
+msgstr "naga, yimchungru"
 
 #. Name for yin
 msgid "Riang Lai"
-msgstr "Riang Lai"
+msgstr "riang lai"
 
 #. Name for yip
-#, fuzzy
 msgid "Pholo"
-msgstr "wòlof"
+msgstr "pholo"
 
 #. Name for yiq
-#, fuzzy
 msgid "Miqie"
-msgstr "Marges"
+msgstr "miqie"
 
 #. Name for yir
-#, fuzzy
 msgid "North Awyu"
-msgstr "Coreà"
+msgstr "awyu septentrional"
 
 #. Inverted name for yir
 msgid "Awyu, North"
-msgstr ""
+msgstr "awyu, septentrional"
 
 #. Name for yis
-#, fuzzy
 msgid "Yis"
-msgstr "jiddish"
+msgstr "yis"
 
 #. Name for yit
 msgid "Eastern Lalu"
-msgstr ""
+msgstr "lalu oriental"
 
 #. Inverted name for yit
-#, fuzzy
 msgid "Lalu, Eastern"
-msgstr "Ucraïnès"
+msgstr "lalu, oriental"
 
 #. Name for yiu
-#, fuzzy
 msgid "Awu"
-msgstr "Àrab"
+msgstr "awu"
 
 #. Name for yiv
-#, fuzzy
 msgid "Northern Nisu"
-msgstr "sotho"
+msgstr "nisu septentrional"
 
 #. Inverted name for yiv
-#, fuzzy
 msgid "Nisu, Northern"
-msgstr "sotho"
+msgstr "nisu, septentrional"
 
 #. Name for yix
-#, fuzzy
 msgid "Axi Yi"
-msgstr "Turc"
+msgstr "yi axi"
 
 #. Inverted name for yix
 msgid "Yi, Axi"
-msgstr ""
+msgstr "yi, axi"
 
 #. Name for yiz
 msgid "Azhe"
-msgstr ""
+msgstr "azhe"
 
 #. Name for yka
-#, fuzzy
 msgid "Yakan"
-msgstr "Afrikaans"
+msgstr "yakan"
 
 #. Name for ykg
-#, fuzzy
 msgid "Northern Yukaghir"
-msgstr "sotho"
+msgstr "yukaghir septentrional"
 
 #. Inverted name for ykg
 msgid "Yukaghir, Northern"
-msgstr ""
+msgstr "yukaghir, septentrional"
 
 #. Name for ykh
-#, fuzzy
 msgid "Khamnigan Mongol"
-msgstr "Croat (hr)"
+msgstr "mongol khamnigan"
 
 #. Name for yki
 msgid "Yoke"
-msgstr ""
+msgstr "yoke"
 
 #. Name for ykk
 msgid "Yakaikeke"
-msgstr ""
+msgstr "yakaikeke"
 
 #. Name for ykl
-#, fuzzy
 msgid "Khlula"
-msgstr "Balsa"
+msgstr "khlula"
 
 #. Name for ykm
-#, fuzzy
 msgid "Kap"
-msgstr "Tai"
+msgstr "kap"
 
 #. Name for ykn
 msgid "Kua-nsi"
-msgstr ""
+msgstr "kua-nsi"
 
 #. Name for yko
-#, fuzzy
 msgid "Yasa"
-msgstr "Balsa"
+msgstr "yasa"
 
 #. Name for ykr
-#, fuzzy
 msgid "Yekora"
-msgstr "ioruba"
+msgstr "yekora"
 
 #. Name for ykt
-#, fuzzy
 msgid "Kathu"
-msgstr "Tai"
+msgstr "kathu"
 
 #. Name for yku
-#, fuzzy
 msgid "Kuamasi"
-msgstr "kannada"
+msgstr "kuamasi"
 
 #. Name for yky
-#, fuzzy
 msgid "Yakoma"
-msgstr "Format"
+msgstr "yakoma"
 
 #. Name for yla
 msgid "Yaul"
-msgstr ""
+msgstr "yaul"
 
 #. Name for ylb
-#, fuzzy
 msgid "Yaleba"
-msgstr "ioruba"
+msgstr "yaleba"
 
 #. Name for yle
-#, fuzzy
 msgid "Yele"
-msgstr "Japonès"
+msgstr "yele"
 
 #. Name for ylg
-#, fuzzy
 msgid "Yelogu"
-msgstr "telugu"
+msgstr "yelogu"
 
 #. Name for yli
 msgid "Angguruk Yali"
-msgstr ""
+msgstr "yali angguruk"
 
 #. Inverted name for yli
 msgid "Yali, Angguruk"
-msgstr ""
+msgstr "yali, angguruk"
 
 #. Name for yll
 msgid "Yil"
-msgstr ""
+msgstr "yil"
 
 #. Name for ylm
-#, fuzzy
 msgid "Limi"
-msgstr "Estonià (et)"
+msgstr "limi"
 
 #. Name for yln
 msgid "Langnian Buyang"
-msgstr ""
+msgstr "buyang langnian"
 
 #. Inverted name for yln
-#, fuzzy
 msgid "Buyang, Langnian"
-msgstr "Búlgar"
+msgstr "buyang, langnian"
 
 #. Name for ylo
-#, fuzzy
 msgid "Naluo Yi"
-msgstr "nauruà"
+msgstr "yi naluo"
 
 #. Inverted name for ylo
 msgid "Yi, Naluo"
-msgstr ""
+msgstr "yi, naluo"
 
 #. Name for ylr
 msgid "Yalarnnga"
-msgstr ""
+msgstr "yalarnnga"
 
 #. Name for ylu
 msgid "Aribwaung"
-msgstr ""
+msgstr "aribwaung"
 
 #. Name for yly
 msgid "Nyâlayu"
-msgstr ""
+msgstr "nyâlayu"
 
 #. Name for ymb
-#, fuzzy
 msgid "Yambes"
-msgstr "Japonès"
+msgstr "yambes"
 
 #. Name for ymc
-#, fuzzy
 msgid "Southern Muji"
-msgstr "sotho"
+msgstr "muji meridional"
 
 #. Inverted name for ymc
-#, fuzzy
 msgid "Muji, Southern"
-msgstr "sotho"
+msgstr "muji, meridional"
 
 #. Name for ymd
-#, fuzzy
 msgid "Muda"
-msgstr "Marges"
+msgstr "muda"
 
 #. Name for yme
-#, fuzzy
 msgid "Yameo"
-msgstr "Format"
+msgstr "yameo"
 
 #. Name for ymg
 msgid "Yamongeri"
-msgstr ""
+msgstr "yamongeri"
 
 #. Name for ymh
-#, fuzzy
 msgid "Mili"
-msgstr "Marges"
+msgstr "mili"
 
 #. Name for ymi
-#, fuzzy
 msgid "Moji"
-msgstr "Marges"
+msgstr "moji"
 
 #. Name for ymk
 msgid "Makwe"
-msgstr ""
+msgstr "makwe"
 
 #. Name for yml
 msgid "Iamalele"
-msgstr ""
+msgstr "iamalele"
 
 #. Name for ymm
-#, fuzzy
 msgid "Maay"
-msgstr "Balsa"
+msgstr "maay"
 
 #. Name for ymn
 msgid "Yamna"
-msgstr ""
+msgstr "yamna"
 
 #. Name for ymo
-#, fuzzy
 msgid "Yangum Mon"
-msgstr "samoà"
+msgstr "yangum mon"
 
 #. Name for ymp
 msgid "Yamap"
-msgstr ""
+msgstr "yamap"
 
 #. Name for ymq
 msgid "Qila Muji"
-msgstr ""
+msgstr "muji qila"
 
 #. Inverted name for ymq
-#, fuzzy
 msgid "Muji, Qila"
-msgstr "Turc"
+msgstr "muji, qila"
 
 #. Name for ymr
-#, fuzzy
 msgid "Malasar"
-msgstr "Balsa"
+msgstr "malasar"
 
 #. Name for yms
-#, fuzzy
 msgid "Mysian"
-msgstr "Romanès"
+msgstr "misi"
 
 #. Name for ymx
-#, fuzzy
 msgid "Northern Muji"
-msgstr "sotho"
+msgstr "muji septentrional"
 
 #. Inverted name for ymx
-#, fuzzy
 msgid "Muji, Northern"
-msgstr "sotho"
+msgstr "muji, septentrional"
 
 #. Name for ymz
-#, fuzzy
 msgid "Muzi"
-msgstr "Marges"
+msgstr "muzi"
 
 #. Name for yna
-#, fuzzy
 msgid "Aluo"
-msgstr "sango"
+msgstr "aluo"
 
 #. Name for ynb
-#, fuzzy
 msgid "Yamben"
-msgstr "Japonès"
+msgstr "yamben"
 
 #. Name for ynd
-#, fuzzy
 msgid "Yandruwandha"
-msgstr "kinyarwanda"
+msgstr "yandruwandha"
 
 #. Name for yne
-#, fuzzy
 msgid "Lang'e"
-msgstr "sango"
+msgstr "lang'e"
 
 #. Name for yng
-#, fuzzy
 msgid "Yango"
-msgstr "sango"
+msgstr "yango"
 
 #. Name for ynk
 msgid "Naukan Yupik"
-msgstr ""
+msgstr "yupik naukan"
 
 #. Inverted name for ynk
 msgid "Yupik, Naukan"
-msgstr ""
+msgstr "yupik, naukan"
 
 #. Name for ynl
 msgid "Yangulam"
-msgstr ""
+msgstr "yangulam"
 
 #. Name for ynn
-#, fuzzy
 msgid "Yana"
-msgstr "tswana"
+msgstr "yana"
 
 #. Name for yno
-#, fuzzy
 msgid "Yong"
-msgstr "tsonga"
+msgstr "yong"
 
 #. Name for ynq
-#, fuzzy
 msgid "Yendang"
-msgstr "Bàltic"
+msgstr "yendang"
 
 #. Name for yns
-#, fuzzy
 msgid "Yansi"
-msgstr "Sans-serif"
+msgstr "yansi"
 
 #. Name for ynu
 msgid "Yahuna"
-msgstr ""
+msgstr "yahuna"
 
 #. Name for yob
-#, fuzzy
 msgid "Yoba"
-msgstr "ioruba"
+msgstr "yoba"
 
 #. Name for yog
-#, fuzzy
 msgid "Yogad"
-msgstr "Marges"
+msgstr "yogad"
 
 #. Name for yoi
-#, fuzzy
 msgid "Yonaguni"
-msgstr "Coreà"
+msgstr "yonaguni"
 
 #. Name for yok
 msgid "Yokuts"
-msgstr ""
+msgstr "yokuts"
 
 #. Name for yol
-#, fuzzy
 msgid "Yola"
-msgstr "Coreà"
+msgstr "iola"
 
 #. Name for yom
 msgid "Yombe"
-msgstr ""
+msgstr "yombe"
 
 #. Name for yon
-#, fuzzy
 msgid "Yongkom"
-msgstr "tsonga"
+msgstr "yongkom"
 
 #. Name for yor
 msgid "Yoruba"
@@ -36109,133 +35929,119 @@ msgstr "ioruba"
 
 #. Name for yot
 msgid "Yotti"
-msgstr ""
+msgstr "yotti"
 
 #. Name for yox
 msgid "Yoron"
-msgstr ""
+msgstr "yoron"
 
 #. Name for yoy
-#, fuzzy
 msgid "Yoy"
-msgstr "Format"
+msgstr "yoy"
 
 #. Name for ypa
-#, fuzzy
 msgid "Phala"
-msgstr "Català"
+msgstr "phala"
 
 #. Name for ypb
 msgid "Labo Phowa"
-msgstr ""
+msgstr "phowa labo"
 
 #. Inverted name for ypb
 msgid "Phowa, Labo"
-msgstr ""
+msgstr "phowa labo"
 
 #. Name for ypg
-#, fuzzy
 msgid "Phola"
-msgstr "Balsa"
+msgstr "phola"
 
 #. Name for yph
-#, fuzzy
 msgid "Phupha"
-msgstr "Balsa"
+msgstr "phupha"
 
 #. Name for ypm
-#, fuzzy
 msgid "Phuma"
-msgstr "Balsa"
+msgstr "phuma"
 
 #. Name for ypn
 msgid "Ani Phowa"
-msgstr ""
+msgstr "phowa ani"
 
 #. Inverted name for ypn
-#, fuzzy
 msgid "Phowa, Ani"
-msgstr "Nou _àlies"
+msgstr "phowa, ani"
 
 #. Name for ypo
-#, fuzzy
 msgid "Alo Phola"
-msgstr "Balsa"
+msgstr "phola alo"
 
 #. Inverted name for ypo
 msgid "Phola, Alo"
-msgstr ""
+msgstr "phola, alo"
 
 #. Name for ypp
-#, fuzzy
 msgid "Phupa"
-msgstr "Balsa"
+msgstr "phupa"
 
 #. Name for ypz
-#, fuzzy
 msgid "Phuza"
-msgstr "Balsa"
+msgstr "phuza"
 
 #. Name for yra
 msgid "Yerakai"
-msgstr ""
+msgstr "yerakai"
 
 #. Name for yrb
-#, fuzzy
 msgid "Yareba"
-msgstr "ioruba"
+msgstr "yareba"
 
 #. Name for yre
-#, fuzzy
 msgid "Yaouré"
-msgstr "Format"
+msgstr "yaouré"
 
 #. Name for yrk
 msgid "Nenets"
-msgstr ""
+msgstr "nènets"
 
 #. Name for yrl
 msgid "Nhengatu"
-msgstr ""
+msgstr "nhengatu"
 
 #. Name for yrm
 msgid "Yirrk-Mel"
-msgstr ""
+msgstr "yirrk-mel"
 
 #. Name for yrn
 msgid "Yerong"
-msgstr ""
+msgstr "yerong"
 
 #. Name for yro
 msgid "Yaroamë"
-msgstr ""
+msgstr "Iaroamë"
 
 #. Name for yrs
 msgid "Yarsun"
-msgstr ""
+msgstr "yarsun"
 
 #. Name for yrw
 msgid "Yarawata"
-msgstr ""
+msgstr "yarawata"
 
 #. Name for yry
-#, fuzzy
 msgid "Yarluyandi"
-msgstr "Català"
+msgstr "yarluyandi"
 
 #. Name for ysc
 msgid "Yassic"
-msgstr ""
+msgstr "jassic"
 
 #. Name for ysd
-#, fuzzy
 msgid "Samatao"
-msgstr "samoà"
+msgstr "samatao"
 
 #. Name for ysg
-#, fuzzy
 msgid "Sonaga"
-msgstr "Bàltic"
+msgstr "sonaga"
 
 #. Name for ysl
 msgid "Yugoslavian Sign Language"
@@ -36246,71 +36052,64 @@ msgid "Myanmar Sign Language"
 msgstr "llengua de signes de Myanmar"
 
 #. Name for ysn
-#, fuzzy
 msgid "Sani"
-msgstr "Sans-serif"
+msgstr "sani"
 
 #. Name for yso
 msgid "Nisi (China)"
 msgstr "nisi (Xina)"
 
 #. Name for ysp
-#, fuzzy
 msgid "Southern Lolopo"
-msgstr "sotho"
+msgstr "lolopo meridional"
 
 #. Inverted name for ysp
-#, fuzzy
 msgid "Lolopo, Southern"
-msgstr "sotho"
+msgstr "lolopo, meridional"
 
 #. Name for ysr
 msgid "Sirenik Yupik"
-msgstr ""
+msgstr "yupik sirenik"
 
 #. Inverted name for ysr
 msgid "Yupik, Sirenik"
-msgstr ""
+msgstr "yupik, sirenik"
 
 #. Name for yss
 msgid "Yessan-Mayo"
-msgstr ""
+msgstr "yessan-mayo"
 
 #. Name for ysy
-#, fuzzy
 msgid "Sanie"
-msgstr "Noruec"
+msgstr "sanie"
 
 #. Name for yta
-#, fuzzy
 msgid "Talu"
-msgstr "tàtar"
+msgstr "talu"
 
 #. Name for ytl
-#, fuzzy
 msgid "Tanglang"
-msgstr "mongol"
+msgstr "tanglang"
 
 #. Name for ytp
-#, fuzzy
 msgid "Thopho"
-msgstr "Tai"
+msgstr "thopho"
 
 #. Name for ytw
 msgid "Yout Wam"
-msgstr ""
+msgstr "yout wam"
 
 #. Name for yty
 msgid "Yatay"
-msgstr ""
+msgstr "yatay"
 
 #. Name for yua
 msgid "Yucateco"
-msgstr ""
+msgstr "yucatec"
 
 #. Name for yub
 msgid "Yugambal"
-msgstr ""
+msgstr "yugambal"
 
 #. Name for yuc
 msgid "Yuchi"
@@ -36334,294 +36133,275 @@ msgstr "xinès, yue"
 
 #. Name for yuf
 msgid "Havasupai-Walapai-Yavapai"
-msgstr ""
+msgstr "havasupai-walapai-yavapai"
 
 #. Name for yug
 msgid "Yug"
-msgstr ""
+msgstr "yug"
 
 #. Name for yui
 msgid "Yurutí"
-msgstr ""
+msgstr "yurutí"
 
 #. Name for yuj
 msgid "Karkar-Yuri"
-msgstr ""
+msgstr "karkar-yuri"
 
 #. Name for yuk
 msgid "Yuki"
-msgstr ""
+msgstr "yuki"
 
 #. Name for yul
-#, fuzzy
 msgid "Yulu"
-msgstr "zulu"
+msgstr "yulu"
 
 #. Name for yum
-#, fuzzy
 msgid "Quechan"
-msgstr "quètxua"
+msgstr "quechan"
 
 #. Name for yun
 msgid "Bena (Nigeria)"
-msgstr ""
+msgstr "bena (Nigèria)"
 
 #. Name for yup
-#, fuzzy
 msgid "Yukpa"
-msgstr "Balsa"
+msgstr "yukpa"
 
 #. Name for yuq
 msgid "Yuqui"
-msgstr ""
+msgstr "yuqui"
 
 #. Name for yur
 msgid "Yurok"
-msgstr ""
+msgstr "yurok"
 
 #. Name for yut
 msgid "Yopno"
-msgstr ""
+msgstr "yopno"
 
 #. Name for yuw
 msgid "Yau (Morobe Province)"
-msgstr ""
+msgstr "yau (província de Morobe)"
 
 #. Name for yux
-#, fuzzy
 msgid "Southern Yukaghir"
-msgstr "sotho"
+msgstr "yukaghir meridional"
 
 #. Inverted name for yux
-#, fuzzy
 msgid "Yukaghir, Southern"
-msgstr "sotho"
+msgstr "yukaghir, meridional"
 
 #. Name for yuy
 msgid "East Yugur"
-msgstr ""
+msgstr "yugur oriental"
 
 #. Inverted name for yuy
 msgid "Yugur, East"
-msgstr ""
+msgstr "yugur, oriental"
 
 #. Name for yuz
 msgid "Yuracare"
-msgstr ""
+msgstr "yuracaré"
 
 #. Name for yva
-#, fuzzy
 msgid "Yawa"
-msgstr "Marges"
+msgstr "yawa"
 
 #. Name for yvt
 msgid "Yavitero"
-msgstr ""
+msgstr "yavitero"
 
 #. Name for ywa
 msgid "Kalou"
-msgstr ""
+msgstr "kalou"
 
 #. Name for ywg
-#, fuzzy
 msgid "Yinhawangka"
-msgstr "tswana"
+msgstr "yinhawangka"
 
 #. Name for ywl
-#, fuzzy
 msgid "Western Lalu"
-msgstr "Ucraïnès"
+msgstr "lalu oriental"
 
 #. Inverted name for ywl
-#, fuzzy
 msgid "Lalu, Western"
-msgstr "Ucraïnès"
+msgstr "lalu, oriental"
 
 #. Name for ywn
 msgid "Yawanawa"
-msgstr ""
+msgstr "yawanawa"
 
 #. Name for ywq
 msgid "Wuding-Luquan Yi"
-msgstr ""
+msgstr "yi wuding-luquan"
 
 #. Inverted name for ywq
 msgid "Yi, Wuding-Luquan"
-msgstr ""
+msgstr "yi, wuding-luquan"
 
 #. Name for ywr
-#, fuzzy
 msgid "Yawuru"
-msgstr "nauruà"
+msgstr "yawuru"
 
 #. Name for ywt
 msgid "Xishanba Lalo"
-msgstr ""
+msgstr "lalo xishanba"
 
 #. Inverted name for ywt
 msgid "Lalo, Xishanba"
-msgstr ""
+msgstr "lalo, xishanba"
 
 #. Name for ywu
 msgid "Wumeng Nasu"
-msgstr ""
+msgstr "nasu wumeng"
 
 #. Inverted name for ywu
 msgid "Nasu, Wumeng"
-msgstr ""
+msgstr "nasu, wumeng"
 
 #. Name for yww
 msgid "Yawarawarga"
-msgstr ""
+msgstr "yawarawarga"
 
 #. Name for yxa
-#, fuzzy
 msgid "Mayawali"
-msgstr "malaialam"
+msgstr "mayawali"
 
 #. Name for yxg
-#, fuzzy
 msgid "Yagara"
-msgstr "Búlgar"
+msgstr "yagara"
 
 #. Name for yxl
-#, fuzzy
 msgid "Yardliyawarra"
-msgstr "kinyarwanda"
+msgstr "yardliyawarra"
 
 #. Name for yxm
 msgid "Yinwum"
-msgstr ""
+msgstr "yinwum"
 
 #. Name for yxu
 msgid "Yuyu"
-msgstr ""
+msgstr "yuyu"
 
 #. Name for yxy
 msgid "Yabula Yabula"
-msgstr ""
+msgstr "yabula yabula"
 
 #. Name for yyr
 msgid "Yir Yoront"
-msgstr ""
+msgstr "yir yoront"
 
 #. Name for yyu
 msgid "Yau (Sandaun Province)"
-msgstr ""
+msgstr "yau (província de Sandaun)"
 
 #. Name for yyz
-#, fuzzy
 msgid "Ayizi"
-msgstr "Albanès"
+msgstr "ayizi"
 
 #. Name for yzg
-#, fuzzy
 msgid "E'ma Buyang"
-msgstr "Marges"
+msgstr "buyang e'ma"
 
 #. Inverted name for yzg
 msgid "Buyang, E'ma"
-msgstr ""
+msgstr "buyang, e'ma"
 
 #. Name for yzk
-#, fuzzy
 msgid "Zokhuo"
-msgstr "xosa"
+msgstr "zokhuo"
 
 #. Name for zaa
 msgid "Sierra de Juárez Zapotec"
-msgstr ""
+msgstr "zapoteca de la Sierra de Juárez"
 
 #. Inverted name for zaa
 msgid "Zapotec, Sierra de Juárez"
-msgstr ""
+msgstr "zapoteca, Sierra de Juárez"
 
 #. Name for zab
 msgid "Western Tlacolula Valley Zapotec"
-msgstr ""
+msgstr "zapoteca de la vall de Tlacolula occidental"
 
 #. Inverted name for zab
 msgid "Zapotec, Western Tlacolula Valley"
-msgstr ""
+msgstr "zapoteca, vall de Tlacolula occidental"
 
 #. Name for zac
 msgid "Ocotlán Zapotec"
-msgstr ""
+msgstr "zapoteca de Ocotlán"
 
 #. Inverted name for zac
 msgid "Zapotec, Ocotlán"
-msgstr ""
+msgstr "zapoteca, Ocotlán"
 
 #. Name for zad
 msgid "Cajonos Zapotec"
-msgstr ""
+msgstr "zapoteca de Cajonos"
 
 #. Inverted name for zad
 msgid "Zapotec, Cajonos"
-msgstr ""
+msgstr "zapoteca, Cajonos"
 
 #. Name for zae
 msgid "Yareni Zapotec"
-msgstr ""
+msgstr "zapoteca de Yareni"
 
 #. Inverted name for zae
 msgid "Zapotec, Yareni"
-msgstr ""
+msgstr "zapoteca, Yareni"
 
 #. Name for zaf
 msgid "Ayoquesco Zapotec"
-msgstr ""
+msgstr "zapoteca ayoquesco"
 
 #. Inverted name for zaf
 msgid "Zapotec, Ayoquesco"
-msgstr ""
+msgstr "zapoteca, ayoquesco"
 
 #. Name for zag
-#, fuzzy
 msgid "Zaghawa"
-msgstr "Marges"
+msgstr "zaghawa"
 
 #. Name for zah
-#, fuzzy
 msgid "Zangwal"
-msgstr "Marges"
+msgstr "zangwal"
 
 #. Name for zai
 msgid "Isthmus Zapotec"
-msgstr ""
+msgstr "zapoteca de l'Istme"
 
 #. Inverted name for zai
 msgid "Zapotec, Isthmus"
-msgstr ""
+msgstr "zapoteca, Istme"
 
 #. Name for zaj
 msgid "Zaramo"
-msgstr ""
+msgstr "zaramo"
 
 #. Name for zak
 msgid "Zanaki"
-msgstr ""
+msgstr "zanaki"
 
 #. Name for zal
-#, fuzzy
 msgid "Zauzou"
-msgstr "zulu"
+msgstr "zauzou"
 
 #. Name for zam
 msgid "Miahuatlán Zapotec"
-msgstr ""
+msgstr "zapoteca de Miahuatlán"
 
 #. Inverted name for zam
 msgid "Zapotec, Miahuatlán"
-msgstr ""
+msgstr "zapoteca, Miahuatlán"
 
 #. Name for zao
 msgid "Ozolotepec Zapotec"
-msgstr ""
+msgstr "zapoteca de Ozolotepec"
 
 #. Inverted name for zao
 msgid "Zapotec, Ozolotepec"
-msgstr ""
+msgstr "zapoteca, Ozolotepec"
 
 #. Name for zap
 msgid "Zapotec"
@@ -36629,193 +36409,179 @@ msgstr "zapoteca"
 
 #. Name for zaq
 msgid "Aloápam Zapotec"
-msgstr ""
+msgstr "zapoteca de Aloápam"
 
 #. Inverted name for zaq
 msgid "Zapotec, Aloápam"
-msgstr ""
+msgstr "zapoteca, Aloápam"
 
 #. Name for zar
 msgid "Rincón Zapotec"
-msgstr ""
+msgstr "zapoteca de Rincón"
 
 #. Inverted name for zar
 msgid "Zapotec, Rincón"
-msgstr ""
+msgstr "zapoteca, Rincón"
 
 #. Name for zas
 msgid "Santo Domingo Albarradas Zapotec"
-msgstr ""
+msgstr "zapoteca de Santo Domingo Albarradas"
 
 #. Inverted name for zas
 msgid "Zapotec, Santo Domingo Albarradas"
-msgstr ""
+msgstr "zapoteca, Santo Domingo Albarradas"
 
 #. Name for zat
 msgid "Tabaa Zapotec"
-msgstr ""
+msgstr "zapoteca de Tabaá"
 
 #. Inverted name for zat
 msgid "Zapotec, Tabaa"
-msgstr ""
+msgstr "zapoteca, Tabaá"
 
 #. Name for zau
-#, fuzzy
 msgid "Zangskari"
-msgstr "Sans-serif"
+msgstr "zangskari"
 
 #. Name for zav
 msgid "Yatzachi Zapotec"
-msgstr ""
+msgstr "zapoteca de Yatzachi"
 
 #. Inverted name for zav
 msgid "Zapotec, Yatzachi"
-msgstr ""
+msgstr "zapoteca, Yatzachi"
 
 #. Name for zaw
 msgid "Mitla Zapotec"
-msgstr ""
+msgstr "zapoteca de Mitla"
 
 #. Inverted name for zaw
 msgid "Zapotec, Mitla"
-msgstr ""
+msgstr "zapoteca, Mitla"
 
 #. Name for zax
 msgid "Xadani Zapotec"
-msgstr ""
+msgstr "zapoteca de Xadani"
 
 #. Inverted name for zax
 msgid "Zapotec, Xadani"
-msgstr ""
+msgstr "zapoteca, Xadani"
 
 #. Name for zay
 msgid "Zayse-Zergulla"
-msgstr ""
+msgstr "zayse-zergulla"
 
 #. Name for zaz
-#, fuzzy
 msgid "Zari"
-msgstr "Marges"
+msgstr "zari"
 
 #. Name for zba
 msgid "Balaibalan"
-msgstr "Balaibalan"
+msgstr "balaibalan"
 
 #. Name for zbc
-#, fuzzy
 msgid "Central Berawan"
-msgstr "Alemany"
+msgstr "berawan central"
 
 #. Inverted name for zbc
-#, fuzzy
 msgid "Berawan, Central"
-msgstr "Turc"
+msgstr "berawan, central"
 
 #. Name for zbe
-#, fuzzy
 msgid "East Berawan"
-msgstr "Alemany"
+msgstr "berawan oriental"
 
 #. Inverted name for zbe
-#, fuzzy
 msgid "Berawan, East"
-msgstr "Alemany"
+msgstr "berawan, oriental"
 
 #. Name for zbl
 msgid "Blissymbols"
-msgstr ""
+msgstr "blissymbols"
 
 #. Name for zbt
-#, fuzzy
 msgid "Batui"
-msgstr "Búlgar"
+msgstr "batui"
 
 #. Name for zbu
 msgid "Bu (Bauchi State)"
-msgstr ""
+msgstr "bu (estat de Bauchi)"
 
 #. Name for zbw
-#, fuzzy
 msgid "West Berawan"
-msgstr "Alemany"
+msgstr "berawan occidental"
 
 #. Inverted name for zbw
-#, fuzzy
 msgid "Berawan, West"
-msgstr "Alemany"
+msgstr "berawan, occidental"
 
 #. Name for zca
 msgid "Coatecas Altas Zapotec"
-msgstr ""
+msgstr "zapoteca de Coatecas Altas"
 
 #. Inverted name for zca
 msgid "Zapotec, Coatecas Altas"
-msgstr ""
+msgstr "zapoteca, Coatecas Altas"
 
 #. Name for zcd
 msgid "Las Delicias Zapotec"
-msgstr "Las Delicias Zapotec"
+msgstr "zapoteca de Las Delicias"
 
 #. Inverted name for zcd
 msgid "Zapotec, Las Delicias"
-msgstr ""
+msgstr "zapoteca, Las Delicias"
 
 #. Name for zch
 msgid "Central Hongshuihe Zhuang"
-msgstr ""
+msgstr "zhuang hongshuihe central"
 
 #. Inverted name for zch
 msgid "Zhuang, Central Hongshuihe"
-msgstr ""
+msgstr "zhuang, hongshuihe central"
 
 #. Name for zdj
 msgid "Ngazidja Comorian"
-msgstr ""
+msgstr "comorià ngazidja"
 
 #. Inverted name for zdj
 msgid "Comorian, Ngazidja"
-msgstr ""
+msgstr "comorià, ngazidja"
 
 #. Name for zea
 msgid "Zeeuws"
-msgstr ""
+msgstr "zelandès"
 
 #. Name for zeg
-#, fuzzy
 msgid "Zenag"
-msgstr "Bàltic"
+msgstr "zenag"
 
 #. Name for zeh
 msgid "Eastern Hongshuihe Zhuang"
-msgstr ""
+msgstr "zhuang hongshuihe oriental"
 
 #. Inverted name for zeh
 msgid "Zhuang, Eastern Hongshuihe"
-msgstr ""
+msgstr "zhuang, hongshuihe oriental"
 
 #. Name for zem
 msgid "Zeem"
-msgstr ""
+msgstr "zeem"
 
 #. Name for zen
-#, fuzzy
 msgid "Zenaga"
-msgstr "Bàltic"
+msgstr "zenaga"
 
 #. Name for zga
-#, fuzzy
 msgid "Kinga"
-msgstr "Le_gal"
+msgstr "kinga"
 
 #. Name for zgb
-#, fuzzy
 msgid "Guibei Zhuang"
-msgstr "sotho"
+msgstr "zhuang guibei"
 
 #. Inverted name for zgb
-#, fuzzy
 msgid "Zhuang, Guibei"
-msgstr "sotho"
+msgstr "zhuang, guibei"
 
 #. Name for zgh
 msgid "Standard Moroccan Tamazight"
@@ -36823,77 +36589,67 @@ msgstr "amazic estàndard marroquí"
 
 #. Inverted name for zgh
 msgid "Tamazight, Standard Moroccan"
-msgstr ""
+msgstr "amazic, estàndard marroquí"
 
 #. Name for zgm
-#, fuzzy
 msgid "Minz Zhuang"
-msgstr "sotho"
+msgstr "zhuang minz"
 
 #. Inverted name for zgm
-#, fuzzy
 msgid "Zhuang, Minz"
-msgstr "sotho"
+msgstr "zhuang, minz"
 
 #. Name for zgn
-#, fuzzy
 msgid "Guibian Zhuang"
-msgstr "sotho"
+msgstr "zhuang guibian"
 
 #. Inverted name for zgn
-#, fuzzy
 msgid "Zhuang, Guibian"
-msgstr "sotho"
+msgstr "zhuang, guibian"
 
 #. Name for zgr
-#, fuzzy
 msgid "Magori"
-msgstr "Marges"
+msgstr "magori"
 
 #. Name for zha
 msgid "Zhuang"
-msgstr ""
+msgstr "zhuang"
 
 #. Name for zhb
 msgid "Zhaba"
-msgstr ""
+msgstr "zhaba"
 
 #. Name for zhd
 msgid "Dai Zhuang"
-msgstr ""
+msgstr "zhuang dai"
 
 #. Inverted name for zhd
-#, fuzzy
 msgid "Zhuang, Dai"
-msgstr "Sans-serif"
+msgstr "zhuang, dai"
 
 #. Name for zhi
-#, fuzzy
 msgid "Zhire"
-msgstr "Turc"
+msgstr "zhire"
 
 #. Name for zhn
-#, fuzzy
 msgid "Nong Zhuang"
-msgstr "sotho"
+msgstr "zhuang nong"
 
 #. Inverted name for zhn
-#, fuzzy
 msgid "Zhuang, Nong"
-msgstr "sotho"
+msgstr "zhuang, nong"
 
 #. Name for zho
 msgid "Chinese"
 msgstr "xinès"
 
 #. Name for zhw
-#, fuzzy
 msgid "Zhoa"
-msgstr "xosa"
+msgstr "zhoa"
 
 #. Name for zia
 msgid "Zia"
-msgstr ""
+msgstr "zia"
 
 #. Name for zib
 msgid "Zimbabwe Sign Language"
@@ -36901,30 +36657,27 @@ msgstr "llengua de signes de Zimbàbue"
 
 #. Name for zik
 msgid "Zimakani"
-msgstr ""
+msgstr "zimakani"
 
 #. Name for zil
 msgid "Zialo"
-msgstr ""
+msgstr "zialo"
 
 #. Name for zim
-#, fuzzy
 msgid "Mesme"
-msgstr "Fitxer"
+msgstr "mesme"
 
 #. Name for zin
 msgid "Zinza"
-msgstr ""
+msgstr "zinza"
 
 #. Name for ziw
-#, fuzzy
 msgid "Zigula"
-msgstr "Le_gal"
+msgstr "zigula"
 
 #. Name for ziz
-#, fuzzy
 msgid "Zizilivakan"
-msgstr "Ucraïnès"
+msgstr "zizilivakan"
 
 #. Name for zka
 msgid "Kaimbulawa"
@@ -36994,38 +36747,32 @@ msgid "Zula"
 msgstr ""
 
 #. Name for zlj
-#, fuzzy
 msgid "Liujiang Zhuang"
-msgstr "sotho"
+msgstr "zhuang liujiang"
 
 #. Inverted name for zlj
-#, fuzzy
 msgid "Zhuang, Liujiang"
-msgstr "sotho"
+msgstr "zhuang, liujiang"
 
 #. Name for zlm
 msgid "Malay (individual language)"
 msgstr "malai (llengua individual)"
 
 #. Name for zln
-#, fuzzy
 msgid "Lianshan Zhuang"
-msgstr "Estonià (et)"
+msgstr "zhuang lianshan"
 
 #. Inverted name for zln
-#, fuzzy
 msgid "Zhuang, Lianshan"
-msgstr "sotho"
+msgstr "zhuang, lianshan"
 
 #. Name for zlq
-#, fuzzy
 msgid "Liuqian Zhuang"
-msgstr "sotho"
+msgstr "zhuang liuqian"
 
 #. Inverted name for zlq
-#, fuzzy
 msgid "Zhuang, Liuqian"
-msgstr "sotho"
+msgstr "zhuang, liuqian"
 
 #. Name for zlu
 #, fuzzy
@@ -37047,9 +36794,8 @@ msgid "Margany"
 msgstr "Balsa"
 
 #. Name for zmd
-#, fuzzy
 msgid "Maridan"
-msgstr "Marges"
+msgstr "maridan"
 
 #. Name for zme
 #, fuzzy
@@ -37075,7 +36821,7 @@ msgstr "malai de Negeri Sembilan"
 
 #. Name for zmj
 msgid "Maridjabin"
-msgstr ""
+msgstr "maridjabin"
 
 #. Name for zmk
 msgid "Mandandanyi"
@@ -37138,9 +36884,8 @@ msgid "Bomitaba"
 msgstr ""
 
 #. Name for zmy
-#, fuzzy
 msgid "Mariyedi"
-msgstr "Marges"
+msgstr "mariyedi"
 
 #. Name for zmz
 #, fuzzy
